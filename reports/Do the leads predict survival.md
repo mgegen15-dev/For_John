@@ -136,11 +136,12 @@ IFITM5, the surface screen's second-ranked gene, came next (HR 1.23, 1.04–1.47
 
 - `tools/survival_analysis.py`: run `python3 tools/survival_analysis.py all` from the repository root. It downloads the GDC clinical records and spreadsheets to `data/survival_raw/` and reuses the RNA and copy-number caches from `tools/surface_targets.py` and `tools/copy_number_map.py`. Needs numpy, scipy and matplotlib (`requirements.txt`). Two full runs gave identical results.
 - `data/osteosarcoma_survival_results.csv`: 146 rows, one per test, with n, events, HR and 95% CI, raw p, q within its family (`q_family`) and across all pre-specified tests (`q_all_prespecified`), 5-year Kaplan–Meier estimates, and the sensitivity results (age-adjusted, alternative follow-up times, proportional-hazards check).
-- `data/survival_raw/patients.csv`: the per-patient analysis table (open, de-identified TARGET data).
+- `data/survival_raw/patients.csv`: the per-patient analysis table, written by the script's `build` step. It is not stored in the repository, because it has one row per patient; its checksum is in `data/raw_checksums.txt`, so a rebuilt copy can be compared.
 - `docs/figures/`: Kaplan–Meier plots with numbers at risk for metastasis (the positive control), MYC, VEGFA/4q12, PTK2 amplification, LOH, and DKK1, IL6, CXCR4 and LRRC15 RNA; plus the forest plot of all 20 markers.
 - `research_notes/Survival/notes.md`: data inventory, the pre-specified plan, full results and the log of post hoc changes.
 
 ## Change log
 
+- 2026-11-28: the per-patient table is no longer stored in the repository; the script rebuilds it from the open NCI files, identical to the analysed version. No result changed.
 - 2026-11-28: after its first independent check, the scope of the lifelines cross-check stated exactly, and the 223-tumour CXCR4 study added beside the 47-tumour one.
 - **November 22, 2026.** First version. Pre-specified test of 20 lead-related markers against overall survival, event-free survival and metastasis at diagnosis in open TARGET-OS data (89 patients, 30 deaths). The positive control passed (metastasis HR 4.83). No pre-specified marker passed multiple-testing correction. Post hoc MYC check at 8 or more copies added. Exploratory screen of 40 surface and repurposing genes: SOST and ROBO1 flagged for checking elsewhere.
