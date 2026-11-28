@@ -10,7 +10,7 @@ Step 2  fixed-effect inverse-variance meta-analysis, random-effects sensitivity,
 Step 3  secondary genes (CALCRL, SP7, SOST) and overall survival where available
 
 Inputs (from the repository root):
-  data/survival_raw/patients.csv, data/surface_targets_raw/  TARGET-OS (see tools/survival_analysis.py)
+  data/survival_raw/patients.csv, data/surface_targets_raw/  TARGET-OS (not in git: run tools/survival_analysis.py fetch and build first)
   data/engine/cycle01/raw/  GEO series matrices and platform tables, downloaded from
       https://ftp.ncbi.nlm.nih.gov/geo/series/... and https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 Outputs:

@@ -36,7 +36,7 @@ Field coverage, GDC cases endpoint (all 383 TARGET-OS records / the 89 molecular
 
 Clinical supplement (Discovery file), molecular patients: "Overall Survival Time in Days" 86, "Vital Status" 86, "Event Free Survival Time in Days" 86, "First Event" 85, "Disease at diagnosis" 88 (23 metastatic), "Histologic response" (necrosis grade at definitive surgery, Huvos 1/2 vs 3/4) 35, "Percent necrosis at Definitive Surgery" 21, "Protocol" 88 (AOST0331 24, P9851 18, IHRT 16, AOST06B1 15, AOST0121 8, P9754 3, other 4).
 
-**Agreement between the two sources** (molecular patients). Vital status, event type and EFS time agree for every patient with both (differences under 0.001 days are rounding). Three overall-survival times differ between the two sources, for one living and two deceased patients. One patient's first event is "Not Reported" in the API and "None" in the supplement. (Patient IDs and follow-up times are in the per-patient table, which the script rebuilds locally.)
+**Agreement between the two sources** (molecular patients). Vital status, event type and EFS time agree for every patient with both (differences under 0.001 days are rounding). Three overall-survival times differ between the two sources, for one living and two deceased patients. One patient's first event is "Not Reported" in the API and blank in the supplement. (Patient IDs and follow-up times are in the per-patient table, which the script rebuilds locally.)
 
 **No histologic response for most patients.** Necrosis grade exists for 35 of the 88 (40%), and it is measured after pre-operative chemotherapy, so it is not a baseline variable. It is used only as an extra, exploratory sanity check (good responders should live longer), not as an adjustment variable.
 

@@ -4,6 +4,9 @@
 Pre-registered in research_notes/Engine/cycle-14-macrophages/PREREGISTRATION.md (commit d79cc23).
 Reuses the cohorts, end points and probe rules of engine cycle 1 (tools/engine_cycle01_ramp1.py; run its downloads first)
 and the TARGET-OS files of tools/survival_analysis.py.
+These need data/survival_raw/patients.csv, which is not in git. Run
+`python3 tools/survival_analysis.py fetch` then `build` first (build also needs
+`python3 tools/copy_number_map.py all`).
 
 Outputs: data/engine/cycle14/results.csv, summary.json, docs/figures/engine14_macrophages.svg
 """
