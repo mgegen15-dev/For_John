@@ -36,7 +36,7 @@ Field coverage, GDC cases endpoint (all 383 TARGET-OS records / the 89 molecular
 
 Clinical supplement (Discovery file), molecular patients: "Overall Survival Time in Days" 86, "Vital Status" 86, "Event Free Survival Time in Days" 86, "First Event" 85, "Disease at diagnosis" 88 (23 metastatic), "Histologic response" (necrosis grade at definitive surgery, Huvos 1/2 vs 3/4) 35, "Percent necrosis at Definitive Surgery" 21, "Protocol" 88 (AOST0331 24, P9851 18, IHRT 16, AOST06B1 15, AOST0121 8, P9754 3, other 4).
 
-**Agreement between the two sources** (molecular patients). Vital status, event type and EFS time agree for every patient with both (differences under 0.001 days are rounding). Three overall-survival times differ: TARGET-40-0A4HX8 (alive; API 3050 days, supplement 1750), TARGET-40-PAUXPZ (dead; API days_to_death 724, supplement 606, which equals the API's days_to_last_follow_up) and TARGET-40-PAMJXS (dead; API 3976, supplement 3862). TARGET-40-0A4I9K has first event "Not Reported" in the API and "None" at 2257 days in the supplement.
+**Agreement between the two sources** (molecular patients). Vital status, event type and EFS time agree for every patient with both (differences under 0.001 days are rounding). Three overall-survival times differ between the two sources, for one living and two deceased patients. One patient's first event is "Not Reported" in the API and blank in the supplement. (Patient IDs and follow-up times are in the per-patient table, which the script rebuilds locally.)
 
 **No histologic response for most patients.** Necrosis grade exists for 35 of the 88 (40%), and it is measured after pre-operative chemotherapy, so it is not a baseline variable. It is used only as an extra, exploratory sanity check (good responders should live longer), not as an adjustment variable.
 
@@ -93,10 +93,10 @@ KM, log-rank and Cox (Efron ties, Newton–Raphson, Wald CIs) implemented in `to
 
 - 89 molecular patients: 81 with copy number, 88 with RNA, 80 with both. 52 male, 37 female; median age 14.5 years (range 3.6–32.4).
 - OS evaluable: 87 (30 deaths). Patients alive at last contact were followed for a median of 4.7 years (57 patients).
-- EFS evaluable: 85 (42 events). Excluded: TARGET-40-0A4I4E and TARGET-40-PAPFLB (no vital status or event), TARGET-40-0A4I9K (first event "Not Reported" in the API and blank in the supplement, so the planned fallback did not apply), TARGET-40-0A4I0S (no event record).
-- Metastasis at diagnosis known for 88 (23 metastatic); TARGET-40-0A4I0S has none in either source, so it drops out of every metastasis-adjusted model.
+- EFS evaluable: 85 (42 events). Excluded: two patients with no vital status or event, one whose first event is "Not Reported" in the API and blank in the supplement (so the planned fallback did not apply), and one with no event record.
+- Metastasis at diagnosis known for 88 (23 metastatic); one patient has none in either source and drops out of every metastasis-adjusted model.
 - Cox models with metastasis: copy-number markers n = 79 (28 deaths); RNA markers n = 85 (29 deaths). EFS: 78 (38 events) and 84 (41 events).
-- Medians used for the binary splits are stored in `data/survival_raw/summary.json` (key `medians`). FGA median 0.671; LOH fraction median 0.303.
+- Medians used for the binary splits are written to `data/survival_raw/summary.json` (key `medians`) when the script runs. FGA median 0.671; LOH fraction median 0.303.
 - Treatment era: diagnosed 2000–2012 on COG and other protocols (AOST0331 24, P9851 18, IHRT 16, AOST06B1 15, AOST0121 8, other 7).
 
 ## 4. Results (run 22 Nov 2026)
@@ -136,6 +136,7 @@ OS Cox, log2 RNA, adjusted for metastasis; BH within the 40. Two genes reach q <
 1. **MYC ≥ 8 absolute copies (post hoc).** Added after seeing that the pre-specified MYC call (CN ≥ 2 × ploidy) showed nothing, because the published result we were testing (*Cancer* 2025, PMID 41199591: 3-year OS 27% vs 74%, adjusted HR 3.4, in 105 patients) used "more than 7 copies" (16% of patients). Using `MYC_high8` from `patient_calls.csv`: 23 of 79 (29%) positive, 9 of 28 deaths; HR adjusted for metastasis 1.45 (0.65–3.23); log-rank p = 0.63; 5-year OS 60% vs 61%. Labelled "post hoc" in the CSV and not counted in any BH family. Our 29% is higher than their 16%, so the definitions still differ (purity correction, platform). Whether the *Cancer* 2025 cohort overlaps with TARGET-OS is unknown to us (abstract only); if it does, this is not independent.
 2. **Figure layout.** Labels on the number-at-risk table and forest plot were moved after the first render; no numbers changed.
 3. `data/survival_raw/` was committed to git by the coordinator during the work (open, de-identified data); notes and docstring wording updated to say so.
+4. **November 28, 2026:** `data/survival_raw/` removed from git, and patient IDs removed from these notes, so the repository no longer republishes one row per patient. The files are open NCI data; `python3 tools/survival_analysis.py fetch` then `build` recreates them, byte-identical to the analysed versions (checked on November 28; checksums in `data/raw_checksums.txt`). No result changed.
 
 ## 6. Reproduce
 

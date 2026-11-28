@@ -1,7 +1,7 @@
 path,reviewed_blob,last_checked,check,record
-AUDIT_GUIDE.md,418cb9fe16aceb96103204f7f13a7aeb46263f95,2026-11-28,independent AI review (verification pass I3),research_notes/Audit/audit_I_verification_rounds_2026-11-28.md
+AUDIT_GUIDE.md,8b4fcbbf9c18cd148b5d67cf9d7882bea7fcb9ac,2026-11-28,independent AI review (passes J1 and J2),research_notes/Audit/audit_J_per_patient_table_2026-11-28.md
 FAMILIES.md,448027a250d4f66edb490058c0161b0afcc9cb55,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md
-HOW_THIS_WAS_MADE.md,09de10274bffdee0a1fc95c2470aff502c99a599,2026-11-28,independent AI review (verification passes I1 and I2),research_notes/Audit/audit_I_verification_rounds_2026-11-28.md
+HOW_THIS_WAS_MADE.md,9ad678c995bf4ad52cc60f3907e67bf595f3f0bf,2026-11-28,independent AI review (passes J1 and J2),research_notes/Audit/audit_J_per_patient_table_2026-11-28.md
 PREDICTIONS.md,35ceb0de88720d3202b5a2db0e1e60cb3112284a,2026-11-28,independent AI review (verification passes I1 and I2),research_notes/Audit/audit_I_verification_rounds_2026-11-28.md
 PROCESS.md,d4407271e0244ad0ab8a3ec160b694d65160a935,2026-11-28,independent AI review (verification pass I4),research_notes/Audit/audit_I_verification_rounds_2026-11-28.md
 README.md,33583e39c5169fa431b815e12194123ccbf05776,2026-11-28,independent AI review (verification passes I1 and I2),research_notes/Audit/audit_I_verification_rounds_2026-11-28.md
@@ -15,7 +15,7 @@ docs/index.html,4c26fe6884ca7684f905c0317302320a348072f0,2026-11-28,independent 
 reports/Approved drugs worth testing in osteosarcoma.md,,2026-11-20,independent AI review (audits A-E) and repo-wide consistency check,research_notes/Audit/audit_E_new_reports.md; research_notes/Audit/consistency_check.md
 reports/Contradictions and hidden links in the osteosarcoma literature.md,1d4b6e5c4ad68314f9d0e556b8a7ed391a8929f3,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md
 reports/Copy-number changes and the kinase-pill biomarker.md,,2026-11-20,independent AI review (audits A-E) and repo-wide consistency check,research_notes/Audit/audit_E_new_reports.md; research_notes/Audit/consistency_check.md
-reports/Do the leads predict survival.md,631778b33976e3b380364eb071bddcbf8632da3a,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md
+reports/Do the leads predict survival.md,da777eadff22db25f58acd861258616dcaa7a04b,2026-11-28,independent AI review (passes J1 and J2),research_notes/Audit/audit_J_per_patient_table_2026-11-28.md
 reports/Dog genome re-analysis scope.md,,2026-11-20,independent AI review (audits A-E) and repo-wide consistency check,research_notes/Audit/audit_E_new_reports.md; research_notes/Audit/consistency_check.md
 reports/Engine cycle 1 - does RAMP1 predict relapse.md,ed8ec81cdf9926aa6c4311a6caf0998a34c96f28,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md
 reports/Engine cycle 10 - do the gene-change weaknesses hold up with real drugs.md,3fe9e375dc289c2123e945aa7c740702ef89dbda,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md

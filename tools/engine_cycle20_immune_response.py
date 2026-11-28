@@ -4,7 +4,8 @@
 Pre-registered in research_notes/Engine/cycle-20-immune-response/PREREGISTRATION.md (commit 822196e).
 
   python3 tools/engine_cycle20_immune_response.py fetch   # GSE289059 series matrix into data/engine/cycle20/raw/
-  python3 tools/engine_cycle20_immune_response.py         # analysis (needs cycle 1 and cycle 15 inputs)
+  python3 tools/engine_cycle20_immune_response.py         # analysis (needs cycle 1 and cycle 15 inputs, including
+                                                          # data/survival_raw/patients.csv from tools/survival_analysis.py fetch and build)
 
 Outputs: data/engine/cycle20/results.csv, summary.json, docs/figures/engine20_immune_response.svg
 """

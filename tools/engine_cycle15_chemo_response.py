@@ -4,6 +4,9 @@
 Pre-registered in research_notes/Engine/cycle-15-chemo-response/PREREGISTRATION.md (commit da4b216).
 Needs engine cycle 1's GEO downloads (GSE21257, GSE14827 and the GPL570 annotation in data/engine/cycle01/raw/)
 and the TARGET-OS files of tools/survival_analysis.py.
+These need data/survival_raw/patients.csv, which is not in git. Run
+`python3 tools/survival_analysis.py fetch` then `build` first (build also needs
+`python3 tools/copy_number_map.py all`).
 
 Outputs: data/engine/cycle15/results.csv, summary.json, docs/figures/engine15_response.svg
 """

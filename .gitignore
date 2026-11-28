@@ -3,6 +3,8 @@ data/surface_targets_raw/
 __pycache__/
 data/copy_number_raw/
 data/repurposing_raw/
+# TARGET-OS clinical downloads and the per-patient table: open NCI data, rebuilt by tools/survival_analysis.py, not republished here
+data/survival_raw/
 data/literature/pubtator_relations.jsonl
 data/literature/kg_abc_cache.json
 

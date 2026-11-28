@@ -34,8 +34,10 @@ Outputs:
 
   data/osteosarcoma_survival_results.csv     one row per test
   data/survival_raw/patients.csv             per-patient analysis table
-                                             (open, de-identified TARGET data)
   data/survival_raw/summary.json             numbers used by the report
+  (data/survival_raw/ is kept local, not in git: it holds one row per
+  patient. `fetch` then `build` recreates it; checksums are in
+  data/raw_checksums.txt.)
   docs/figures/survival_*.svg                Kaplan-Meier plots
 
 Run from the repo root, stage by stage or all at once:
