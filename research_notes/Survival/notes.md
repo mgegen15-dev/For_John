@@ -42,6 +42,8 @@ Clinical supplement (Discovery file), molecular patients: "Overall Survival Time
 
 ## 2. Pre-specified analysis plan (written 22 Nov 2026, before any marker was compared with any outcome)
 
+*Committed in the same commit as the script and data (`8cdb0dc`), not separately beforehand, so git cannot confirm this order.*
+
 ### 2.1 Outcomes
 - **Overall survival (OS), primary outcome.** Time from diagnosis to death from any cause; alive patients censored at last follow-up. Primary source: GDC cases endpoint (dead: `demographic.days_to_death`; alive: `diagnoses.days_to_last_follow_up`). Patients with vital status not reported are excluded. Sensitivity: the same analysis using the supplement's "Overall Survival Time in Days" (affects 3 patients).
 - **Event-free survival (EFS), secondary outcome.** Time to `follow_ups.days_to_first_event`; event = first event Relapse, Progression, Death or Second Malignant Neoplasm; censored = "None" or "Censored". If the API value is missing or "Not Reported", the supplement's "First Event" and "Event Free Survival Time in Days" are used.
