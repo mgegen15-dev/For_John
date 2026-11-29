@@ -1,6 +1,6 @@
 # Do the leads predict survival? A test in open patient data
 
-*Built November 22, 2026 from open NCI Genomic Data Commons (GDC) data for the TARGET osteosarcoma project: clinical records, tumour RNA and tumour copy number for up to 89 children and young adults. Script: `tools/survival_analysis.py`. Results table: `data/osteosarcoma_survival_results.csv` (one row per test). Figures: `docs/figures/survival_*.svg`. Working notes, including the analysis plan written before any marker was compared with outcome: `research_notes/Survival/notes.md`. This is new evidence produced by this project, not a literature summary.*
+*Built November 22, 2026 from open NCI Genomic Data Commons (GDC) data for the TARGET osteosarcoma project: clinical records, tumour RNA and tumour copy number for up to 89 children and young adults. Script: `tools/survival_analysis.py`. Results table: `data/osteosarcoma_survival_results.csv` (one row per test). Figures: `docs/figures/survival_*.svg`. Working notes, including the analysis plan: `research_notes/Survival/notes.md`. The plan was written before any marker was compared with outcome, but unlike the research-engine plans it was not committed on its own first: it entered git in the same commit as the script and data, so the history cannot confirm the order. This is new evidence produced by this project, not a literature summary.*
 
 ## Summary
 
@@ -142,6 +142,7 @@ IFITM5, the surface screen's second-ranked gene, came next (HR 1.23, 1.04–1.47
 
 ## Change log
 
+- 2026-11-29: the header now says the analysis plan was committed together with the script and data, so git cannot confirm it came first.
 - 2026-11-28: the per-patient table is no longer stored in the repository; the script rebuilds it from the open NCI files, identical to the analysed version. No result changed.
 - 2026-11-28: after its first independent check, the scope of the lifelines cross-check stated exactly, and the 223-tumour CXCR4 study added beside the 47-tumour one.
 - **November 22, 2026.** First version. Pre-specified test of 20 lead-related markers against overall survival, event-free survival and metastasis at diagnosis in open TARGET-OS data (89 patients, 30 deaths). The positive control passed (metastasis HR 4.83). No pre-specified marker passed multiple-testing correction. Post hoc MYC check at 8 or more copies added. Exploratory screen of 40 surface and repurposing genes: SOST and ROBO1 flagged for checking elsewhere.
