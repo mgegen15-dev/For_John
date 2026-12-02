@@ -78,7 +78,7 @@ The other 13 trials in group A have sites only outside the United States (one li
 
 ## Change log
 
-- 2026-12-02: after the weekly audit, NCT07382544's eligibility narrowed: any solid tumour only in its dose-escalation part.
+- 2026-12-02: after the weekly audit, our description of NCT07382544's eligibility corrected: any solid tumour only in its dose-escalation part.
 - 2026-11-28: after a second independent check, an unsourced range replaced by the project's own figure (5 of 19) and advice-like wording removed.
 - 2026-11-27: after an independent check, search terms counted correctly, the CDKN2A wording narrowed to MTAP loss, one trial with no sites and one not requiring MTAP loss noted, and the phrase calling age changes small decisions removed.
 - 2026-11-24: search run, records read and classified, report written.
