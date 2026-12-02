@@ -65,6 +65,7 @@
 
 | Date | Record |
 |---|---|
+| December 2, 2026 | [Audit N: final verification of the deep-audit fixes and the new trust features](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md) |
 | December 2, 2026 | [Audit M: deep audit of the ten older reports, December 2, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_M_legacy_reports_2026-12-02.md) |
 | December 2, 2026 | [Audit L: applying the weekly audit of November 30, and a site review's safety fixes](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_L_weekly_fixes_2026-12-02.md) |
 | November 30, 2026 | [Weekly independent audit, 2026-11-30](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_weekly_2026-11-30.md) |

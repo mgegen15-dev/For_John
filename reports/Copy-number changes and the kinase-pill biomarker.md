@@ -124,7 +124,7 @@ All percentages in both tables are (our calculation) unless labelled otherwise. 
 | ITCC-050 | lenvatinib | single arm, osteosarcoma group (cohort 2B) | 31 | — | — | NCT02432274 (registry) |
 | ITCC-050 | lenvatinib + IE | single arm, osteosarcoma (cohorts 3A and 3B) | 42 | — | — | NCT02432274 participant flow: 7 + 15 + 20 (registry) |
 
-In all: **about 323 patients received a pill** (174 on the pill alone, 149 with IE chemotherapy, counting OLIE's 14 crossovers, who received lenvatinib with their remaining IE cycles or alone), and **242 were in the four randomized trials** (our calculation; REGOBONE counted by its 38 efficacy-evaluable patients, 247 if all 43 randomized are counted). The first version of this note counted 267 and missed ITCC-050's 42 combination patients. For SARC024, the registry lists 11 placebo patients who crossed over; the trial abstract, as quoted in our kinase-pill report, says 10 of 20.
+In all: **about 323 patients received a pill** (174 on the pill alone, 149 with IE chemotherapy, counting OLIE's 14 patients who crossed over to lenvatinib plus IE (paper, full text)), and **242 were in the four randomized trials** (our calculation; REGOBONE counted by its 38 efficacy-evaluable patients, 247 if all 43 randomized are counted). The first version of this note counted 267 and missed ITCC-050's 42 combination patients. For SARC024, the registry lists 11 placebo patients who crossed over; the trial abstract, as quoted in our kinase-pill report, says 10 of 20.
 
 **Assumptions (our calculation).**
 
