@@ -7,12 +7,19 @@
 | Page | Latest change-log entry | Dated entries |
 |---|---|---|
 | [Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
+| [What's new in osteosarcoma research](reports/Whats%20new%20in%20osteosarcoma%20research.md) | December 2, 2026 | 4 |
+| [The osteosarcoma literature map: what 33,000 papers say, and what they don't](reports/Osteosarcoma%20literature%20map.md) | December 2, 2026 | 4 |
+| [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 2, 2026 | 3 |
 | [Osteosarcoma research landscape and gaps](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md) | December 2, 2026 | 6 |
 | [Osteosarcoma clinical trials: what 40 years of registrations show](reports/Osteosarcoma%20clinical%20trials%20landscape.md) | December 2, 2026 | 3 |
+| [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [NIH funding for osteosarcoma, 2015–2025](reports/NIH%20funding%20for%20osteosarcoma.md) | December 2, 2026 | 3 |
 | [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 2, 2026 | 8 |
 | [Evidence risk flags for osteosarcoma genes](reports/Evidence%20risk%20flags%20for%20osteosarcoma%20genes.md) | December 2, 2026 | 3 |
 | [Engine cycle 4: which MTAP-selected drug trials could an osteosarcoma patient join?](reports/Engine%20cycle%204%20-%20MTAP-selected%20trials%20open%20to%20osteosarcoma.md) | December 2, 2026 | 5 |
+| [Dog genome re-analysis: what's available and what it would take](reports/Dog%20genome%20re-analysis%20scope.md) | December 2, 2026 | 4 |
+| [Copy-number changes in osteosarcoma, and how to test them as a kinase-pill biomarker](reports/Copy-number%20changes%20and%20the%20kinase-pill%20biomarker.md) | December 2, 2026 | 4 |
+| [Approved drugs worth testing in osteosarcoma](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md) | December 2, 2026 | 3 |
 | [A first pooled control dataset for osteosarcoma trials](reports/Osteosarcoma%20pooled%20control%20dataset.md) | December 2, 2026 | 4 |
 | [Do the leads predict survival? A test in open patient data](reports/Do%20the%20leads%20predict%20survival.md) | November 29, 2026 | 4 |
 | [Engine cycle 7: how common is CCNE1 amplification in relapsed osteosarcoma, and which trials could those patients join?](reports/Engine%20cycle%207%20-%20CCNE1%20amplification%20at%20relapse%20and%20the%20trials%20open%20to%20it.md) | November 28, 2026 | 5 |
@@ -37,14 +44,7 @@
 | [Engine cycle 13: in pet dogs with osteosarcoma, does tumour inflammation go with faster relapse?](reports/Engine%20cycle%2013%20-%20in%20pet%20dogs%20does%20tumour%20inflammation%20go%20with%20faster%20relapse.md) | November 26, 2026 | 2 |
 | [Engine cycle 11: do lung metastases keep the surface targets that new drugs aim at?](reports/Engine%20cycle%2011%20-%20do%20lung%20metastases%20keep%20the%20surface%20targets.md) | November 26, 2026 | 2 |
 | [Engine cycle 10: do the gene-change weaknesses hold up with real drugs?](reports/Engine%20cycle%2010%20-%20do%20the%20gene-change%20weaknesses%20hold%20up%20with%20real%20drugs.md) | November 26, 2026 | 2 |
-| [What's new in osteosarcoma research](reports/Whats%20new%20in%20osteosarcoma%20research.md) | November 20, 2026 | 3 |
-| [The osteosarcoma literature map: what 33,000 papers say, and what they don't](reports/Osteosarcoma%20literature%20map.md) | November 20, 2026 | 3 |
 | [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | November 20, 2026 | 4 |
-| [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | November 20, 2026 | 2 |
-| [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | November 20, 2026 | 4 |
-| [Dog genome re-analysis: what's available and what it would take](reports/Dog%20genome%20re-analysis%20scope.md) | November 20, 2026 | 3 |
-| [Copy-number changes in osteosarcoma, and how to test them as a kinase-pill biomarker](reports/Copy-number%20changes%20and%20the%20kinase-pill%20biomarker.md) | November 20, 2026 | 3 |
-| [Approved drugs worth testing in osteosarcoma](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md) | November 20, 2026 | 2 |
 
 ## Pages corrected in place (no change log), most recently changed first
 

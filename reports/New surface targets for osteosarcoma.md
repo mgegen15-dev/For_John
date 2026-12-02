@@ -5,7 +5,8 @@ normal-tissue medians, Human Protein Atlas surface annotation, ClinicalTrials.go
 statuses re-checked November 14, 2026). Script: `tools/surface_targets.py`. Full table:
 `data/osteosarcoma_surface_target_candidates.csv` (2,434 genes). Working notes:
 `research_notes/Surface targets/notes.md`. Updated November 19, 2026 with a protein-level check of the leads
-(`research_notes/Surface targets/protein_check.md`) and new trial records; see the change log.*
+(`research_notes/Surface targets/protein_check.md`) and new trial records, and corrected on December 2, 2026
+after an audit; see the change log.*
 
 ## Summary
 
@@ -15,15 +16,24 @@ tumour cell surface and is scarce in vital organs. We scored every surface prote
 appears in normal heart, brain, lung, gut and other vital tissues. Of the antigens already in
 osteosarcoma programmes, B7-H3 scores well, but HER2, GD2 synthase, IL11RA and EGFR score below
 average, because in these tumours they are expressed at low levels while being abundant in some
-normal tissues. The top hit, LRRC15, already has four registered trials, two of them recruiting,
-including one specifically in relapsed osteosarcoma. Below it the screen points to IFITM5,
-ADAM12, MRC2, PTK7 and CD248. This is RNA, not protein, from 88 diagnostic biopsies, compared
+normal tissues. The top hit, LRRC15, already has three registered treatment trials, two of them
+recruiting, including one specifically in relapsed osteosarcoma, plus an imaging study in other
+cancers. Below it the screen points to IFITM5, ADAM12, MRC2, PTK7 and CD248. This is RNA, not
+protein, from 88 primary-tumour samples, compared
 against adult tissue that contains no bone, so every lead needs checking in tumour tissue before
 anyone acts on it. A protein check in November 2026 found that, among the five leads, only LRRC15 has been measured as
 protein in patient osteosarcomas, in three studies of patient tumours (Cui 2020, O'Reilly 2026,
-Moquin-Beaudry 2026) plus one of patient-derived xenografts (Mooney 2026); PTK7 has been stained only in two
-xenografts and two cell lines, IFITM5 and ADAM12 have no human osteosarcoma protein data at all, and TMEM119, which our
+Moquin-Beaudry 2026) plus one of patient-derived xenografts (Mooney 2026); PTK7 has been detected only in two
+xenografts (by staining) and two cell lines (by Western blot), IFITM5 and ADAM12 have no human osteosarcoma protein data at all, and TMEM119, which our
 surface filter excluded, has surface staining in patient tumours.
+
+**Who can join the trials named here (registry, December 2, 2026).** The recruiting LRRC15 trial
+in relapsed osteosarcoma (NCT07357519) takes patients from age 12, but only from its second dose
+group onward; its first group is adults only. The planned SOT106 trial (NCT07801222) likewise
+starts with adults and admits patients from age 12 only after the first adult dose levels. The
+other antibody-drug conjugate trials named below that are open or active (the five PTK7 trials,
+the LRRC15 conjugate ZL-6201 and the MRC2 conjugate ADCE-D01) are for adults only (18 and over),
+and none of them names osteosarcoma among its conditions.
 
 **How to read the labels.** Key numbers carry one of these tags:
 - **(registry)**: read directly from an official registry or public database: ClinicalTrials.gov,
@@ -91,7 +101,7 @@ These numbers come from the same pipeline as the candidate list (our calculation
 
 | Target | Status (registry, November 14, 2026) | Tumour median TPM | % tumours expressing | Worst vital normal TPM | Score | Rank of 2,434 |
 |---|---|---|---|---|---|---|
-| **LRRC15** | 4 registered trials: 2 recruiting (one in relapsed osteosarcoma), 2 not yet recruiting | 220 | 97.7% | 0.8 (stomach) | **6.77** | **1** |
+| **LRRC15** | 3 registered treatment trials: 2 recruiting (one in relapsed osteosarcoma), 1 not yet recruiting; plus 1 imaging study in other cancers, not yet recruiting | 220 | 97.7% | 0.8 (stomach) | **6.77** | **1** |
 | **MMP14** | No osteosarcoma trial found | 1,629 | 100% | 237.5 (tibial artery) | 2.77 | 7 |
 | **CD276 / B7-H3** | ADC, CAR-T and imaging trials in osteosarcoma (13 in the drug map) | 196 | 100% | 41.8 (aorta) | 2.20 | 15 |
 | **CDH11** | No osteosarcoma trial found | 97 | 98.9% | 27.2 (lung) | 1.78 | 21 |
@@ -131,15 +141,17 @@ blood (neutrophils are full of alkaline phosphatase) and 52 TPM in liver (regist
 contains no bone, cartilage or osteoblast tissue. Any bone-restricted antigen therefore looks
 cleaner here than it is. That applies most of all to IFITM5 below.
 
-## Results: top 25 surface candidates outside the comparison set
+## Results: top 25 surface candidates, excluding the eight antigens with osteosarcoma programmes or proposals
 
 Ranked by therapeutic-window score (our calculation). This is the `rank_shortlist` column in the
-CSV: genes outside the comparison set, with plasma-membrane support (high or medium tier), after
-dropping genes the HPA classes as housekeeping. That filter mostly removes nuclear-pore, Golgi,
+CSV: genes other than the eight antigens with osteosarcoma programmes or proposals, with plasma-membrane
+support (high or medium tier), after dropping genes the HPA classes as housekeeping. LRRC15 is in
+it even though we also used it as a comparison gene; MMP14 and CDH11 fall out only because HPA
+puts them in the low surface tier. That filter mostly removes nuclear-pore, Golgi,
 lysosomal and cytochrome-P450 proteins that a membrane-prediction filter lets through. It also
 removes two genuine surface proteins, CD320 (the transcobalamin receptor) and MPZL1. All of them
 are still in the CSV (`rank_novel_surface` ignores the housekeeping filter), so the choice can be
-reversed. "Outside the comparison set" does not mean untested in osteosarcoma: see the notes on
+reversed. Being on this list does not mean untested in osteosarcoma: see the notes on
 SMO and ITGA4 below the table.
 
 | # | Gene | Tumour median TPM | % tumours expressing | Worst vital normal TPM (tissue) | Worst normal tissue overall | GTEx fibroblast TPM | log2 window | Score | HPA protein evidence | Surface tier |
@@ -171,12 +183,15 @@ SMO and ITGA4 below the table.
 | 25 | **PIGW** | 14 | 97.7% | 10.1 (Esophagus Mucosa) | 10 (Esophagus Mucosa) | 12.72 | 0.39 | 0.386 | IHC n/a, IF Approved | high |
 
 *† Already tested or proposed in osteosarcoma. SMO, a small-molecule drug target rather than an
-antibody antigen, was targeted by vismodegib in a completed NCI sarcoma trial that included
-extraskeletal osteosarcoma (NCT01154452). ITGA4 was the target of a planned natalizumab trial in
+antibody antigen, was targeted by vismodegib in a completed adult NCI sarcoma trial whose eligible
+conditions included metastatic, recurrent and extraskeletal osteosarcoma (NCT01154452, results
+posted; registry). ITGA4 was the target of a planned natalizumab trial in
 pulmonary-metastatic osteosarcoma (NCT03811886), withdrawn (registry).*
 
-All 25 have "evidence at protein level" in HPA, meaning the protein itself has been observed,
-not merely predicted from the transcript (registry). "IHC" and "IF" are HPA's own reliability
+All 25 are listed by HPA as having "evidence at protein level" (registry): the protein has been
+observed somewhere, not merely predicted from the transcript. For six of them (LRRC15, VANGL1,
+LHFPL2, ITGA4, EMP3 and TMEM101), HPA's own antibody work reaches only transcript level, so that
+call comes from other databases HPA draws on (registry). "IHC" and "IF" are HPA's own reliability
 grades for its antibody staining and immunofluorescence. `Enhanced` and `Supported` are the
 strong grades; `Uncertain` means HPA itself does not trust the staining. The IF grades come from
 a per-gene HPA download that is not in the published CSV (its `hpa_reliability_if` column is
@@ -224,23 +239,27 @@ exposure. LRRC15 and IFITM5 stay in the top three under every variant we tried.
 TPM in fibroblasts (our calculation). That is a 122-fold window as scored (272-fold on the raw
 medians, before the pseudocount), the best in the dataset. LRRC15 is a known ADC target, and
 AbbVie's samrotamab vedotin (ABBV-085) was an earlier attempt. ClinicalTrials.gov now lists four
-LRRC15 programmes (registry, November 14, 2026):
+LRRC15 trials, three of them treatment trials and one an imaging study (registry, November 14, 2026):
 
 - **LNTH-2403** (Lantheus), a lutetium-177-labelled anti-LRRC15 antibody, in a phase 1/2 trial
-  in **relapsed or refractory osteosarcoma** (NCT07357519): **recruiting** since February 2026.
+  in **relapsed or refractory osteosarcoma** (NCT07357519): **recruiting** since February 2026,
+  55 planned at two US sites; from age 12, except the first phase-1 group, which is 18 and over
+  (registry, December 2, 2026).
 - **ZL-6201** (Zai Lab), an LRRC15 ADC, phase 1a/b in sarcoma and selected solid tumours
-  (NCT07374848): **recruiting** since March 2026.
+  (NCT07374848): **recruiting** since March 2026; adults only (18 and over).
 - **SOT106** (SOTIO), an LRRC15 ADC, phase 1/2 in LRRC15-positive osteosarcoma and soft-tissue
   sarcoma (NCT07801222): **not yet recruiting** (planned start September 2026, not yet updated).
+  It starts with adults; patients from age 12 may join only after the first adult dose levels
+  have been cleared (registry, December 2, 2026).
 - **LNTH-2403** (Radiopharm Theranostics), an imaging and safety study in colorectal, head and
   neck, lung and triple-negative breast cancer (NCT07272642): **not yet recruiting**; it does not
   list sarcoma. The record names its drug "LNTH-2403 (177Lu-DOTA-DUNP19)", so it is the same
   lutetium-177 anti-LRRC15 antibody as in Lu-TARGO (registry, November 19, 2026). An earlier
   version of this report called it "NTH-2403" and could not confirm the match.
 
-Status on November 19, 2026 (registry): Lu-TARGO and ZL-6201 are recruiting; SOT106 is still not
-yet recruiting; none has posted results. A completed one-patient LRRC15 SPECT imaging study in
-Wuhan (NCT07651020) adds nothing.
+Status re-checked December 2, 2026 (registry): Lu-TARGO and ZL-6201 are recruiting; SOT106 is
+still not yet recruiting; none has posted results. Observational records that mention LRRC15,
+such as a completed one-patient SPECT imaging study in Wuhan (NCT07651020), are not counted.
 
 So this is not a new idea, and industry is ahead of the published osteosarcoma literature. The
 repository's evidence tables held 6 papers naming LRRC15 when this report was built (our
@@ -252,12 +271,17 @@ patient osteosarcomas:
 - **Cui et al., *J Orthop Res* 2020 (PMID 32902907; paper, abstract only).** On a tissue
   microarray, 63 of 69 osteosarcomas (91.3%) stained, 51 (74%) at 2+ or 3+ (percentage our
   calculation). Higher LRRC15 went with more metastasis, chemoresistance and shorter survival. The
-  abstract does not give the antibody or the primary/metastasis split.
+  abstract does not give the antibody or the primary/metastasis split. In the TARGET-OS cohort
+  this screen uses (85 patients with survival data), LRRC15 RNA showed no link with survival
+  (HR 0.97, 0.81–1.16; our calculation, `reports/Do the leads predict survival.md`); a surface
+  target does not have to predict outcome.
 - **O'Reilly et al., *Clin Cancer Res* 2026 (PMID 41627173; paper, full text).** 18 archived
   paediatric primary tumours stained with clone EPR8188(2): median H-score 113.5, range 0–236. In
   mice, LRRC15 RNA was limited to hair follicles, marrow mesenchymal stem cells and osteoblasts,
-  and LRRC15 CAR-T cells were active without detectable toxicity; tumours escaped by losing the
-  antigen.
+  and CAR-T cells recognising both mouse and human LRRC15 were active in mice with normal immune
+  systems, with no toxicity attributed to those tissues. Human LRRC15 CAR-T cells caused
+  graft-versus-host disease in some immunodeficient mice, and tumours that escaped treatment showed
+  little or no LRRC15 (antigen escape). We found no LRRC15 CAR-T trial in people (registry).
 - **Moquin-Beaudry et al., *Nat Commun* 2026 (PMID 42399228; paper, full text).** Spatial
   transcriptomics of 26 samples from 19 patients, including metastases and relapses: LRRC15 is
   part of a 9-gene osteosarcoma surface signature that holds at relapse, and its staining matched
@@ -280,7 +304,9 @@ have an assay.
 657 TPM in tumours, 88.6% expressing, 2.6 TPM in the worst vital tissue and **0.0 TPM in
 fibroblasts** (our calculation; GTEx registry). IFITM5 (also called BRIL) is an osteoblast
 membrane protein, and a recurrent variant in it causes osteogenesis imperfecta type V (paper,
-abstract only). We found no ClinicalTrials.gov study naming it (registry), and the osteosarcoma
+abstract only). We found no interventional trial of any agent directed at it; the only
+ClinicalTrials.gov record naming IFITM5 is an observational study of osteogenesis imperfecta
+(registry), and the osteosarcoma
 literature has 9 papers naming it (our calculation). On these numbers it has the cleanest window
 of any surface protein here that no programme targets yet. The biology is coherent: osteosarcoma
 is a tumour of the osteoblast lineage. **But GTEx has no bone.** IFITM5's expression in normal
@@ -296,7 +322,12 @@ osteosarcoma surface signature by RNA could not stain it because no validated an
 available (paper, full text; PMID 42399228). A preprint reports that the osteoblastic cell state
 is dampened in metastases and after treatment (preprint, abstract only; Tanaka et al., bioRxiv
 2026), so an osteoblast protein may be lower in exactly the lesions a drug would treat (our
-inference). Since no antibody is ready, the cheapest next step is RNA in-situ staining of tumours,
+inference). Our own later RNA comparison points the same way, weakly: IFITM5 was lower in the
+tumour cells of four lung metastases than in eleven primary tumours (−1.58, −2.91 to −0.26), which
+with four samples is a flag to check, not a finding (our calculation; `reports/Engine cycle 11 -
+do lung metastases keep the surface targets.md`). In our exploratory survival screen of the same
+TARGET-OS cohort, higher IFITM5 RNA went with somewhat worse survival (HR 1.23, 1.04–1.47), which
+did not pass our multiple-testing threshold (q = 0.15; our calculation). Since no antibody is ready, the cheapest next step is RNA in-situ staining of tumours,
 metastases and paediatric growth plate.
 
 ### 3. ADAM12: modest expression, good specificity on our main measure
@@ -320,19 +351,24 @@ investing.
 The window is modest (2.3-fold), and PTK7 is also 116 TPM in uterus and 72 TPM in fibroblasts,
 so its rank depends on which tissues count. What makes it a lead is that **three PTK7-directed
 ADCs are in phase 1 now**: HWK-007 (NCT07444814), KIVU-107 (NCT07229313) and DAY301
-(NCT06752681), all recruiting (registry). They follow Pfizer's earlier PTK7 ADC, PF-06647020,
+(NCT06752681), all recruiting (registry). **All of the current PTK7 trials named in this section,
+including IDE034 and LY4175408 below, are open to adults only (18 and over), and none names
+osteosarcoma among its conditions (registry, December 2, 2026).** Testing these drugs in
+osteosarcoma in children and teenagers would first need laboratory work or a new trial (our
+inference). They follow Pfizer's earlier PTK7 ADC, PF-06647020,
 whose trials are completed (NCT02222922; NCT03243331, with gedatolisib); the later
 AbbVie trial of the same drug, cofetuzumab pelidotin, in PTK7-expressing lung cancer
-(NCT04189614) was **terminated** for "strategic considerations" (registry). KIVU-107 lists sarcoma
-among eligible tumours. We have no evidence that any sarcoma patient has been dosed. Two more
+(NCT04189614) was **terminated** for "strategic considerations" (registry). KIVU-107's record
+lists sarcoma among its keywords and is open to adults with any advanced solid tumour. We have no
+evidence that any sarcoma patient has been dosed. Two more
 PTK7 programmes were found on November 19, 2026 (registry): **IDE034** (IDEAYA, NCT07503808), a
 B7-H3 × PTK7 bispecific ADC in carcinomas whose tumours express both antigens, recruiting; and
-**LY4175408** (Lilly, NCT07046923), active and not recruiting, which is **possibly PTK7-directed
-(inferred)**: the record does not name its target, but it excludes patients who had a PTK7 ADC
-with a topoisomerase I inhibitor payload. Neither lists osteosarcoma.
+**LY4175408** (Lilly, NCT07046923), active and not recruiting. On November 19 its record did not
+name a target, so we called it possibly PTK7-directed; its official title now describes it as an
+ADC targeting PTK7-expressing tumour cells (registry, December 2, 2026). Neither lists osteosarcoma.
 
-PTK7's **protein evidence is partial**: two osteosarcoma xenografts (one from a relapse) and two
-cell lines stained positive, and a paediatric normal-tissue array was negative or weak in every
+PTK7's **protein evidence is partial**: two osteosarcoma xenografts (one from a relapse) stained
+positive by immunohistochemistry and two cell lines were positive by Western blot, and a paediatric normal-tissue array was negative or weak in every
 organ (paper, full text; Lee et al., *Cell Rep Med* 2023, PMID 37343516), and the 2026 xenograft
 proteomics study names it (paper, full text). **No series of patient osteosarcomas has been
 stained for PTK7.** Cheapest next step: stain an osteosarcoma tissue array with the clinical-trial
@@ -369,8 +405,13 @@ different kind of agent, such as an ADC, and a reason to expect a different resu
 ### Also worth a look
 
 **MRC2** (Endo180/uPARAP; 436 TPM, 100% of tumours, `Enhanced` IHC) is a collagen-internalising
-receptor. It internalises by design, which is what an ADC needs. We found no clinical
-programme, but **preclinical MRC2 ADCs exist, including one developed for sarcoma**. Evans et
+receptor. It internalises by design, which is what an ADC needs, and **an MRC2 ADC is already in
+people**: ADCE-D01 (Adcendo), an anti-uPARAP antibody linked to a topoisomerase I inhibitor, is in
+a first-in-human phase 1/2 trial in adults (18 and over) with metastatic or unresectable
+soft-tissue sarcoma (NCT06797999, recruiting since June 2025; registry, December 2, 2026). It does
+not list osteosarcoma. Our trial search missed it because the record names the target only as
+uPARAP, another name for MRC2, never as MRC2. **Preclinical MRC2 ADCs also exist, including one
+developed for sarcoma**. Evans et
 al., *Mol Cancer Ther* 2023 (PMID 36399638) reported tumour regression and less metastatic
 spread to lungs, liver and lymph nodes in a sarcoma xenograft. They also reported strong MRC2
 staining in many of 625 soft-tissue sarcomas, and gene-expression data showing higher MRC2 in
@@ -383,7 +424,17 @@ against 6.7 TPM). It is interesting for NK-cell approaches rather than ADCs, but
 stress-induced and shed, so surface levels are unstable. **EPHB2** and **EPHA3** both score
 above EPHA2 (1.05 and 0.73 against −0.94). **ROBO1** has three CAR-NK trials (NCT03931720,
 NCT03941457, NCT03940820), all from one sponsor, started in 2019 and now of unknown status
-(registry), which is a reason for caution.
+(registry), which is a reason for caution. In our own exploratory survival screen of the same
+TARGET-OS cohort, higher ROBO1 RNA went with worse survival (HR 1.80, 1.21–2.68, q = 0.08; our
+calculation, `reports/Do the leads predict survival.md`); it was not chosen in advance, so it
+needs checking in another cohort.
+
+**ROR2** (shortlist rank 55 here, held back by 50 TPM in GTEx sigmoid colon) and **CADM1** (rank
+30) both look better at protein level than their RNA ranks (our calculation for the ranks). ROR2
+ranked 2nd of 190 candidates in the 2026 xenograft proteomics study, with virtually no staining in
+25 normal paediatric tissues (paper, full text; PMID 42647168). A CADM1 ADC with a tesirine payload
+shrank all six CADM1-expressing osteosarcoma xenografts tested, with complete responses in three
+(paper, abstract only; Wang et al., *Mol Cancer Ther* 2026, PMID 41517891).
 
 ### Candidates that are probably artefacts
 
@@ -395,9 +446,9 @@ receptor, not on HPA. CSF1R is a macrophage marker; targeting it is a tumour-mic
 strategy, not an antigen strategy. **SDC2**, **EMP3**, **SLC1A5** and **SLC16A1** are broadly
 expressed and their windows are under 2-fold.
 
-The housekeeping filter matters more than its size suggests. Eight housekeeping-flagged genes
+The housekeeping filter matters more than its size suggests. Ten housekeeping-flagged genes
 fall within the first 30 places of the unfiltered list (NDC1 at 4, CYP20A1, TMEM50A, LAPTM4A at
-13, MPZL1, CD320, TMEM65, NUS1). Most are not plausible antibody targets: NDC1 is a nuclear-pore
+13, MPZL1, CD320, TMEM65, NUS1, SLC39A6 and SLC17A5 at 29). Most are not plausible antibody targets: NDC1 is a nuclear-pore
 protein that passes the surface filter only because HPA lists the plasma membrane as a secondary
 location.
 
@@ -421,10 +472,15 @@ IFITM5 and ALPL are directly affected. The windows of bone-restricted antigens a
 Osteosarcoma occurs at the adolescent growth spurt, when bone is remodelling fast. A target that
 is quiet in adult tissue may be active in a growing child.
 
-**TARGET-OS is small and nearly all diagnostic biopsies.** 88 samples, all primary tumour.
+**TARGET-OS is small and all primary tumour.** 88 samples, all labelled primary tumour; the open
+metadata do not say whether each was taken before or after chemotherapy.
 Osteosarcoma kills mainly through lung metastases that appear after chemotherapy, and antigen
 expression can change under treatment and at metastatic sites. Nothing here shows whether these
-targets are still expressed in relapsed, metastatic disease. With n = 88, the 95% confidence
+targets are still expressed in relapsed, metastatic disease. Our own later RNA comparison of 29
+lung metastases with 51 primary tumours found no clear drop in LRRC15, though a modest drop was
+not ruled out; PTK7 and ADAM12 were inconclusive; and IFITM5 was lower in the tumour cells of four
+metastases, a flag to check rather than a finding (our calculation; `reports/Engine cycle 11 - do
+lung metastases keep the surface targets.md`). With n = 88, the 95% confidence
 interval on a "% of tumours expressing" figure is about ±6 points near 90% and ±10 points near
 50% (our calculation).
 
@@ -462,8 +518,10 @@ some genes. The counts also inherit the text-mining limits described in the lite
 **The trial search matches text, not curated target fields.** ClinicalTrials.gov has no
 structured "target" field, so a target is counted when its name appears in a study's text. That
 misses programmes that never name the target and can over-count studies that mention a gene only
-as a biomarker. The specific NCT numbers quoted above were read individually on November 14,
-2026.
+as a biomarker. It also misses a target that a record calls only by another name: our search
+did not know MRC2's other names and so missed the recruiting ADCE-D01 trial. The specific NCT
+numbers quoted above were read individually on November 14, 2026; the ages and statuses given
+with a December 2 date were re-read then.
 
 ## Reproducing this
 
@@ -487,19 +545,27 @@ In rough order of value per unit effort:
    plate, stained for LRRC15, PTK7, TMEM119 and CD109, with IFITM5 by RNA in-situ staining (no
    validated antibody exists) and ADAM12 with two HPA antibodies side by side, would settle most of
    the open protein questions. COG's and St. Jude's osteosarcoma arrays already exist. For MRC2, start from
-   the published sarcoma staining (PMID 36399638).
+   the published sarcoma staining (PMID 36399638) and ask Adcendo whether ADCE-D01 can be tested
+   in osteosarcoma models.
 2. **Normal paediatric bone and growth-plate expression** for IFITM5 and any other
    bone-restricted candidate. Without it, the top of this list cannot be assessed for safety.
 3. **Follow the LRRC15 trials**, especially the recruiting osteosarcoma trial of LNTH-2403
-   (NCT07357519).
-4. **Ask whether PTK7 ADCs can be tested in osteosarcoma.** Three are in phase 1, plus the
-   B7-H3 × PTK7 conjugate IDE034, and KIVU-107 already lists sarcoma. This needs no new molecule.
+   (NCT07357519), which takes patients from age 12 except in its first, adults-only group.
+4. **Ask whether PTK7 ADCs can be tested in osteosarcoma models.** Three are in phase 1, plus the
+   B7-H3 × PTK7 conjugate IDE034, and KIVU-107 is open to adults with any advanced solid tumour.
+   All of these trials are for adults only and none names osteosarcoma, so this means laboratory
+   work or a new trial, not a trial a child can join today. It needs no new molecule.
 5. **Single-cell or spatial data** to settle which signals are tumour and which are stroma or
    macrophage.
 6. **Relapsed and metastatic samples**, since that is the disease that needs treating.
 
 ## Change log
 
+- **December 2, 2026.** Corrected after a deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`) and a ClinicalTrials.gov re-check:
+  - **MRC2:** "no clinical programme" was wrong. The anti-uPARAP (MRC2) ADC ADCE-D01 is recruiting adults with soft-tissue sarcoma (NCT06797999); our search missed it because the record never says MRC2.
+  - **Who can join:** added that the PTK7 trials, ZL-6201 and ADCE-D01 are adults only and do not name osteosarcoma, and that the LNTH-2403 osteosarcoma trial and SOT106 admit patients from age 12 only after a first adult group. LY4175408's record now names PTK7.
+  - **Counts and wording:** LRRC15 has three treatment trials plus an imaging study, not "four trials"; ten, not eight, housekeeping genes in the first 30; "88 primary-tumour samples", not "diagnostic biopsies"; the top-25 heading no longer says "outside the comparison set" (LRRC15 is in it); HPA's protein-level call for six genes comes from other databases; PTK7 cell lines were Western blot, not staining; IFITM5 has no interventional trial (one observational record names it); SMO trial conditions stated in full; the LRRC15 CAR-T mouse results given with their limits.
+  - **Our newer results added:** engine cycle 11 (lung metastases) for LRRC15, PTK7, ADAM12 and IFITM5; the survival analysis for LRRC15, IFITM5 and ROBO1; ROR2 and CADM1 protein data from the protein check.
 - **November 20, 2026.** Consistency fixes: the protein summary now says "among the five leads" (TMEM119, which also has patient staining, is not one of the five); the LRRC15 protein evidence is counted the same way as in the ranked leads (three studies of patient tumours plus one of PDXs); PTK7 staining is described as two xenografts and two cell lines; the PTK7 paper count now gives both bases (fewer than five in our tagged set; one PubMed record for "PTK7 AND osteosarcoma").
 - **November 13, 2026.** First version.
 - **November 14, 2026.** Revised after an independent audit

@@ -35,8 +35,8 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
    - [Brief](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) · [Approved drugs](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md)
 5. **One antibody-drug conjugate slowed relapsed osteosarcoma in a randomized trial, and LRRC15 is now confirmed as protein.** *Lead.*
    - A B7-H3 conjugate beat chemotherapy in a randomized phase 3 in relapse (5.5 against 1.4 months without progression), with heavier side effects. It was one open-label trial in China; whether it helps people live longer is not yet known.
-   - Our screen of 88 tumours against 54 normal tissues ranked LRRC15 top; three studies have stained it as protein in patient tumours, and three registered treatment trials target it (one only for relapsed osteosarcoma), plus an imaging study.
-   - PTK7 ranked high too, but no series of patient tumours has been stained for it.
+   - Our screen of 88 tumours against normal tissues ranked LRRC15 top; three studies have stained it as protein in patient tumours, and three registered treatment trials target it (one only for relapsed osteosarcoma, which takes patients from age 12 after a first, adults-only group), plus an imaging study.
+   - PTK7 ranked high too, but no series of patient tumours has been stained for it, and its drug trials are for adults only and do not name osteosarcoma.
    - [Surface targets](reports/New%20surface%20targets%20for%20osteosarcoma.md) · [What's new](reports/Whats%20new%20in%20osteosarcoma%20research.md)
 6. **Part of the literature is unreliable.** *Confirmed.*
    - Since 2010, 8.7% of microRNA-type osteosarcoma papers have been retracted, against 1.0% of other papers.
