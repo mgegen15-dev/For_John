@@ -38,7 +38,7 @@ The grouping takes the first matching keyword in each free-text reason, so mixed
 | Status | Trials | Patients | What the number means |
 |---|---|---|---|
 | Terminated | 65 | about 1,970 | Actually enrolled: 1,813 in 63 trials that report an actual count, plus 154 planned in 2 trials that report only an estimate |
-| Suspended | 8 | 1,521 | **Planned**, not enrolled. 1,122 of these are COG AOST2032 (cabozantinib, NCT05691478), suspended in October 2026 to "extend the observation period for current patients"; the registry has listed it as recruiting again since November 23, 2026, after this count was made |
+| Suspended | 8 | 1,521 | **Planned**, not enrolled. 1,122 of these are COG AOST2032 (cabozantinib, NCT05691478), suspended in October 2026 to "extend the observation period for current patients"; the registry has listed as recruiting again in a registry update submitted November 23, 2026 (on December 2, 201 of its 205 sites were still marked suspended), after this count was made |
 | Withdrawn | 26 | 0 | Withdrawn trials enrolled nobody |
 
 Some cases are telling. Ipsen's 2024 cabozantinib maintenance trial CabOSTar (NCT06341712) closed after 10 patients because of "ongoing recruitment challenges" (registry). Merck's robatumumab IGF-1R trial (NCT00617890) enrolled 219 people before stopping "for strategic reasons, not for a safety concern" (registry). It did post results, which are used in the pooled control dataset. Iovance's TIL trial in children (NCT06566092) closed after 5 patients (registry).
@@ -161,4 +161,4 @@ That leaves 21 trials and about 810 patients with no results found (our calculat
 - "About 7 to 9" stopped for lack of efficacy became "about 5 to 9", the range the text's own reasoning supports; "five to six times" became "five to nine times".
 - "The five largest" randomized trials became "the five largest whose status is unknown"; the largest overall include recently updated trials.
 - The 23 unpublished trials: 6 have unknown status, so "ended" became "ended, or were due to end".
-- After a further independent check (December 2): NCT01258634 stopped after its lead investigator left, so poor recruitment in osteosarcoma-only trials is "10 or 11"; AOST2032, counted here as suspended, has been listed as recruiting again since November 23, 2026.
+- After a further independent check (December 2): NCT01258634 stopped after its lead investigator left, so poor recruitment in osteosarcoma-only trials is "10 or 11"; AOST2032, counted here as suspended, is listed as recruiting again (registry update submitted November 23, 2026).

@@ -193,7 +193,7 @@ Pooling patient-level data from the two trials could tell these apart.
 
 | Trial | Question | Status |
 |---|---|---|
-| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Recruiting again since November 23, 2026 (registry)**, although on December 2 most of its sites (201 of 205) were still listed as suspended. It was suspended in October 2026, with the reason "Extend the observation period for current patients". The dose-finding part closed in May 2025. We found no public explanation for the pause |
+| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Listed as recruiting again in a registry update submitted November 23, 2026**, although on December 2 most of its sites (201 of 205) were still listed as suspended. It was suspended in October 2026, with the reason "Extend the observation period for current patients". The dose-finding part closed in May 2025. We found no public explanation for the pause |
 | Ipsen CabOSTar (NCT06341712) | Cabozantinib vs supportive care for residual disease after first-line treatment | **Terminated** after 10 patients (November 2024 – February 2026) for recruitment problems. Results posted 29 October 2026 contain **no efficacy data**: every efficacy outcome says the planned analyses "were not performed as the study was terminated early"; only adverse events are reported, for 5 patients on cabozantinib and 3 on supportive care alone (registry, 19 November 2026) |
 | FOSTER-CabOS, part of the FOSTER platform (NCT07871864) | 12 cycles (about 12 months) of cabozantinib vs supportive care after first-line treatment, 8 European countries. The 530 planned patients are for the whole FOSTER platform, not FOSTER-CabOS alone | **Recruiting** since 7 October 2026 |
 | Léon Bérard (NCT04055220) | Regorafenib maintenance vs observation after first-line treatment, bone sarcomas, 168 planned | Recruiting since 2020 |
@@ -244,7 +244,7 @@ Pooling patient-level data from the two trials could tell these apart.
 - **Most biomarker findings are exploratory.** They come from single trials of 28–105 patients, with many tests and no correction for multiple comparisons.
 - **Several sources were read only as abstracts.** These include REGOBONE, SARC024, the sorafenib trials and most lab studies, and each is labelled above. Most preclinical papers were not re-checked by the audit. The Europe PMC full-text service returned errors this session; full texts came from PMC where open.
 - **Guideline wording is secondhand.** The NCCN and ESMO wording came from a trial-protocol quote found by web search. Protocol PDFs on cdn.clinicaltrials.gov could not be reached from this workspace.
-- **AOST2032.** The reason for its October 2026 pause is only the one-line registry entry, and it was listed as recruiting again on November 23, 2026; we found no public statement.
+- **AOST2032.** The reason for its October 2026 pause is only the one-line registry entry, and it was listed as recruiting again in a registry update submitted on November 23, 2026; we found no public statement.
 - **Searches not done.** Chinese trial registries and Chinese-language journals were not searched, so front-line apatinib or anlotinib work registered only in China may be missing. "No trial found" statements cover ClinicalTrials.gov only.
 - **Comparisons are rough.** Cross-trial comparisons mix drugs, doses, ages, endpoints and lines of therapy. Prices are cash or list prices.
 - **ADVL1622.** The osteosarcoma results come from registry postings; we found no peer-reviewed paper.
@@ -260,7 +260,7 @@ Pooling patient-level data from the two trials could tell these apart.
 
 **December 2, 2026.** Updated after the deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).
 
-- **AOST2032 (NCT05691478)**, described here as suspended, has been listed as recruiting again since November 23, 2026; the text now says so, notes that 201 of its 205 sites were still listed as suspended on December 2, and no longer calls the trial paused.
+- **AOST2032 (NCT05691478)**, described here as suspended, is listed as recruiting again in a registry update submitted November 23, 2026; the text now says so, notes that 201 of its 205 sites were still listed as suspended on December 2, and no longer calls the trial paused.
 - **Pill-treated pool:** about 309 raised to about 320, now counting OLIE's 14 crossovers to lenvatinib.
 - **Survival in the pill + IE trials:** OLIE's 14 of 41 crossovers added; OAIE's HR 1.48 now marked not statistically significant instead of "favoured IE alone".
 - **Pooled comparison:** "clearly beat other single agents" softened to a cross-trial comparison plus the two placebo-controlled trials; the undefined "12%" replaced by the 14.2% given just before.

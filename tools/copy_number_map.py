@@ -115,7 +115,7 @@ PUBLISHED = {
     ("KIT", "amp"): [f"15% (11 samples) {MSK}"],
     ("4q12_amp", "amp"): [f"20% (13 of 66 patients) {MSK}"],
     ("vegfr_any_amp", "amp"): [f"at least 40% PDGFRA or VEGFA amplified {MSK}"],
-    ("FGFR1", "amp"): ["9.6% (24 of 275 bone osteosarcomas) by FISH, Amary 2014 (paper, full text; PMC4303166)"],
+    ("FGFR1", "amp"): ["8.7% (24 of 275 bone osteosarcomas; the paper's text prints 9.6%) by FISH, Amary 2014 (paper, full text; PMC4303166)"],
     ("MYC", "amp"): [f"39% {SAY}", f"17% altered {FMI}"],
     ("CCNE1", "amp"): [f"33% {SAY}", f"8% (6 samples) {MSK}"],
     ("CDK4", "amp"): [f"11% {SAY}", f"14% (9 of 66) {MSK}"],
@@ -685,7 +685,7 @@ TRIALS = [
     ("REGOBONE", "regorafenib", "randomized 2:1 vs placebo", 26, 12, 10,
      "paper, abstract only", "PMID 30477937: 43 randomized (29 regorafenib, 14 placebo); "
      "26 and 12 efficacy-evaluable, used here (registry NCT02389244 has no posted results)"),
-    ("OLIE", "lenvatinib + IE", "randomized vs IE", 40, 41, 0,
+    ("OLIE", "lenvatinib + IE", "randomized vs IE", 40, 41, 14,
      "registry", "NCT04154189 participant flow"),
     ("OAIE", "apatinib + IE", "randomized 2:1 vs IE", 53, 28, 0,
      "paper, full text", "PMC12647724 / NCT05277480"),
