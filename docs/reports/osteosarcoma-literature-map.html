@@ -45,7 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#three-findings">Three Findings</a></li><li class="l1"><a href="#how-the-literature-has-changed">How the Literature Has Changed</a></li><li class="l1"><a href="#trials-against-the-evidence-behind-them">Trials Against the Evidence Behind Them</a></li><li class="l1"><a href="#orphan-targets-strong-literature-a-drug-exists-no-trial">Orphan Targets: Strong Literature, a Drug Exists, No Trial</a></li><li class="l1"><a href="#close-reading-do-the-four-strongest-orphan-targets-hold-up">Close Reading: Do the Four Strongest Orphan Targets Hold Up?</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#reproducing-this">Reproducing This</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Report · Updated November 20, 2026 · 15 min read</p>
+    <p class="crumb">Report · Updated December 2, 2026 · 16 min read</p>
+    <p class="crumb reviewed">Last independently checked December 2, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>The Osteosarcoma Literature Map: What 33,000 Papers Say, and What They Don&#x27;t</h1>
     <p><em>Step 2 of the For John dot-connecting plan. Built November 13–14, 2026 from every PubMed paper with &quot;osteosarcoma&quot; in its title or abstract (33,242 papers; 29,720 excluding reviews), with genes tagged by NCBI's PubTator3 text-mining service and corrected where we found it wrong. Each gene is linked to the 603 interventional trials in the trials report and to the NIH grants in the funding report. Data: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_gene_evidence.csv"><code>data/osteosarcoma_gene_evidence.csv</code></a> (1,487 genes named in at least 5 non-review papers), <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_paper_tags.csv"><code>data/osteosarcoma_paper_tags.csv</code></a> (one row per paper), <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_literature_periods.csv"><code>data/osteosarcoma_literature_periods.csv</code></a> (the period table below), <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/drug_targets_curated.json"><code>data/drug_targets_curated.json</code></a> (drug-to-target map). Scripts: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/literature_fetch.py"><code>tools/literature_fetch.py</code></a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/literature_map.py"><code>tools/literature_map.py</code></a>.</em></p>
     <h2 id="summary">Summary</h2>
@@ -62,7 +63,7 @@
     <ol>
     <li><strong>Trials follow available drugs more than osteosarcoma biology.</strong> The most-trialled targets are blood-vessel receptors hit by multi-kinase pills: VEGFR2 in 57 trials, PDGFRB in 32 and KIT in 31 (our calculation). Relatively few osteosarcoma papers name these receptors themselves (42 to 68 each), although the drugs have a literature of their own that a gene count does not capture. Meanwhile FAK (PTK2), DKK1, MDM2 and cyclin E1 (CCNE1), each with a substantial literature that includes animal and patient data and a drug in clinical use or testing elsewhere, have <strong>no registered human osteosarcoma trial as of November 14, 2026</strong> (registry).</li>
     <li><strong>A measurable share of the literature is unreliable.</strong> Since 2010, <strong>244 of 2,816 microRNA, lncRNA and circRNA papers (8.7%, 95% CI 7.7–9.8%) have been retracted, against 167 of 16,121 other papers (1.0%, 95% CI 0.9–1.2%)</strong>, an 8.4-fold difference (our calculation, retraction status from PubMed). These papers peaked in 2015–2019, when they were 20% of osteosarcoma research output.</li>
-    <li><strong>NIH funds work on two orphan targets that has not reached a human trial.</strong> NIH funds osteosarcoma grants on FAK inhibition (Colorado State, R37) and on DKK-1 (Albert Einstein College of Medicine, R01; Texas A&amp;M, R21) (registry). Drugs against both exist. Defactinib, a FAK inhibitor, received FDA accelerated approval on May 8, 2025, co-packaged with avutometinib, for KRAS-mutated recurrent low-grade serous ovarian cancer (registry). Colorado State lists a study giving defactinib to dogs with lung-metastatic osteosarcoma (press release only: web listing; status and results not found). We found no record of DKN-01 (sirexatamab), the anti-DKK1 antibody, being given to a dog.</li>
+    <li><strong>NIH funds work on two orphan targets that has not reached a human trial.</strong> NIH funds osteosarcoma grants on FAK inhibition (Colorado State, R37, to 2030) and on DKK-1 (Texas A&amp;M, R21, to December 2027); an Albert Einstein College of Medicine R01 on DKK-1 ran from 2021 to June 2026 (registry). Drugs against both exist. Defactinib, a FAK inhibitor, received FDA accelerated approval on May 8, 2025, co-packaged with avutometinib, for KRAS-mutated recurrent low-grade serous ovarian cancer (registry). Colorado State lists a study giving defactinib to dogs with lung-metastatic osteosarcoma (press release only: web listing; status and results not found). We found no record of DKN-01 (sirexatamab), the anti-DKK1 antibody, being given to a dog. Texas A&amp;M's NIH-funded programme is developing a canine DKK1 morpholino intended for trials in pet dogs (registry).</li>
     </ol>
     <h2 id="how-the-literature-has-changed">How the Literature Has Changed</h2>
     <div class="tablewrap"><table>
@@ -262,13 +263,13 @@
     <td>36 (16 / 12 / 0)</td>
     <td>DKN-01 (sirexatamab)</td>
     <td>None</td>
-    <td>2: R01, Albert Einstein College of Medicine; R21, Texas A&amp;M</td>
+    <td>1 current: R21, Texas A&amp;M (to December 2027); an Albert Einstein College of Medicine R01 ran 2021 to June 2026</td>
     </tr>
     <tr>
     <td>Cyclin E1 (CCNE1)</td>
     <td>34 (11 / 20 / 0)</td>
     <td>CDK2 inhibitors (BLU-222, INX-315)</td>
-    <td>None in osteosarcoma; the one sarcoma-eligible trial (BLU-222, NCT05252416) was terminated</td>
+    <td>None specific to osteosarcoma; BLU-222 (NCT05252416) was terminated, but basket trials of INX-315 (NCT05735080, adults) and the PKMYT1 inhibitor lunresertib (NCT04855656, from age 12) accept any advanced solid tumour with CCNE1 amplification (see engine cycle 7)</td>
     <td>None</td>
     </tr>
     <tr>
@@ -282,7 +283,7 @@
     <td>IL-6</td>
     <td>270 (95 / 71 / 8)</td>
     <td>Tocilizumab, siltuximab</td>
-    <td>No trial tests IL-6 blockade as therapy. One immunotherapy combination trial (NCT04616248) lists tocilizumab, apparently to manage side effects</td>
+    <td>No trial tests IL-6 blockade as therapy. One phase 1 immunotherapy combination trial for adults with several cancers, including bone sarcoma (NCT04616248), gives tocilizumab in one cohort; the registry does not say why</td>
     <td>1: K08, Nationwide Children's, 2016–2020, ended (shared with IL-8)</td>
     </tr>
     <tr>
@@ -332,7 +333,7 @@
     </tr>
     <tr>
     <td><strong>FAK (PTK2)</strong></td>
-    <td>Moderate; most immediately actionable</td>
+    <td>Moderate; the most immediately testable in animals</td>
     <td>Defactinib itself reduced lung metastasis in mice: in an orthotopic model (143B cells engineered to overexpress LOX, injected into the shin bone), 2 of 6 treated mice developed lung metastases against 6 of 6 untreated (P = 0.03), with no change in primary tumour weight; the paper prints the dose as 50 μg/kg twice daily, which is unusually low (paper, full text; Genes &amp; Diseases 2023, PMID 37013056). Separately, PF-562271, an oral FAK inhibitor that reached phase 1, halved growth of subcutaneous 143B xenografts (n = 6 per group), without a metastasis endpoint (paper, full text; PMID 28406574). Colorado State lists a study giving defactinib to dogs with lung-metastatic osteosarcoma (press release only: web listing; status and results not found). Activated FAK is high in 62% of tumours (33 of 53), and it predicted outcome only in the 33 patients with metastases (paper, full text; PMID 28846700)</td>
     <td>The defactinib mouse result is small (6 mice per group), uses one engineered cell line and an unusual dose. Only about 12 of 105 papers actually block FAK. The close reading listed eight papers that seemed to contradict FAK's role; full-text reading of five found them narrow or off-topic, and none tests a FAK inhibitor and reports failure</td>
     <td>Independent replication of the defactinib metastasis result in an unengineered model, at a standard dose and after removal of the primary tumour; the status and results of the Colorado State dog study</td>
@@ -353,7 +354,7 @@
     </tr>
     </tbody>
     </table></div>
-    <p><strong>What this changes.</strong> MDM2, which looked like the strongest orphan by paper count, is the weakest case for a trial in the patients who need one most. FAK and DKK1, the two targets NIH already funds, have the best evidence, and they have opposite strengths. For FAK, defactinib itself reduced lung metastasis in one small mouse study (2 of 6 against 6 of 6; PMID 37013056), and Colorado State lists a study giving it to dogs, though its status and results are unconfirmed. For DKK1, there is mouse evidence against metastasis in the same implant, amputate and watch design a dog study would copy, but we found no record of a dog receiving DKN-01. The cheapest high-value steps this map points to are finding out whether the listed Colorado State defactinib study ran and what it showed, and testing DKN-01 in dogs. The pet-dog brief (<a href="../briefs/brief-pet-dog-trial-of-fak-or-dkk1-blockade.html"><code>briefs/Brief - pet dog trial of FAK or DKK1 blockade.md</code></a>) sets this out.</p>
+    <p><strong>What this changes.</strong> MDM2, which looked like the strongest orphan by paper count, is the weakest case for a trial in the patients who need one most. FAK and DKK1, the two targets NIH already funds, have the best evidence, and they have opposite strengths. For FAK, defactinib itself reduced lung metastasis in one small mouse study (2 of 6 against 6 of 6; PMID 37013056), and Colorado State lists a study giving it to dogs, though its status and results are unconfirmed. For DKK1, there is mouse evidence against metastasis in the same implant, amputate and watch design a dog study would copy, but we found no record of a dog receiving DKN-01. Texas A&amp;M's NIH-funded programme is developing a canine DKK1 morpholino intended for trials in pet dogs. In 59 dogs given standard treatment, tumour DKK1 RNA did not go with faster relapse (our calculation; engine cycle 13), which does not test whether blocking DKK1 helps. The cheapest high-value steps this map points to are finding out whether the listed Colorado State defactinib study ran and what it showed, and testing a DKK1 blocker in dogs (DKN-01, or the canine morpholino once ready). The pet-dog brief (<a href="../briefs/brief-pet-dog-trial-of-fak-or-dkk1-blockade.html"><code>briefs/Brief - pet dog trial of FAK or DKK1 blockade.md</code></a>) sets this out.</p>
     <p><strong>Across all four</strong>: for FAK and DKK1, the only published study we found of the clinical drug itself in an osteosarcoma model is the small defactinib study above (PMID 37013056); we found none for DKN-01, whose mouse data use a different antibody, BHQ880, and a morpholino. MDM2 inhibitors, including clinical-stage ones, have been tested, but almost only in the SJSA-1 cell line. For cyclin E1, we found no report of any CDK2 inhibitor being tested. Studies of whether blocking a target prevents metastasis, the thing that kills patients, are rare for all four.</p>
     <h2 id="limits">Limits</h2>
     <ul>
@@ -396,6 +397,15 @@
     <li>MDM2: the 7% of 83 figure now sits beside MSK's 14% of 66 and TARGET-OS's 2.5% of 81, with their sources.</li>
     </ul>
     </li>
+    <li><strong>December 2, 2026.</strong> Revised after a deep audit (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_M_legacy_reports_2026-12-02.md"><code>research_notes/Audit/audit_M_legacy_reports_2026-12-02.md</code></a>):
+    <ul>
+    <li>Cyclin E1: the row no longer says the only sarcoma-eligible trial was terminated. Basket trials of INX-315 (NCT05735080) and lunresertib (NCT04855656) accept any advanced solid tumour with CCNE1 amplification.</li>
+    <li>DKK1 grants: the Albert Einstein R01 ended in June 2026 and is now described in the past tense; the Texas A&amp;M R21 runs to December 2027.</li>
+    <li>DKK1 in dogs: added Texas A&amp;M's canine DKK1 morpholino, intended for pet-dog trials, and engine cycle 13's finding that tumour DKK1 RNA did not go with faster relapse in 59 dogs.</li>
+    <li>IL-6: NCT04616248 now described as a phase 1 adult trial that gives tocilizumab in one cohort without a stated reason, not &quot;apparently to manage side effects&quot;.</li>
+    <li>FAK verdict: &quot;most immediately actionable&quot; changed to &quot;the most immediately testable in animals&quot;.</li>
+    </ul>
+    </li>
     </ul>
     <hr>
     <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/reports/Osteosarcoma%20literature%20map.md">reports/Osteosarcoma literature map.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
@@ -404,7 +414,7 @@
 
 <footer class="site">
  <div class="wrap">
-  <p>For John (2026). Open research on osteosarcoma. <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
   <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
  </div>
 </footer>

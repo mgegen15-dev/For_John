@@ -18,6 +18,7 @@ Writes docs/reports/<slug>.html, docs/briefs/<slug>.html and docs/<slug>.html,
 and docs/pages.json (the slug map the home page links against).
 """
 
+import glob
 import html
 import json
 import os
@@ -51,7 +52,8 @@ SOURCES = (
      ("DATA_MANIFEST.md", "data-manifest.html"),
      ("FAMILIES.md", "families.html"),
      ("REPORTS.md", "reports.html"),
-     ("PROCESS.md", "process.html")]
+     ("PROCESS.md", "process.html"),
+     ("CORRECTIONS.md", "corrections.html")]
 )
 
 
@@ -148,7 +150,7 @@ TEMPLATE = """<!doctype html>
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol>{toc}</ol></nav>
   <main id="main" class="doc">
     <p class="crumb">{kind} · Updated {updated} · {minutes} min read</p>
-    <h1>{title}</h1>
+{review}    <h1>{title}</h1>
 {body}
     <hr>
     <p class="srcnote">Source file: <a href="{repo}{srcq}">{src}</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
@@ -157,7 +159,7 @@ TEMPLATE = """<!doctype html>
 
 <footer class="site">
  <div class="wrap">
-  <p>For John (2026). Open research on osteosarcoma. <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>For John (2026). Open research on osteosarcoma. <a href="{up}corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
   <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
  </div>
 </footer>
@@ -205,6 +207,116 @@ TEMPLATE = """<!doctype html>
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
+
+
+def iso_to_text(iso):
+    y, m, d = iso.split("-")
+    return f"{MONTHS[int(m) - 1]} {int(d)}, {y}"
+
+
+def review_line(src):
+    """One line under the page header saying when the page was last independently checked (from data/review_log.csv)."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import check_site as cs
+        row = cs.read_log().get(src)
+        if src not in cs.public_files():
+            return ""
+        st = cs.status(src, row)
+    except Exception:
+        return ""
+    human = " Not yet reviewed by a human expert."
+    if not row:
+        return f'    <p class="crumb reviewed">Not yet independently checked.{human}</p>\n'
+    if st == "ok":
+        rec = row.get("record", "")
+        link = f' (<a href="{REPO}{quote(rec)}">record</a>)' if rec else ""
+        text = f"Last independently checked {iso_to_text(row['last_checked'])} by a separate frontier-AI review{link}.{human}"
+    elif st == "legacy":
+        text = (f"Last checked {iso_to_text(row['last_checked'])}, before the current review process; "
+                f"a fresh independent check is scheduled.{human}")
+    else:
+        text = "Changed since its last independent check; a check is pending." + human
+    return f'    <p class="crumb reviewed">{text}</p>\n'
+
+
+def write_corrections():
+    """CORRECTIONS.md: generated index of the audit records and of each public page's change log."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import check_site as cs
+    mon = "|".join(MONTHS)
+    date_pat = re.compile(r"(\d{4})-(\d{2})-(\d{2})"                                   # 2026-11-28
+                          r"|(%s) (?:\d{1,2}(?:–| and | to ))?(\d{1,2}), (\d{4})" % mon   # November 28, 2026 / November 26 and 27, 2026
+                          + r"|(\d{1,2}) (%s) (\d{4})" % mon)                           # 28 November 2026
+
+    def dates(text):
+        for m in date_pat.finditer(text):
+            if m.group(1):
+                yield f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            elif m.group(4):
+                yield f"{m.group(6)}-{MONTHS.index(m.group(4)) + 1:02d}-{int(m.group(5)):02d}"
+            else:
+                yield f"{m.group(9)}-{MONTHS.index(m.group(8)) + 1:02d}-{int(m.group(7)):02d}"
+
+    def entries(log):
+        """Dated top-level change-log entries: lines starting '- ' or '**' with a date in their first 90 characters."""
+        out = []
+        for line in log.splitlines():
+            if line.startswith(("- ", "**")):
+                found = list(dates(line[:90]))
+                if found:
+                    out.append(max(found))
+        return out
+
+    audits = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "research_notes", "Audit", "*.md"))):
+        rel = os.path.relpath(f, ROOT)
+        first = open(f, encoding="utf-8").readline().lstrip("# ").strip()
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", os.path.basename(f))
+        when = m.group(1) if m else cs.git("log", "--diff-filter=A", "--format=%cs", "--", rel).strip().splitlines()[-1:]
+        audits.append((when if isinstance(when, str) else (when[0] if when else ""), first, rel))
+    audits.sort(key=lambda a: (a[0], a[2]), reverse=True)
+
+    pages, inplace = [], []
+    for src in cs.public_files():
+        if src == "CORRECTIONS.md":
+            continue
+        text = open(os.path.join(ROOT, src), encoding="utf-8").read()
+        title = re.match(r"#\s+(.+?)\n", text) if src.endswith(".md") else None
+        title = title.group(1).strip() if title else {"docs/index.html": "Home page", "docs/explorer.html": "Evidence Explorer"}.get(src, src)
+        m = re.search(r"(?m)^## Change log\s*$", text) if src.endswith(".md") else None
+        if m:
+            e = entries(text[m.end():])
+            pages.append((max(e) if e else "", title, src, len(e)))
+        else:
+            changed = cs.git("log", "-1", "--format=%cs", "--", src).strip()
+            inplace.append((changed, title, src))
+    pages.sort(key=lambda p: (p[0], p[1]), reverse=True)
+    inplace.sort(key=lambda p: (p[0], p[1]), reverse=True)
+
+    out = ["# Corrections and audits", "",
+           "*Generated by `tools/build_site.py` from the audit records, each report's change log and the git history; not edited by hand. "
+           "Reports list their corrections in their own change logs. Pages without one, such as the home page and the summary, are corrected in place; "
+           "their history is in git and in the audit records. Every review is written up in an audit record. "
+           "The reviews are independent frontier-AI review passes; no human expert has reviewed this work yet. "
+           "How reviews work: [PROCESS.md](PROCESS.md).*", "",
+           "## Pages, most recently corrected first", "",
+           "| Page | Latest change-log entry | Dated entries |", "|---|---|---|"]
+    for d, t, src, n in pages:
+        out.append(f"| [{t}]({quote(src)}) | {iso_to_text(d) if d else ''} | {n} |")
+    out += ["", "## Pages corrected in place (no change log), most recently changed first", "",
+            "| Page | Last changed | History |", "|---|---|---|"]
+    for d, t, src in inplace:
+        link = "index.html" if src == "docs/index.html" else ("explorer.html" if src == "docs/explorer.html" else quote(src))
+        out.append(f"| [{t}]({link}) | {iso_to_text(d) if d else ''} | [git history]({cs.REPO}commits/main/{quote(src)}) |")
+    out += ["", "## Audit records, newest first", "", "| Date | Record |", "|---|---|"]
+    for d, t, rel in audits:
+        out.append(f"| {iso_to_text(d) if d else ''} | [{t}]({REPO}{quote(rel)}) |")
+    out.append("")
+    new = "\n".join(out)
+    path = os.path.join(ROOT, "CORRECTIONS.md")
+    if not os.path.exists(path) or open(path, encoding="utf-8").read() != new:
+        open(path, "w", encoding="utf-8").write(new)
 
 
 def last_updated(src):
@@ -327,6 +439,7 @@ def mark_numeric_cells(body):
 
 
 def build():
+    write_corrections()
     pages = discover()
     pagemap = {src: out for src, out in pages}
 
@@ -386,7 +499,7 @@ def build():
             title=html.escape(title), desc=html.escape(desc), body=body,
             toc=toc_items, up="../" * depth, out=out, site=SITE, repo=REPO,
             src=html.escape(src), srcq=quote(src), kind=kind,
-            updated=last_updated(src), minutes=minutes,
+            updated=last_updated(src), minutes=minutes, review=review_line(src),
         )
         dest = os.path.join(DOCS, out)
         os.makedirs(os.path.dirname(dest), exist_ok=True)

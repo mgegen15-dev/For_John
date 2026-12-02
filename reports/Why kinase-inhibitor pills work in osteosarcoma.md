@@ -4,7 +4,7 @@
 
 ## Summary
 
-Oral kinase inhibitors that block VEGFR2, the main receptor for the blood-vessel growth signal VEGF, are the most consistently active drugs in relapsed osteosarcoma, with the best evidence for regorafenib, cabozantinib, sorafenib, apatinib and lenvatinib; kinase inhibitors that do not block VEGFR2, such as imatinib, dasatinib and alisertib, have not worked. The effect looks mainly anti-vascular: lung metastases turn necrotic and hollow out, and PET scans dim within four weeks. The benefit is real but brief: in the cabozantinib trial CABONE, 33% of patients were free of progression at 6 months by the trial's own primary endpoint, and only 9.5% at 12 months by Kaplan–Meier estimate. No randomized trial has shown longer survival, and no test can yet say who will benefit. Between about one tumour in four (23.5%) and nearly half (46.9%) carry extra copies of VEGF-pathway genes, depending on the definition (81 TARGET-OS tumours at diagnosis; our calculation), and a US cancer-centre cohort reports at least 40%; but no clinical study we found has checked whether those patients respond better. That check can be done with samples that already exist, and it is the single most useful next step.
+Oral kinase inhibitors that block VEGFR2, the main receptor for the blood-vessel growth signal VEGF, are the most consistently active drugs in relapsed osteosarcoma, with the best evidence for regorafenib, cabozantinib, sorafenib, apatinib and lenvatinib; kinase inhibitors that do not block VEGFR2, such as imatinib, dasatinib and alisertib, have not worked. Separately, a B7-H3 antibody-drug conjugate has beaten chemotherapy in one randomized relapse trial (ARTEMIS-011; see `reports/Osteosarcoma research landscape and gaps.md`). The effect looks mainly anti-vascular: lung metastases turn necrotic and hollow out, and PET scans dim within four weeks. The benefit is real but brief: in the cabozantinib trial CABONE, 33% of patients were free of progression at 6 months by the trial's own primary endpoint, and only 9.5% at 12 months by Kaplan–Meier estimate. No randomized trial has shown longer survival, and no test can yet say who will benefit. Between about one tumour in four (23.5%) and nearly half (46.9%) carry extra copies of VEGF-pathway genes, depending on the definition (81 TARGET-OS tumours at diagnosis; our calculation), and a US cancer-centre cohort reports at least 40%; but no clinical study we found has checked whether those patients respond better. That check can be done with samples that already exist, and it is the single most useful next step.
 
 **How to read the labels.** After each key number we say where it comes from:
 
@@ -45,12 +45,12 @@ Relapsed, measurable osteosarcoma. "PFS" means progression-free survival; "OS" m
 | Dasatinib (does not block VEGFR2) | SARC009 | 46 | 10.9% progression-free at 6 months (registry) | NCT00464620 |
 | Alisertib (aurora kinase inhibitor) | COG ADVL0921 | 10 | 0 of 10 responses (registry; paper, full text) | NCT01154816 |
 
-**Pooled** (our calculation, from the pooled control dataset): VEGFR2-blocking pills given alone leave about 52.5% of patients event-free or progression-free at four months across four trials (145 patients), using CABONE's Kaplan–Meier 4-month figure. Using CABONE's primary endpoint instead gives 41.4%. Arms without a VEGFR2-blocking pill or IE average 14.2% (271 patients). IE chemotherapy alone, in the two randomized control arms, gave 42–66% (paper, full text). So VEGFR2-blocking pills clearly beat other single agents, but in combination with IE they must be judged against IE, not against 12%.
+**Pooled** (our calculation, from the pooled control dataset): VEGFR2-blocking pills given alone leave about 52.5% of patients event-free or progression-free at four months across four trials (145 patients), using CABONE's Kaplan–Meier 4-month figure. Using CABONE's primary endpoint instead gives 41.4%. Arms without a VEGFR2-blocking pill or IE average 14.2% (271 patients). IE chemotherapy alone, in the two randomized control arms, gave 42–66% (paper, full text). So VEGFR2-blocking pills sit well above other single agents across trials (a rough cross-trial comparison), and did better than placebo in two randomized trials; but in combination with IE they must be judged against IE's 42–66%, not against the 14.2% of arms without either.
 
 **The two randomized pill + IE trials.** Neither was designed to measure survival, and their survival results do not point to a benefit:
 
 - **OLIE.** Overall survival was numerically shorter with lenvatinib at the primary analysis (HR 1.28). At the final analysis, requested by the FDA, the arms were about equal (HR 0.93, 0.53–1.62) (paper, full text).
-- **OAIE.** Survival favoured IE alone (HR 1.48, 0.76–2.89) (paper, full text). OAIE's arms also did not receive the same chemotherapy: the control arm received IE on days 1–5 of each cycle, while the apatinib arm received the same daily doses on days 1–3 only, about 40% less chemotherapy per cycle (paper, abstract only).
+- **OAIE.** Survival was numerically longer with IE alone (HR 1.48, 0.76–2.89; not statistically significant) (paper, full text). OAIE's arms also did not receive the same chemotherapy: the control arm received IE on days 1–5 of each cycle, while the apatinib arm received the same daily doses on days 1–3 only, about 40% less chemotherapy per cycle (paper, abstract only).
 
 ## 1. Why they work: which kinase matters
 
@@ -60,7 +60,7 @@ Relapsed, measurable osteosarcoma. "PFS" means progression-free survival; "OS" m
 |---|---|---|---|
 | 6p21 | VEGFA (the vessel growth signal) | 24% of 59 evaluable patients (MSK cohort of 66) (paper, full text); 23% (Sayles, whole genomes) (paper, full text; the audit could not re-open it) | PMID 31175097 (PMC6825534); PMC7134333 |
 | 4q12 | KDR (= VEGFR2), PDGFRA, KIT | 20% of 66 (MSK), with strong PDGFRA protein (paper, full text) | PMID 31175097 (PMC6825534) |
-| 8p11 | FGFR1 | 18.5% of poor chemotherapy responders, none of the good responders (352 samples from 288 patients) (paper, abstract only) | PMID 24861215 |
+| 8p11 | FGFR1 | 8.7% overall (24 of 275), and 18.5% of poor chemotherapy responders against none of the good responders (paper, full text) | PMID 24861215 (PMC4303166) |
 | MET | MET receptor (cabozantinib target) | First cloned from an osteosarcoma cell line; drives bone-cell transformation in models; not often amplified | reviewed in PMC8763616 |
 
 Together, at least 40% of patients have VEGFA or PDGFRA amplification in that cohort (paper, full text; PMID 31175097). In open TARGET-OS data from 81 patients at diagnosis, 23.5% carry a clear amplification of VEGFA, KDR, PDGFRA or KIT, and 47% by a looser threshold (our calculation; `reports/Copy-number changes and the kinase-pill biomarker.md`). In 8 patients followed through treatment, MYC gain was enriched in the drug-resistant clones that came back at relapse (6 of 7), and VEGFA amplification was also seen in such clones; relapse is the setting where the pills are tested (paper, abstract only; PMID 37812025).
@@ -97,7 +97,7 @@ No marker has been validated. A 2024 European paper on tissue sampling states it
 
 **Age.** A Canadian real-world series found no link between age and benefit (PMID 37724607, abstract only). Children and young adults benefit in a similar range to adults: ITCC-050, ADVL1622, and a Japanese series in patients with a median age of 17 (PMID 37073613, abstract only).
 
-We could not read the subgroup analyses of SARC024 or REGOBONE (no open full text), so they are not included here.
+We have not yet read the SARC024 full text (free on PMC, PMC7799443) or the REGOBONE full text for subgroup analyses, so they are not included here.
 
 ## 3. Why the benefit does not last
 
@@ -105,9 +105,9 @@ We could not read the subgroup analyses of SARC024 or REGOBONE (no open full tex
 
 **Survival.** No randomized trial has shown that these pills help patients live longer:
 
-- **SARC024 and REGOBONE** let placebo patients switch to the drug on progression; 10 of 20 and 10 of 12 did (paper, abstract only; the SARC024 registry participant flow records 11 crossovers). Crossover hides any survival effect.
-- **OLIE.** 12-month survival was 49% with lenvatinib + IE against 72% with IE alone (registry), with HR 1.28 at the primary analysis. At the final analysis requested by the FDA, the hazard ratio was 0.93 (0.53–1.62), so no difference (paper, full text). The authors note that more patients in the IE arm went on to surgery or later treatment.
-- **OAIE.** Median survival was 18.1 months with apatinib + IE against 22.9 months with IE alone (HR 1.48). In the apatinib arm, 30% received no further treatment, against 19% in the IE arm (paper, full text). The IE-alone arm also received more chemotherapy per cycle (days 1–5 against days 1–3).
+- **SARC024 and REGOBONE** let placebo patients switch to the drug on progression; 10 placebo patients in each trial did, of 20 in SARC024 and of 14 randomized to placebo in REGOBONE (paper, abstract only; the SARC024 registry participant flow records 11 crossovers). Crossover hides any survival effect.
+- **OLIE.** 12-month survival was 49% with lenvatinib + IE against 72% with IE alone (registry), with HR 1.28 at the primary analysis. At the final analysis requested by the FDA, the hazard ratio was 0.93 (0.53–1.62), so no difference (paper, full text). The authors note that more patients in the IE arm went on to surgery or later treatment, and 14 of 41 (34%) crossed over to lenvatinib, which makes survival hard to interpret (paper, full text).
+- **OAIE.** Median survival was 18.1 months with apatinib + IE against 22.9 months with IE alone (HR 1.48, not statistically significant). In the apatinib arm, 30% received no further treatment, against 19% in the IE arm (paper, full text). The IE-alone arm also received more chemotherapy per cycle (days 1–5 against days 1–3).
 
 *Possible explanations (hypotheses):*
 
@@ -140,7 +140,7 @@ Pooling patient-level data from the two trials could tell these apart.
 |---|---|---|
 | Sorafenib + everolimus (mTOR blocker) | 6-month PFS 45%; missed its 50% target (paper, abstract only) | PMID 25498219 |
 | Lenvatinib + IE (OLIE, randomized) | PFS gain (HR 0.54), not significant; no survival gain at the final analysis (HR 0.93) (paper, full text) | PMC11581622 |
-| Apatinib + IE (OAIE, randomized) | PFS gain (HR 0.60); survival favoured IE alone (HR 1.48); the control arm received IE on days 1–5, the apatinib arm on days 1–3 (paper, full text and abstract) | PMC12647724; PMID 41290609 |
+| Apatinib + IE (OAIE, randomized) | PFS gain (HR 0.60); survival numerically longer with IE alone (HR 1.48, not statistically significant); the control arm received IE on days 1–5, the apatinib arm on days 1–3 (paper, full text and abstract) | PMC12647724; PMID 41290609 |
 | Apatinib + camrelizumab (PD-1 antibody) | 6-month PFS 51%; missed its 60% target (paper, full text) | PMC7223462 |
 | Sunitinib + nivolumab (IMMUNOSARC) | Median PFS 3.5 months in 17 osteosarcoma patients (paper, full text) | PMID 39540661 |
 | Cabozantinib + topotecan/cyclophosphamide | Too toxic when given at the same time; cabozantinib tolerated only on days 8–21 (paper, abstract only) | PMID 37715723 |
@@ -193,7 +193,7 @@ Pooling patient-level data from the two trials could tell these apart.
 
 | Trial | Question | Status |
 |---|---|---|
-| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Suspended.** Reason given: "Extend the observation period for current patients" (updated 27 October 2026). The dose-finding part closed in May 2025. We found no public explanation; some hospital pages still list it as recruiting |
+| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Listed as recruiting again in a registry update submitted November 23, 2026**, although on December 2 most of its sites (201 of 205) were still listed as suspended. It was listed as suspended in an October 27, 2026 registry update, with the reason "Extend the observation period for current patients". The dose-finding part closed in May 2025. We found no public explanation for the pause |
 | Ipsen CabOSTar (NCT06341712) | Cabozantinib vs supportive care for residual disease after first-line treatment | **Terminated** after 10 patients (November 2024 – February 2026) for recruitment problems. Results posted 29 October 2026 contain **no efficacy data**: every efficacy outcome says the planned analyses "were not performed as the study was terminated early"; only adverse events are reported, for 5 patients on cabozantinib and 3 on supportive care alone (registry, 19 November 2026) |
 | FOSTER-CabOS, part of the FOSTER platform (NCT07871864) | 12 cycles (about 12 months) of cabozantinib vs supportive care after first-line treatment, 8 European countries. The 530 planned patients are for the whole FOSTER platform, not FOSTER-CabOS alone | **Recruiting** since 7 October 2026 |
 | Léon Bérard (NCT04055220) | Regorafenib maintenance vs observation after first-line treatment, bone sarcomas, 168 planned | Recruiting since 2020 |
@@ -205,7 +205,7 @@ Pooling patient-level data from the two trials could tell these apart.
 - No survival gain has been shown.
 - There is no test to pick responders.
 - The drugs are hard to combine with surgery and intensive chemotherapy in growing children.
-- The main US front-line trial is paused, and an industry maintenance trial could not recruit.
+- The main US front-line trial was paused in October–November 2026 and is only now reopening, and an industry maintenance trial could not recruit.
 - We found no company seeking an osteosarcoma licence.
 
 ## 6. The best testable idea
@@ -218,15 +218,15 @@ Pooling patient-level data from the two trials could tell these apart.
 - A matched patient-derived tumour model and the liver-cancer precedent both point the same way.
 - We found no study that has tested it in patients.
 - It can be answered cheaply with tissue or banked blood from trials already done. Gene copy number can be read from routine sequencing panels, from FISH, or from low-coverage sequencing of tumour DNA in blood. AOST2032 already banks blood for tumour DNA.
-- The answer would change how FOSTER-CabOS, and AOST2032 if it restarts, select or stratify patients.
+- The answer would change how FOSTER-CabOS, and AOST2032, select or stratify patients.
 
 **How to test it, cheapest first.**
 
-1. **Use archived samples from the randomized trials** (SARC024, REGOBONE, OLIE, OAIE). Randomized trials allow the real test: does the amplification predict benefit *from the drug*, compared with placebo or chemotherapy alone, rather than just better outcomes in general? Add single-arm cohorts (CABONE, ADVL1622, and ITCC-050's lenvatinib-alone and lenvatinib-plus-IE osteosarcoma groups) for the 12-month question. Together these trials treated about 309 osteosarcoma patients with a pill (our calculation, copy-number report).
+1. **Use archived samples from the randomized trials** (SARC024, REGOBONE, OLIE, OAIE). Randomized trials allow the real test: does the amplification predict benefit *from the drug*, compared with placebo or chemotherapy alone, rather than just better outcomes in general? Add single-arm cohorts (CABONE, ADVL1622, and ITCC-050's lenvatinib-alone and lenvatinib-plus-IE osteosarcoma groups) for the 12-month question. Together these trials gave a pill to about 320 osteosarcoma patients, counting placebo or chemotherapy patients who later crossed over to the pill (our calculation: the copy-number report's trial table plus OLIE's 14 crossovers).
 2. **Use centres that routinely sequence tumours** to look back at their patients who later received regorafenib or cabozantinib. For example, MSK reported the two subsets.
 3. **Stratify new trials** by amplicon status from diagnostic tissue.
 
-**Record MYC status as well.** Any amplification test should record MYC copy number as a variable alongside VEGFA and 4q12, for three reasons. MYC (8q24) is amplified in 26 of 81 TARGET-OS tumours (32.1%; our calculation, `reports/Copy-number changes and the kinase-pill biomarker.md`). In 105 children and young adults, MYC amplification (more than 7 copies, 16% of patients) went with 3-year overall survival of 27% against 74% (adjusted HR 3.4), independent of metastatic status (paper, abstract only; *Cancer* 2025, PMID 41199591). And MYC-driven mouse osteosarcoma cells resisted cabozantinib in the laboratory (preprint, abstract only; see the resistance table). If MYC-amplified tumours do worse on a pill, or MYC amplification co-occurs with VEGFA or 4q12 amplification in some tumours, leaving it out could hide or fake a VEGFA or 4q12 effect (our inference).
+**Record MYC status as well.** Any amplification test should record MYC copy number as a variable alongside VEGFA and 4q12, for three reasons. MYC (8q24) is amplified in 26 of 81 TARGET-OS tumours (32.1%; our calculation, `reports/Copy-number changes and the kinase-pill biomarker.md`). In 105 children and young adults, MYC amplification (more than 7 copies, 16% of patients) went with 3-year overall survival of 27% against 74% (adjusted HR 3.4), independent of metastatic status (paper, abstract only; *Cancer* 2025, PMID 41199591). In our own test in 79 TARGET-OS patients, MYC amplification made no visible difference to survival (HR 1.18, 0.54–2.56; `reports/Do the leads predict survival.md`), so its prognostic weight is uncertain. And MYC-driven mouse osteosarcoma cells resisted cabozantinib in the laboratory (preprint, abstract only; see the resistance table). If MYC-amplified tumours do worse on a pill, or MYC amplification co-occurs with VEGFA or 4q12 amplification in some tumours, leaving it out could hide or fake a VEGFA or 4q12 effect (our inference).
 
 **What would disprove it.** Either of these:
 
@@ -244,7 +244,7 @@ Pooling patient-level data from the two trials could tell these apart.
 - **Most biomarker findings are exploratory.** They come from single trials of 28–105 patients, with many tests and no correction for multiple comparisons.
 - **Several sources were read only as abstracts.** These include REGOBONE, SARC024, the sorafenib trials and most lab studies, and each is labelled above. Most preclinical papers were not re-checked by the audit. The Europe PMC full-text service returned errors this session; full texts came from PMC where open.
 - **Guideline wording is secondhand.** The NCCN and ESMO wording came from a trial-protocol quote found by web search. Protocol PDFs on cdn.clinicaltrials.gov could not be reached from this workspace.
-- **AOST2032.** The reason it was suspended is only the one-line registry entry; we found no public statement.
+- **AOST2032.** The reason for its October 2026 pause is only the one-line registry entry, and it was listed as recruiting again in a registry update submitted on November 23, 2026; we found no public statement.
 - **Searches not done.** Chinese trial registries and Chinese-language journals were not searched, so front-line apatinib or anlotinib work registered only in China may be missing. "No trial found" statements cover ClinicalTrials.gov only.
 - **Comparisons are rough.** Cross-trial comparisons mix drugs, doses, ages, endpoints and lines of therapy. Prices are cash or list prices.
 - **ADVL1622.** The osteosarcoma results come from registry postings; we found no peer-reviewed paper.
@@ -252,11 +252,20 @@ Pooling patient-level data from the two trials could tell these apart.
 ## Next steps
 
 1. **Ask the CABONE, REGOBONE, SARC024 and OLIE teams** whether baseline tumour or plasma samples exist with copy-number data. These are Institut Bergonié, the French Sarcoma Group, SARC, and Eisai/ITCC. A pooled amplicon-versus-outcome analysis is the cheapest decisive test.
-2. **Ask COG** what "extend the observation period" means for AOST2032, and whether its circulating tumour DNA samples could be used for the amplicon question.
+2. **Ask COG** why AOST2032 was paused to "extend the observation period", what changed when it reopened, and whether its circulating tumour DNA samples could be used for the amplicon question.
 3. **Ask COG for the ADVL1622 definition of "disease control"**, so the cohort can enter the pooled 4-month table.
-4. **Re-read the SARC024 and REGOBONE full texts** when access allows, for subgroup data.
+4. **Read the SARC024 full text** (free on PMC, PMC7799443) **and the REGOBONE full text** when access allows, for subgroup data.
 
 ## Change log
+
+**December 2, 2026.** Updated after the deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).
+
+- **AOST2032 (NCT05691478)**, described here as suspended, is listed as recruiting again in a registry update submitted November 23, 2026; the text now says so, notes that 201 of its 205 sites were still listed as suspended on December 2, and no longer calls the trial paused.
+- **Pill-treated pool:** about 309 raised to about 320, now counting OLIE's 14 crossovers to lenvatinib.
+- **Survival in the pill + IE trials:** OLIE's 14 of 41 crossovers added; OAIE's HR 1.48 now marked not statistically significant instead of "favoured IE alone".
+- **Pooled comparison:** "clearly beat other single agents" softened to a cross-trial comparison plus the two placebo-controlled trials; the undefined "12%" replaced by the 14.2% given just before.
+- **MYC:** our TARGET-OS result (no survival difference, HR 1.18) added beside the published HR of 3.4.
+- **Smaller fixes:** FGFR1 overall frequency (8.7%, 24 of 275; paper, full text) added; SARC024 full text noted as free on PMC; REGOBONE crossover denominator corrected to the 14 randomized to placebo; ARTEMIS-011 mentioned in the summary.
 
 **November 20, 2026.** Audit corrections (`research_notes/Audit/consistency_check.md`, `research_notes/Audit/audit_E_new_reports.md`).
 

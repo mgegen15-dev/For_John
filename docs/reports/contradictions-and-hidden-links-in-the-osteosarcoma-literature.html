@@ -46,6 +46,7 @@
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-we-built">What We Built</a></li><li class="l1"><a href="#contradictions-where-papers-point-opposite-ways">Contradictions: Where Papers Point Opposite Ways</a></li><li class="l1"><a href="#hidden-links-untested-drug--gene--outcome-chains">Hidden Links: Untested Drug → Gene → Outcome Chains</a></li><li class="l1"><a href="#what-this-means-for-the-ranked-leads">What This Means for the Ranked Leads</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#reproducing-this">Reproducing This</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
     <p class="crumb">Report · Updated November 28, 2026 · 15 min read</p>
+    <p class="crumb reviewed">Last independently checked November 28, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_H_final_verification_2026-11-28.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>Contradictions and Hidden Links in the Osteosarcoma Literature</h1>
     <p><em>Built November 22, 2026 from the same 33,242 PubMed papers as the literature map (every paper with &quot;osteosarcoma&quot; in its title or abstract), using relations extracted by NCBI's PubTator3 service plus our own sentence-level rules. It is the systematic version of &quot;connecting the dots&quot;: a map of which genes and drugs the papers say push which outcomes up or down. Data: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_knowledge_graph_edges.csv"><code>data/osteosarcoma_knowledge_graph_edges.csv</code></a> (66,329 edge rows), <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_contradictions.csv"><code>data/osteosarcoma_contradictions.csv</code></a> (172 pairs reported in both directions), <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteosarcoma_hidden_links.csv"><code>data/osteosarcoma_hidden_links.csv</code></a> (the top 400 of 1,913 drug → gene → outcome chains: the top 300 untested and the top 100 class-tested). Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/knowledge_graph.py"><code>tools/knowledge_graph.py</code></a>. Working notes with every PMID: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Knowledge%20graph/notes.md"><code>research_notes/Knowledge graph/notes.md</code></a>.</em></p>
     <h2 id="summary">Summary</h2>
@@ -498,7 +499,7 @@
 
 <footer class="site">
  <div class="wrap">
-  <p>For John (2026). Open research on osteosarcoma. <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
   <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
  </div>
 </footer>

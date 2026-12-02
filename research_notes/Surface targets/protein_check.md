@@ -266,3 +266,5 @@ Mooney 2026) and the St. Jude TMA (O'Reilly 2026) already exist.
 - Surface report: "the osteosarcoma literature has only 6 papers naming LRRC15" is now out of date
   (PubMed returns 11 for "LRRC15 AND osteosarcoma" on November 19, 2026, 7 of them from 2025–26;
   registry).
+
+*2 December 2026: the official title of NCT07046923 (LY4175408) now names PTK7, so the inference above is confirmed by the registry.*

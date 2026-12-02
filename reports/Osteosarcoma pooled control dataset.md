@@ -10,7 +10,7 @@
 
 ## Summary
 
-Osteosarcoma has no shared, standardized set of control outcomes against which to judge small single-arm trials, a gap the European FOSTER consortium names. This dataset is a first public version, built from registry results, published papers and basket trials. In measurable relapsed disease, drugs without a VEGFR2-blocking kinase inhibitor leave about **14% of patients event-free at four months**, close to the historical benchmark of 12%. VEGFR2-blocking kinase-inhibitor pills given alone reach roughly **40–50%**, depending on how the cabozantinib trial is counted. But ifosfamide plus etoposide (IE) chemotherapy alone also reaches **42–66%**, so combinations with IE must be judged against IE, not against 12%. In the two randomized pill-plus-IE trials, adding the pill delayed progression but did not improve overall survival.
+Osteosarcoma has no shared, standardized set of control outcomes against which to judge small single-arm trials, a gap the European FOSTER consortium names. This dataset is a first public version, built from registry results, published papers and basket trials. In measurable relapsed disease, drugs other than VEGFR2-blocking kinase-inhibitor pills and IE chemotherapy leave about **14% of patients event-free at four months** (15% leaving out the 96 patients behind the historical benchmark of 12%). VEGFR2-blocking kinase-inhibitor pills given alone reach roughly **41–53%**, depending on how the cabozantinib trial is counted. But ifosfamide plus etoposide (IE) chemotherapy alone also reaches **42–66%**, so combinations with IE must be judged against IE, not against 12%. In the two randomized pill-plus-IE trials, median progression-free survival was 1–2 months longer with the pill (statistically clear in OAIE, not in OLIE), and neither showed longer overall survival.
 
 **How to read the labels.** After each key number we say where it comes from:
 
@@ -53,14 +53,14 @@ Patients with relapsed osteosarcoma that can be measured on scans and cannot be 
 |---|---|---|---|
 | Regorafenib against placebo | NCT02048371 (SARC024), osteosarcoma cohort | 3.6 months (n=22) against 1.7 months (n=20) (registry); HR 0.42 (paper, abstract only) | No difference shown; placebo patients could cross over |
 | Lenvatinib + IE against IE | NCT04154189 (OLIE) | 6.5 months (n=40) against 5.5 months (n=41) (registry). HR 0.54 (0.27–1.08); one-sided P = 0.04, which missed the trial's 0.025 threshold (paper, full text) | Median 11.9 against 17.4 months, HR 1.28, at the primary analysis. HR 0.93 (0.53–1.62) at the final analysis requested by the FDA (paper, full text) |
-| Apatinib + IE against IE | NCT05277480 (OAIE, China, randomized 2:1) | 5.5 against 3.4 months, HR 0.60 (paper, full text) | Median 18.1 against 22.9 months, HR 1.48, favouring IE alone (paper, full text) |
+| Apatinib + IE against IE | NCT05277480 (OAIE, China, randomized 2:1) | 5.5 against 3.4 months, HR 0.60 (paper, full text) | Median 18.1 against 22.9 months, HR 1.48 (95% CI 0.76–2.89), not a significant difference (paper, full text) |
 | Avelumab, single arm | NCT03006848 | 8.0 weeks (n=18), no responses (registry) | — |
 
 OLIE shows why randomized controls matter. The single-arm lenvatinib + IE result looked striking (67% at four months), but IE alone gave 66% in OLIE's control arm. On progression-free survival at four months the gap was 76% against 66% (paper, full text).
 
 OAIE showed a larger gap, 66% against 42% at four months (paper, full text). Three points temper it:
 
-- **Survival.** Overall survival favoured IE alone (HR 1.48).
+- **Survival.** Overall survival was not better with the pill (HR 1.48, 95% CI 0.76–2.89).
 - **Less chemotherapy in the pill arm.** The control arm received IE on days 1–5 of each cycle, while the apatinib arm received the same daily doses on days 1–3 only, about 40% less chemotherapy per cycle (paper, abstract only).
 - **Exploratory.** The authors call the results exploratory.
 
@@ -81,13 +81,13 @@ One row per trial arm, weighted by patients. Paper values replace registry value
 
 **Sensitivity checks** (our calculation):
 
-- **CABONE primary endpoint.** Using CABONE's primary endpoint (33% at 6 months) instead of its 4-month Kaplan–Meier estimate (71%) lowers the pill-alone rate from 52.5% to **41.4%**. The true 4-month figure for the class therefore lies roughly between 40% and 50%.
+- **CABONE primary endpoint.** Using CABONE's primary endpoint (33% at 6 months) instead of its 4-month Kaplan–Meier estimate (71%) lowers the pill-alone rate from 52.5% to **41.4%**. The class figure therefore lies roughly between 41% and 53%, depending on which CABONE figure is used.
 - **Adding ADVL1622.** Adding the second cabozantinib cohort, COG ADVL1622, gives 49.6% across 174 patients. Its 35% is a "response or disease control over six cycles" rate, not a 4-month progression-free rate, so it is left out of the main table.
-- **All arms without a VEGFR2 inhibitor or IE.** Pooling the 8 arms that contain neither a VEGFR2-blocking pill nor IE (271 patients) gives **14.2%**, close to the 12% benchmark.
+- **All arms without a VEGFR2 inhibitor or IE.** Pooling the 8 arms that contain neither a VEGFR2-blocking pill nor IE (271 patients) gives **14.2%**, close to the 12% benchmark. That pool includes the 96 benchmark patients themselves; without them it is 15.4% across 175 patients.
 
 **What this shows.**
 
-- **Pills alone versus other single agents.** VEGFR2-blocking kinase-inhibitor pills given alone sit well above every single-agent class without a VEGFR2 inhibitor. That is the most consistent signal in relapsed osteosarcoma.
+- **Pills alone versus other single agents.** VEGFR2-blocking kinase-inhibitor pills given alone sit well above the other single-agent classes in this table, the most consistent signal across trials in relapsed osteosarcoma. Outside the table, one randomized phase 3 trial of a B7-H3 antibody-drug conjugate (ARTEMIS-011) also showed activity: median progression-free survival 5.5 against 1.4 months with chemotherapy (paper, abstract only).
 - **The class is VEGFR2 inhibitors, not kinase inhibitors in general.** Imatinib, which does not block VEGFR2, sat at 0% in the COG pool and 18.5% in an adult basket trial (paper, abstract only).
 - **IE sets the bar for combinations.** IE chemotherapy alone also sits well above 12%, so any regimen containing IE, or a similar chemotherapy partner, must be compared with IE's 42–66%, not with 12%.
 
@@ -134,13 +134,13 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
   - pembrolizumab in SARC028: 1 of 22 (paper, abstract only);
   - pembrolizumab in a Norway/Italy trial: 0 of 12 had clinical benefit at 18 weeks (paper, abstract only).
 
-  The one immunotherapy combination with clear activity so far pairs a VEGFR2-blocking pill with a PD-1 antibody (APFAO, 66% at 4 months), and it missed its own 6-month target.
+  The one immunotherapy combination with a high rate so far pairs a VEGFR2-blocking pill with a PD-1 antibody (APFAO, 66% at 4 months, against 57% for apatinib alone in a separate trial), and it missed its own 6-month target. Because APFAO had no comparison arm, the rate cannot be credited to the PD-1 antibody.
 - **The ATR/PARP evidence in osteosarcoma is a single combination.** Olaparib + ceralasertib sits at the benchmark (15% at 4 months). No single-agent ATR or PARP inhibitor cohort in osteosarcoma has reported. This tempers the DNA-repair transfer ideas in the research report: if these drugs work, it may only be in a biomarker-selected group, which has not been tested.
 - **No newer peer-reviewed COG pooled benchmark.** We found no newer peer-reviewed COG pooled benchmark for osteosarcoma; the one update, for resected lung-only relapse (99 patients, 22% at 12 months), is so far a preprint (preprint, abstract only; see above). COG has published such benchmarks for rhabdomyosarcoma and for non-rhabdomyosarcoma soft-tissue sarcoma.
 
 ## What this connects to
 
-- **Front-line testing of the pills has stalled in the US.** COG's front-line cabozantinib trial, AOST2032, is suspended (registry). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). We found no randomized kinase-inhibitor trial currently enrolling at a US site (registry; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are recruiting (registry).
+- **Front-line testing of the pills in the US rests on one trial.** COG's front-line cabozantinib trial, AOST2032 (NCT05691478), was listed as suspended in October 2026. A registry update submitted on November 23, 2026 lists it as recruiting again, but only 3 of its 184 US sites are marked recruiting; 180 are still marked suspended, as are all its sites in Canada, Australia and New Zealand (registry, checked December 2, 2026). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). Apart from AOST2032, we found no randomized kinase-inhibitor trial open to osteosarcoma patients at a US site (registry, checked December 2, 2026; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are recruiting (registry).
 - **Resected relapse.** Any new claim in this setting should be compared with these arms and with the AOST0221 benchmark (20%, 95% CI 10–34%, n = 42) and its larger COG update (22%, 95% CI 15–31%, n = 99; preprint, abstract only) before it is believed. That includes the OST-HER2 vaccine's reported results (press release only).
 - **The kinase-inhibitor report** (`reports/Why kinase-inhibitor pills work in osteosarcoma.md`) uses these same figures.
 
@@ -159,6 +159,14 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
 3. Ask COG for the ADVL1622 definition of "disease control", so it can enter the 4-month table.
 
 ## Change log
+
+**December 2, 2026.** Changes after a deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`):
+
+- **AOST2032 (NCT05691478)**, described here as suspended, is listed as recruiting again in a registry update submitted November 23, 2026, but only 3 of its 184 US sites were marked recruiting on December 2; the text now says so.
+- **Summary.** The pill-plus-IE sentence no longer says the pill "delayed progression": OLIE missed its own significance threshold, and OAIE's result is exploratory. The pill-alone range is now 41–53% (it had left out the main 52.5% estimate). The 14% group is described more exactly, with 15% shown without the 96 benchmark patients.
+- **OAIE overall survival** now carries its confidence interval (HR 1.48, 0.76–2.89), so it no longer reads as the pill shortening life.
+- **"Above every single-agent class"** narrowed to the classes in the table, with ARTEMIS-011 (a B7-H3 antibody-drug conjugate) noted.
+- **APFAO** is compared with apatinib alone (57%), since a single-arm trial cannot show what the PD-1 antibody added.
 
 **November 20, 2026.** Naming made consistent with the other reports: the pill class is now called "VEGFR2-blocking" throughout the text (the November 14 entry below records the earlier name). The saracatinib result now notes the registry's 38 enrolled and 37 analysed. Data files unchanged.
 

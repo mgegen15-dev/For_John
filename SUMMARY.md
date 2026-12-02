@@ -1,6 +1,6 @@
 # For John: one-page summary
 
-*November 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then audited claim by claim. Not peer-reviewed yet, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
+*November 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
 
 ## Why this exists
 
@@ -14,29 +14,30 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 - **Hypothesis:** a reasoned idea, not yet tested.
 
 1. **Trials mostly fail to finish, not to work.** *Confirmed.*
-   - Of 14 osteosarcoma-only trials that stopped or paused early, 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
+   - Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
    - About four decades of ClinicalTrials.gov records hold 27 randomized trials devoted to osteosarcoma alone.
-   - A Children's Oncology Group preprint of 99 patients finds that only about 1 in 5 stays relapse-free a year after lung metastases are removed, and that modest gains will need randomized trials.
+   - A Children's Oncology Group preprint reports that, of 99 patients whose relapse was confined to the lungs and surgically removed and who then joined its phase 2 trials, only about 1 in 5 stayed free of a further relapse or other event a year later. This describes that trial group, not the outlook for any individual child. Its authors conclude that modest gains will need randomized trials.
    - [Trials report](reports/Osteosarcoma%20clinical%20trials%20landscape.md)
 2. **Kinase-inhibitor pills: active, but briefly.** *Confirmed; who benefits is a Lead.*
-   - In relapsed disease, VEGFR2-blocking pills keep roughly 40–50% of patients free of progression at four months, against about 14% for other single drugs, but the effect fades within months. Standard relapse chemotherapy also reaches 42–66%.
-   - In open data from 81 tumours at diagnosis, about a quarter carry extra copies of the pills' target genes by a strict definition and nearly half by a looser one (one US cancer-centre cohort reports at least 40%). No study has checked whether those patients are the ones who benefit.
-   - Past trials treated about 309 patients with these pills, enough to test whether amplified tumours stay controlled longer on the pill; proving the pill is what helps would need more randomized patients than exist.
+   - In relapsed disease, VEGFR2-blocking pills keep about half of patients (41–53%, depending on how one trial is counted) free of progression at four months, against about 14% for the other drugs tested apart from standard relapse chemotherapy, but the effect fades within months. Standard relapse chemotherapy also reaches 42–66%.
+   - In open data from 81 tumours at diagnosis, about a quarter carry extra copies of the pills' target genes by our main definition (at least twice the tumour's average copy number) and nearly half by a looser one (one US cancer-centre cohort reports at least 40%). No study has checked whether those patients are the ones who benefit.
+   - Past trials gave these pills to about 320 patients (counting those who crossed over from placebo or chemotherapy), enough to test whether amplified tumours stay controlled longer on the pill; proving the pill is what helps would need more randomized patients than exist.
    - [Kinase-inhibitor report](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) · [Copy-number report](reports/Copy-number%20changes%20and%20the%20kinase-pill%20biomarker.md)
 3. **The weeks after surgery may be the moment to block inflammation, not boost immunity.** *Hypothesis.*
    - In mice, lung tissue triggers IL-1, IL-6 and IL-8 signals that help osteosarcoma colonize the lung, and blocking them reduced metastasis.
    - A canine trial that instead boosted immunity after amputation did worse than historical controls.
    - Approved IL-1 and IL-6 blockers have no registered efficacy trial in osteosarcoma on ClinicalTrials.gov.
+   - Against the idea: a large trial of IL-1 beta blockade after surgery for lung cancer, in 1,382 patients, did not improve disease-free survival. That drug blocks IL-1 beta, not the IL-1 alpha that starts the osteosarcoma circuit, so it is not a direct test, but it is the biggest test of this approach after cancer surgery so far.
    - [Lung metastasis report](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md)
 4. **FAK and DKK1 are the best-supported untested drug targets.** *Lead.*
    - Blocking either reduced lung metastasis in small mouse studies.
    - Dog programmes for both are listed or planned; their results are not yet public.
-   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas, AKT and CXCR4 blockers, both with consistent mouse data and real contradictions.
+   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, which slowed every mouse model tested, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
    - [Brief](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) · [Approved drugs](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md)
 5. **One antibody-drug conjugate slowed relapsed osteosarcoma in a randomized trial, and LRRC15 is now confirmed as protein.** *Lead.*
    - A B7-H3 conjugate beat chemotherapy in a randomized phase 3 in relapse (5.5 against 1.4 months without progression), with heavier side effects. It was one open-label trial in China; whether it helps people live longer is not yet known.
-   - Our screen of 88 tumours against 54 normal tissues ranked LRRC15 top; three studies have stained it as protein in patient tumours, and three registered treatment trials target it (one only for relapsed osteosarcoma), plus an imaging study.
-   - PTK7 ranked high too, but no series of patient tumours has been stained for it.
+   - Our screen of 88 tumours against normal tissues ranked LRRC15 top; three studies have stained it as protein in patient tumours, and three registered treatment trials target it (one only for relapsed osteosarcoma, which takes patients from age 12 after a first, adults-only group), plus an imaging study.
+   - PTK7 ranked high too, but no series of patient tumours has been stained for it, and its drug trials are for adults only and do not name osteosarcoma.
    - [Surface targets](reports/New%20surface%20targets%20for%20osteosarcoma.md) · [What's new](reports/Whats%20new%20in%20osteosarcoma%20research.md)
 6. **Part of the literature is unreliable.** *Confirmed.*
    - Since 2010, 8.7% of microRNA-type osteosarcoma papers have been retracted, against 1.0% of other papers.
@@ -56,7 +57,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 
 1. **A sarcoma scientist to review this work** and tell us what is wrong or useful.
 2. **Groups holding stored samples** from relapsed-osteosarcoma kinase-inhibitor trials (SARC024, REGOBONE, OLIE, OAIE, CABONE, ADVL1622, ITCC-050), to test whether gene amplifications predict benefit.
-3. **Comparative oncology groups,** to discuss a post-amputation pet-dog study of IL-1 or IL-6 blockade, and to share what the listed canine FAK studies have shown.
+3. **Comparative oncology groups,** to discuss a post-amputation pet-dog study of IL-1 or IL-6 blockade, and to say whether the listed canine FAK study has enrolled dogs and what it has found.
 4. **Groups with osteosarcoma tissue arrays,** to stain paired primaries, lung metastases and relapses for LRRC15 and PTK7, and LRRC15 trial sponsors, to publish their screening data.
 5. **Trial sponsors** with unreported osteosarcoma trials, to make their results public.
 6. **Consortia such as FOSTER and COG,** to use, correct and extend the pooled control dataset.

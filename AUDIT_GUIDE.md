@@ -4,6 +4,35 @@
 
 This project makes many claims across 36 reports and 2 briefs. This page lists the 18 from the original review that matter most, then how to check the research engine added in version 1.1. The 18 are the ones the one-page summary, the website and the ranked leads depend on. For each one it gives where the claim is made, its primary source, and the fastest way to check it. If these hold, the project's main conclusions hold. If any fail, please tell us.
 
+## 30 minutes? Three checks, no download needed
+
+If you have half an hour rather than a day, these three checks test the project's records, its classifications and its planning, using only a browser. They use the live site, not the frozen version. The trial groupings come from our registry download of November 14, 2026; a record may have changed since.
+
+1. **Why osteosarcoma trials stop (about 10 minutes).** We say that of the 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Open each record below and read its "Why stopped" field. Do you agree with our grouping?
+
+   | Trial | Our grouping |
+   |---|---|
+   | [NCT00634322](https://clinicaltrials.gov/study/NCT00634322) | Poor recruitment |
+   | [NCT00673179](https://clinicaltrials.gov/study/NCT00673179) | Poor recruitment |
+   | [NCT00752206](https://clinicaltrials.gov/study/NCT00752206) | Poor recruitment (also cites futility, so it is counted in both ranges) |
+   | [NCT01258634](https://clinicaltrials.gov/study/NCT01258634) | Poor recruitment (lead investigator left; 2 enrolled) |
+   | [NCT01759303](https://clinicaltrials.gov/study/NCT01759303) | Poor recruitment |
+   | [NCT01886105](https://clinicaltrials.gov/study/NCT01886105) | Poor recruitment |
+   | [NCT02441309](https://clinicaltrials.gov/study/NCT02441309) | Poor recruitment |
+   | [NCT02718482](https://clinicaltrials.gov/study/NCT02718482) | Poor recruitment |
+   | [NCT03811886](https://clinicaltrials.gov/study/NCT03811886) | Poor recruitment |
+   | [NCT04365660](https://clinicaltrials.gov/study/NCT04365660) | Poor recruitment |
+   | [NCT06341712](https://clinicaltrials.gov/study/NCT06341712) | Poor recruitment |
+   | [NCT03013127](https://clinicaltrials.gov/study/NCT03013127) | Lack of efficacy |
+   | [NCT05558280](https://clinicaltrials.gov/study/NCT05558280) | Other (not started) |
+   | [NCT05691478](https://clinicaltrials.gov/study/NCT05691478) | Other (paused in October 2026 to extend follow-up; listed as recruiting again in a registry update submitted November 23, 2026; on December 2, 201 of its 205 sites were still marked suspended) |
+
+2. **Retracted papers (about 10 minutes).** We say 8.7% of microRNA-type osteosarcoma papers since 2010 have been retracted. These 5 were drawn at random from the 244 we counted as retracted: [28109080](https://pubmed.ncbi.nlm.nih.gov/28109080/), [31434545](https://pubmed.ncbi.nlm.nih.gov/31434545/), [31454677](https://pubmed.ncbi.nlm.nih.gov/31454677/), [32596384](https://pubmed.ncbi.nlm.nih.gov/32596384/), [34949159](https://pubmed.ncbi.nlm.nih.gov/34949159/). Is each marked as retracted on PubMed? If you have longer, search PubMed for any osteosarcoma microRNA paper and compare.
+
+3. **Plan before analysis (about 10 minutes).** Engine cycle 15 gave the project's only "Supported" biological result. Its plan was committed in [`da4b216`](https://github.com/mgegen15-dev/For_John/commit/da4b216) at 03:41 UTC on November 26, 2026, and its script and results five minutes later, in [`16d1cf0`](https://github.com/mgegen15-dev/For_John/commit/16d1cf0). Does the plan's verdict rule match how the [report](reports/Engine%20cycle%2015%20-%20do%20tumours%20with%20MYC%20gain%20respond%20worse%20to%20chemotherapy.md) applies it? Commit times show order within the repository; they cannot prove nothing was run beforehand.
+
+Tell us what you find, even "all fine", by [opening an issue](https://github.com/mgegen15-dev/For_John/issues). Audit records and report change logs are indexed on the [corrections page](CORRECTIONS.md).
+
 ## Before you start
 
 - **Get the frozen version:**
@@ -34,10 +63,10 @@ Claims labelled abstract-only, preprint or press-release-only are the weakest, a
 
 | # | Claim | Where | Primary source | How to check |
 |---|---|---|---|---|
-| 1 | Of 14 osteosarcoma-only trials that stopped or paused early, 11 did so mainly for poor recruitment and 1 or 2 for lack of efficacy; across all 99 stopped trials that include osteosarcoma (83 of them multi-cancer), 44 against about 5–9 | Trials report, summary, website | ClinicalTrials.gov stop reasons (`data/osteosarcoma_trials.csv`) | `python3 tools/trial_analysis.py`. Stop reasons were grouped by keyword; spot-check the free-text reasons in `data/osteosarcoma_trials_flags.csv` |
+| 1 | Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and 1 or 2 for lack of efficacy; across all 99 stopped trials that include osteosarcoma (83 of them multi-cancer), 44 against about 5–9 | Trials report, summary, website | ClinicalTrials.gov stop reasons (`data/osteosarcoma_trials.csv`) | `python3 tools/trial_analysis.py`. Stop reasons were grouped by keyword; spot-check the free-text reasons in `data/osteosarcoma_trials_flags.csv` |
 | 2 | 27 randomized trials devoted to osteosarcoma alone on ClinicalTrials.gov | Trials report, summary | Same data, after the scope fix in `tools/retag_trial_scope.py` | Same script. Judge whether the osteosarcoma-only rule in `tools/trial_miner.py` (`scope_for`) is reasonable |
 | 3 | Drugs other than VEGFR2-blocking pills or IE chemotherapy keep about 14% of measurable-relapse patients progression-free at four months (271 patients) | Pooled control report, website chart | Registry results and papers, one row per arm in `data/osteosarcoma_relapse_benchmarks*.csv` | `python3 tools/pool_relapse_benchmarks.py`. Check that each arm in the `sel` list is the right one, and that the source in each row's `source_note` says what the row says |
-| 4 | VEGFR2-blocking pills alone: 52.5% at four months (41.4% using CABONE's primary endpoint); IE chemotherapy alone: 56.1% (42–66%) | Pooled control and kinase reports, chart | As claim 3 | As claim 3. CABONE's 12-month figure (9.5%) could not be verified by us (paywalled) |
+| 4 | VEGFR2-blocking pills alone: 52.5% at four months (41.4% using CABONE's primary endpoint); IE chemotherapy alone: 56.1% (42–66%) | Pooled control and kinase reports, chart | As claim 3 | As claim 3. CABONE's 12-month figure (9.5%) is in the open author manuscript (PMC8763616); the journal version is paywalled |
 | 5 | Resected lung-only relapse: about 20–22% event-free at 12 months | Pooled control, landscape and lung reports | AOST0221 (n = 42); COG pooled analysis (n = 99, medRxiv preprint, Chou et al., November 2026) | Search medRxiv for the COG preprint; check AOST0221 in Lagmay et al., *J Clin Oncol* 2016 (PMC5012712) |
 
 ### Kinase-inhibitor pills and the biomarker
@@ -46,7 +75,7 @@ Claims labelled abstract-only, preprint or press-release-only are the weakest, a
 |---|---|---|---|---|
 | 6 | In both randomized pill + IE trials, survival was not improved: OLIE HR 1.28 at primary analysis and 0.93 at final; OAIE 18.1 months with apatinib + IE against 22.9 with IE alone (HR 1.48) | Kinase report, ranked leads | OLIE and OAIE papers (cited in the kinase report) | Read the papers' survival sections |
 | 7 | In 81 TARGET-OS tumours at diagnosis, 23.5% carry an amplification of VEGFA, KDR, PDGFRA or KIT at twice the tumour's ploidy, and 46.9% at a looser 1.5× threshold | Copy-number report, summary, website | NCI GDC open TARGET-OS copy-number files | `python3 tools/copy_number_map.py`. Judge the ploidy-relative threshold; compare with published cohorts (about 40%) |
-| 8 | About 309 patients across past pill trials; enough for 80% power to detect HR ≤ 0.5 between amplified and non-amplified patients, but not for a drug × biomarker interaction test | Copy-number report, ranked leads lead 2 | Trial enrolment from the registry and papers; Schoenfeld formula | `power` stage of `tools/copy_number_map.py`. Check the assumptions, especially 60% usable DNA (our guess) |
+| 8 | About 320 patients across past pill trials (counting crossovers, including OLIE's 14); enough for 80% power to detect HR ≤ 0.5 between amplified and non-amplified patients, but not for a drug × biomarker interaction test | Copy-number report, ranked leads lead 2 | Trial enrolment from the registry and papers; Schoenfeld formula | `power` stage of `tools/copy_number_map.py`. Check the assumptions, especially 60% usable DNA (our guess) |
 
 ### Targets and leads
 
