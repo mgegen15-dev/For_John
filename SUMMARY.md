@@ -14,7 +14,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 - **Hypothesis:** a reasoned idea, not yet tested.
 
 1. **Trials mostly fail to finish, not to work.** *Confirmed.*
-   - Of 14 osteosarcoma-only trials that stopped or paused early, 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
+   - Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
    - About four decades of ClinicalTrials.gov records hold 27 randomized trials devoted to osteosarcoma alone.
    - A Children's Oncology Group preprint of 99 patients finds that only about 1 in 5 stays relapse-free a year after lung metastases are removed, and that modest gains will need randomized trials.
    - [Trials report](reports/Osteosarcoma%20clinical%20trials%20landscape.md)

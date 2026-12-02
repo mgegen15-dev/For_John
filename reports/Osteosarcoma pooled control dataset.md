@@ -140,7 +140,7 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
 
 ## What this connects to
 
-- **Front-line testing of the pills has stalled in the US.** COG's front-line cabozantinib trial, AOST2032, is suspended (registry). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). We found no randomized kinase-inhibitor trial currently enrolling at a US site (registry; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are recruiting (registry).
+- **Front-line testing of the pills in the US rests on one trial.** COG's front-line cabozantinib trial, AOST2032, was suspended in October 2026 and has been listed as recruiting again since November 23, 2026 (registry). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). Apart from AOST2032, we found no randomized kinase-inhibitor trial enrolling at a US site in November 2026 (registry; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are recruiting (registry).
 - **Resected relapse.** Any new claim in this setting should be compared with these arms and with the AOST0221 benchmark (20%, 95% CI 10–34%, n = 42) and its larger COG update (22%, 95% CI 15–31%, n = 99; preprint, abstract only) before it is believed. That includes the OST-HER2 vaccine's reported results (press release only).
 - **The kinase-inhibitor report** (`reports/Why kinase-inhibitor pills work in osteosarcoma.md`) uses these same figures.
 
@@ -179,3 +179,5 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
   - Published-paper additions: about 740 patients. The audit suspected double counting of Lagmay 2016; a recount found the 96 patients counted once.
   - Basket additions: about 400 osteosarcoma patients across separate arms (332 measurable, 68 resected).
 - **Stale limits and next steps removed:** "only registry results included", "basket arms excluded", "benchmarks not from this dataset" and "add Lagmay 2016", which had already been done.
+
+**December 2, 2026.** AOST2032 (NCT05691478), described here as suspended, has been listed as recruiting again since November 23, 2026; the text now says so.
