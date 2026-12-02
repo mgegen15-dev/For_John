@@ -8,7 +8,7 @@ Human Protein Atlas. Working notes: `research_notes/Whats new/scan_2025-06_to_no
 
 ## Summary
 
-The biggest news is a randomised, open-label phase 3 trial in China in which a drug aimed at
+The biggest news is a randomised, open-label phase 3 trial in China, in relapsed or refractory osteosarcoma, in which a drug aimed at
 B7-H3, given after at least two earlier treatments, held off progression for a median 5.5 months against 1.4 with
 gemcitabine–docetaxel, with heavier side effects; whether it helps patients live longer is not yet known. A preprint
 (not yet peer-reviewed) from the Children's Oncology Group reports that, of 99 patients whose relapse was confined to
@@ -114,15 +114,15 @@ and relapses, plus normal growth plate, stained for LRRC15, PTK7, TMEM119 and CD
 RNA in-situ staining. COG's and St. Jude's osteosarcoma arrays already exist.
 
 **LRRC15 trials (registry, November 19, 2026).** Lu-TARGO (LNTH-2403, NCT07357519) recruiting at 2
-US sites; ZL-6201 (NCT07374848) recruiting at 12 sites in China and the US, record updated
+US sites, from age 12 except its first, adults-only group (registry, December 2, 2026); ZL-6201 (NCT07374848) recruiting at 12 sites in China and the US, record updated
 November 18; SOT106 (NCT07801222) still "not yet recruiting", its planned September 30 start not
 yet updated. NCT07272642, an imaging study of the same antibody (LNTH-2403) in adults with four carcinomas
 and not osteosarcoma, is not yet recruiting. None has posted results.
 Company news about SOT106 designations and posters was seen only in search summaries, because the
 pages were blocked here, so we do not quote it. Two PTK7 drugs were missing from our surface
 report: IDE034, a B7-H3 × PTK7 ADC (NCT07503808, recruiting), and Lilly's LY4175408
-(NCT07046923), which we take to be a PTK7 drug because its exclusion criteria bar earlier PTK7
-ADCs with the same payload class (registry; the target is our inference).
+(NCT07046923), whose official title now describes it as an ADC targeting PTK7-expressing tumour
+cells (registry, December 2, 2026).
 
 ## What should change in existing reports
 
