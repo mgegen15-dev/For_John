@@ -27,6 +27,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
    - In mice, lung tissue triggers IL-1, IL-6 and IL-8 signals that help osteosarcoma colonize the lung, and blocking them reduced metastasis.
    - A canine trial that instead boosted immunity after amputation did worse than historical controls.
    - Approved IL-1 and IL-6 blockers have no registered efficacy trial in osteosarcoma on ClinicalTrials.gov.
+   - Against the idea: a large trial of IL-1 beta blockade after surgery for lung cancer, in 1,382 patients, did not improve disease-free survival. That drug blocks IL-1 beta, not the IL-1 alpha that starts the osteosarcoma circuit, so it is not a direct test, but it is the biggest test of this approach after cancer surgery so far.
    - [Lung metastasis report](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md)
 4. **FAK and DKK1 are the best-supported untested drug targets.** *Lead.*
    - Blocking either reduced lung metastasis in small mouse studies.
