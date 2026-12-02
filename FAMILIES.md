@@ -14,7 +14,7 @@
 
 - **ClinicalTrials.gov** is the official US registry of clinical trials. Search for "osteosarcoma", then filter by recruitment status and age. Most listings give a contact. Some trials are for "any solid tumour" and do not mention osteosarcoma; your care team can tell you whether any of these fit. European trials are listed on the EU Clinical Trials Information System (euclinicaltrials.eu), and older ones on the EU Clinical Trials Register.
 - **Your care team** can tell you which trials are realistic for your situation and can contact trial sites for you.
-- **The trial lists in this project** are research documents, not recommendations. They reflect the registry records on the day they were made, and trials change, so check any trial on ClinicalTrials.gov and with your team:
+- **The trial lists in this project** are research documents, not recommendations. They reflect the registry records on the day they were made (November 24, 2026), and trials change, so check any trial on ClinicalTrials.gov and with your team:
   - [trials for tumours missing the MTAP gene](reports/engine-cycle-4-mtap-selected-trials-open-to-osteosarcoma.html)
   - [trials for tumours with extra copies of CCNE1](reports/engine-cycle-7-ccne1-amplification-at-relapse-and-the-trials-open-to-it.html)
 - **Osteosarcoma nonprofits** such as [MIB Agents](https://www.mibagents.org/) work with families and researchers.
