@@ -38,7 +38,7 @@ The grouping takes the first matching keyword in each free-text reason, so mixed
 | Status | Trials | Patients | What the number means |
 |---|---|---|---|
 | Terminated | 65 | about 1,970 | Actually enrolled: 1,813 in 63 trials that report an actual count, plus 154 planned in 2 trials that report only an estimate |
-| Suspended | 8 | 1,521 | **Planned**, not enrolled. 1,122 of these are COG AOST2032 (cabozantinib, NCT05691478), suspended in October 2026 to "extend the observation period for current patients"; the registry has listed as recruiting again in a registry update submitted November 23, 2026 (on December 2, 201 of its 205 sites were still marked suspended), after this count was made |
+| Suspended | 8 | 1,521 | **Planned**, not enrolled. 1,122 of these are COG AOST2032 (cabozantinib, NCT05691478), suspended in October 2026 to "extend the observation period for current patients"; it was listed as recruiting again in a registry update submitted November 23, 2026 (on December 2, 201 of its 205 sites were still marked suspended), after this count was made |
 | Withdrawn | 26 | 0 | Withdrawn trials enrolled nobody |
 
 Some cases are telling. Ipsen's 2024 cabozantinib maintenance trial CabOSTar (NCT06341712) closed after 10 patients because of "ongoing recruitment challenges" (registry). Merck's robatumumab IGF-1R trial (NCT00617890) enrolled 219 people before stopping "for strategic reasons, not for a safety concern" (registry). It did post results, which are used in the pooled control dataset. Iovance's TIL trial in children (NCT06566092) closed after 5 patients (registry).

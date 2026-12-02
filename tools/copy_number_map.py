@@ -686,7 +686,7 @@ TRIALS = [
      "paper, abstract only", "PMID 30477937: 43 randomized (29 regorafenib, 14 placebo); "
      "26 and 12 efficacy-evaluable, used here (registry NCT02389244 has no posted results)"),
     ("OLIE", "lenvatinib + IE", "randomized vs IE", 40, 41, 14,
-     "registry", "NCT04154189 participant flow"),
+     "registry", "NCT04154189 participant flow; 14 crossovers from PMC11581622 (paper, full text)"),
     ("OAIE", "apatinib + IE", "randomized 2:1 vs IE", 53, 28, 0,
      "paper, full text", "PMC12647724 / NCT05277480"),
     ("CABONE", "cabozantinib", "single arm", 45, 0, 0,
