@@ -4,6 +4,35 @@
 
 This project makes many claims across 36 reports and 2 briefs. This page lists the 18 from the original review that matter most, then how to check the research engine added in version 1.1. The 18 are the ones the one-page summary, the website and the ranked leads depend on. For each one it gives where the claim is made, its primary source, and the fastest way to check it. If these hold, the project's main conclusions hold. If any fail, please tell us.
 
+## 30 minutes? Three checks, no download needed
+
+If you have half an hour rather than a day, these three checks test the project's records, its classifications and its planning, using only a browser. They use the live site, not the frozen version.
+
+1. **Why osteosarcoma trials stop (about 10 minutes).** We say that of the 14 osteosarcoma-only trials that stopped or paused early, 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Open each record below and read its "Why stopped" field. Do you agree with our grouping?
+
+   | Trial | Our grouping |
+   |---|---|
+   | [NCT00634322](https://clinicaltrials.gov/study/NCT00634322) | Poor recruitment |
+   | [NCT00673179](https://clinicaltrials.gov/study/NCT00673179) | Poor recruitment |
+   | [NCT00752206](https://clinicaltrials.gov/study/NCT00752206) | Poor recruitment (also cites futility) |
+   | [NCT01258634](https://clinicaltrials.gov/study/NCT01258634) | Poor recruitment |
+   | [NCT01759303](https://clinicaltrials.gov/study/NCT01759303) | Poor recruitment |
+   | [NCT01886105](https://clinicaltrials.gov/study/NCT01886105) | Poor recruitment |
+   | [NCT02441309](https://clinicaltrials.gov/study/NCT02441309) | Poor recruitment |
+   | [NCT02718482](https://clinicaltrials.gov/study/NCT02718482) | Poor recruitment |
+   | [NCT03811886](https://clinicaltrials.gov/study/NCT03811886) | Poor recruitment |
+   | [NCT04365660](https://clinicaltrials.gov/study/NCT04365660) | Poor recruitment |
+   | [NCT06341712](https://clinicaltrials.gov/study/NCT06341712) | Poor recruitment |
+   | [NCT03013127](https://clinicaltrials.gov/study/NCT03013127) | Lack of efficacy |
+   | [NCT05558280](https://clinicaltrials.gov/study/NCT05558280) | Other (not started) |
+   | [NCT05691478](https://clinicaltrials.gov/study/NCT05691478) | Other (paused to extend follow-up) |
+
+2. **Retracted papers (about 10 minutes).** We say 8.7% of microRNA-type osteosarcoma papers since 2010 have been retracted. These 5 were drawn at random from the 244 we counted as retracted: [28109080](https://pubmed.ncbi.nlm.nih.gov/28109080/), [31434545](https://pubmed.ncbi.nlm.nih.gov/31434545/), [31454677](https://pubmed.ncbi.nlm.nih.gov/31454677/), [32596384](https://pubmed.ncbi.nlm.nih.gov/32596384/), [34949159](https://pubmed.ncbi.nlm.nih.gov/34949159/). Is each marked as retracted on PubMed? If you have longer, search PubMed for any osteosarcoma microRNA paper and compare.
+
+3. **Plan before analysis (about 10 minutes).** Engine cycle 15 gave the project's only "Supported" biological result. Its plan was committed in [`da4b216`](https://github.com/mgegen15-dev/For_John/commit/da4b216) at 03:41 UTC on November 26, 2026, and its script and results five minutes later, in [`16d1cf0`](https://github.com/mgegen15-dev/For_John/commit/16d1cf0). Does the plan's verdict rule match how the [report](reports/Engine%20cycle%2015%20-%20do%20tumours%20with%20MYC%20gain%20respond%20worse%20to%20chemotherapy.md) applies it? Commit times show order within the repository; they cannot prove nothing was run beforehand.
+
+Tell us what you find, even "all fine", by [opening an issue](https://github.com/mgegen15-dev/For_John/issues). Every correction is logged on the [corrections page](CORRECTIONS.md).
+
 ## Before you start
 
 - **Get the frozen version:**
