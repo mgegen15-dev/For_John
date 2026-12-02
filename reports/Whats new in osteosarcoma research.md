@@ -8,17 +8,21 @@ Human Protein Atlas. Working notes: `research_notes/Whats new/scan_2025-06_to_no
 
 ## Summary
 
-The biggest news is a randomised phase 3 trial in relapsed osteosarcoma in which a drug aimed at
-B7-H3 held off progression for a median 5.5 months against 1.4 with chemotherapy, at the cost of
-heavier side effects. A preprint (not yet peer-reviewed) from the Children's Oncology Group reports, from 99 patients,
-that only about one in five stays relapse-free a year after lung metastases are removed, and its authors conclude
-that only randomised trials can detect modest gains. LRRC15, the top hit in our surface-target
+The biggest news is a randomised, open-label phase 3 trial in China in which a drug aimed at
+B7-H3, given after at least two earlier treatments, held off progression for a median 5.5 months against 1.4 with
+gemcitabine–docetaxel, with heavier side effects; whether it helps patients live longer is not yet known. A preprint
+(not yet peer-reviewed) from the Children's Oncology Group reports that, of 99 patients whose relapse was confined to
+the lungs and surgically removed and who then joined its phase 2 trials, only about one in five stayed free of a
+further relapse or other event a year later. That is a figure for that trial group, not a prognosis for any individual child, and its
+authors conclude that only randomised trials can detect modest gains. LRRC15, the top hit in our surface-target
 screen, now has protein evidence from three independent 2026 studies (two in patient tumours, one in
-patient-derived xenografts), adding to a 2020 staining study of 69 tumours, so the trials already testing it look well aimed.
-The other RNA leads are weaker than they looked: PTK7 has been stained only in two patient-derived xenografts
-and two cell lines, and in no series of patient tumours, and we found no published measurement of IFITM5 or ADAM12
-protein in human osteosarcoma tissue (PubMed, November 2026). New genetic work shows that MYC amplification predicts poor
-survival and, in a preprint, that cell lines from MYC-driven mouse tumours resist cabozantinib in the laboratory, which any test of our kinase-pill lead
+patient-derived xenografts), adding to a 2020 staining study of 69 tumours. That supports the rationale for the
+LRRC15 trials, though protein in relapsed and metastatic tumours, which those trials treat, is less well measured.
+The other RNA leads are weaker than they looked: PTK7 has been detected only in two patient-derived xenografts
+(by staining) and two cell lines, and in no series of patient tumours, and we found no published measurement of IFITM5 or ADAM12
+protein in human osteosarcoma tissue (PubMed, November 2026). A 2025 study reports that MYC amplification predicts poor
+survival (not reproduced in this project's own later test of 79 TARGET patients; see *Do the leads predict survival*),
+and a preprint reports that cell lines from MYC-driven mouse tumours resist cabozantinib in the laboratory, which any test of our kinase-pill lead
 needs to account for.
 
 **How to read the labels.** Key numbers carry one of these tags:
@@ -50,11 +54,11 @@ needs to account for.
 | CabOSTar cabozantinib maintenance: results posted, 10 patients, efficacy "not collected and analyzed" | NCT06341712 | (registry) | Kinase-pill report; lead 2 | No usable efficacy data | Termination noted; results posting new |
 | Real-world TKIs in Turkey: median PFS 4.4 months in osteosarcoma (72 bone-sarcoma patients) | JCO Glob Oncol 2026, PMID 42715501 | (paper, abstract only) | Kinase-pill report | Consistent with "works briefly" | Data tables only |
 | Genomic-subtype umbrella pilot: 19 patients, median PFS 50 days | NPJ Precis Oncol 2025, PMID 41372533 | (paper, abstract only) | Lead 2, gaps report | Feasibility only | Data tables only |
-| SBRT plus checkpoint inhibitor: median PFS 5.68 months in 18 patients, pneumonitis 4/18 | Int J Radiat Oncol Biol Phys 2026, PMID 41325874 | (paper, abstract only) | Landscape (immunotherapy) | Retrospective, non-randomised comparison | Data tables only |
+| SBRT plus checkpoint inhibitor: median PFS 5.68 months in 18 patients, grade 3–4 pneumonitis 4/18 | Int J Radiat Oncol Biol Phys 2026, PMID 41325874 | (paper, abstract only) | Landscape (immunotherapy) | Retrospective, non-randomised comparison | Data tables only |
 | Olaparib + irinotecan, AcSé-ESMART: ORR 9.1% in 70; one osteosarcoma partial response | Clin Cancer Res 2026, PMID 41591981 | (paper, abstract only) | Landscape (DNA repair) | Minor | Data tables only |
-| Dogs: palliative radiation + Listeria-HER2 helped 5 of 15 (no control) | Mol Ther Oncol 2026, PMID 42291138 | (paper, abstract only) | Landscape (OST-HER2 paragraph) | Small, uncontrolled signal | Data tables only |
+| Dogs: palliative radiation + Listeria-HER2: authors report delayed progression and longer survival in 5 of 15 (single arm, no control) | Mol Ther Oncol 2026, PMID 42291138 | (paper, abstract only) | Landscape (OST-HER2 paragraph) | Small, uncontrolled signal | Data tables only |
 | Dogs: histotripsy ablation caused immune activation; "a subset" outlived expectations | Cancers 2026, PMID 42588726 | (paper, abstract only) | Dog genome / comparative work | Context | Data tables only |
-| Dogs: inhaled IL-15 after amputation did worse than controls; IL-6 rose after surgery | Front Immunol 2025, PMID 41209004 | (paper, abstract only) | Lead 1 | Supports lead 1 | Discussed |
+| Dogs: inhaled IL-15 after amputation did worse than historical controls, and the trial was halted for futility; IL-6 rose after surgery | Front Immunol 2025, PMID 41209004 | (paper, abstract only) | Lead 1 | Supports lead 1 | Discussed |
 | PDX surface proteomics: ROR2 and TMEM119 nearly absent from 25 and 22 normal paediatric tissues by IHC | Cell Rep 2026, PMID 42647168 | (paper, full text) | Surface report | New targets; our filter wrongly dropped TMEM119 | Data tables only |
 | CADM1 ADC: all six CADM1-positive PDXs responded, three completely | Mol Cancer Ther 2026, PMID 41517891 | (paper, abstract only) | Surface report | New target with a drug | Data tables only |
 | B7-H3 ADC vobramitamab: active in paediatric xenografts, response not linked to B7-H3 level | Clin Cancer Res 2026, PMID 41941262 | (paper, abstract only) | Surface report | Caution: antigen level may not predict ADC benefit | Data tables only |
@@ -64,19 +68,20 @@ needs to account for.
 | Early vs late osteoblast-like epigenetic states with different drug responses | Cancer Discov 2026, PMID 41037662 | (paper, abstract only) | Literature map; surface report | Context | Data tables only |
 | Metastases and treated tumours lose the osteoblastic cell state (24 tumours) | bioRxiv Jun 2026 | (preprint, abstract only) | Surface report (IFITM5); lung report | Weakens IFITM5 for metastatic disease (our inference) | New |
 | International working group: pre-treatment ctDNA "positioned for clinical implementation" | NPJ Precis Oncol 2026, PMID 42086782 | (paper, abstract only) | Lead 8 | Supports lead 8 | Data tables only |
-| Plasma DKK1 fell 12.4% per 30 days on treatment (34 patients); tumour DKK1 linked to worse OS (HR 1.35 per SD) | medRxiv Nov 2026 | (preprint, abstract only) | Lead 4 | Human support for DKK1 | New |
+| Plasma DKK1 fell 12.4% per 30 days on treatment (34 patients); tumour DKK1 linked to worse OS (HR 1.35 per SD) | medRxiv Nov 2026 | (preprint, abstract only) | Lead 4 | Correlative support from one preprint; this project's own later tests found no convincing link with survival in 85 TARGET patients, and tumour DKK1 RNA did not go with faster relapse in 59 dogs | New |
 | Lung fibroblasts build an inflammatory niche; doxorubicin switches on an IL-1β/COX-2 loop | Research Square, Jul 2025 (doi 10.21203/rs.3.rs-7037095/v1) and Aug 2026 (doi 10.21203/rs.3.rs-10122129/v1) | (preprint, abstract only) | Lead 1 | Mechanistic support | New |
 | KIF18A inhibitor active in genome-doubled osteosarcoma cells and xenografts | Cancer Biol Ther 2026, PMID 42328720 | (paper, abstract only) | Landscape (new targets) | Matches workshop priority | Data tables only |
 
 ## New trials
 
 Of 49 new interventional ClinicalTrials.gov records naming osteosarcoma since June 1, 2025, most
-were already in this repository's trial tables (registry). Four were not at the time of the scan (all four have since been added to `data/osteosarcoma_trials.csv`):
+were already discussed in this repository's reports or notes (registry). Four were in the trial data file
+(`data/osteosarcoma_trials.csv`) but not discussed in any report or note at the time of the scan:
 
 | Trial | What | Status (registry, November 19, 2026) |
 |---|---|---|
 | FIERCe, NCT07227571 | FOLR1 CAR-T cells for relapsed or refractory osteosarcoma (Fred Hutch), ages 1–75 | Recruiting since January 2026 |
-| NCT07596693 | KXV01, a TCR delivered by in-body lentivirus, solid tumours "including osteosarcoma" | Recruiting |
+| NCT07596693 | KXV01, a TCR delivered by in-body lentivirus, solid tumours "including osteosarcoma", adults 18–70, one site in China | Recruiting |
 | NCT07774533 | B7-H3 nanobody PET scan in osteosarcoma (Peking University First Hospital) | Recruiting; primary completion August 2026 |
 | NCT07787429 | Mifamurtide vs sorafenib in high-risk osteosarcoma (Poland), 40 planned | Recruiting |
 
@@ -111,8 +116,8 @@ RNA in-situ staining. COG's and St. Jude's osteosarcoma arrays already exist.
 **LRRC15 trials (registry, November 19, 2026).** Lu-TARGO (LNTH-2403, NCT07357519) recruiting at 2
 US sites; ZL-6201 (NCT07374848) recruiting at 12 sites in China and the US, record updated
 November 18; SOT106 (NCT07801222) still "not yet recruiting", its planned September 30 start not
-yet updated; NCT07272642 not yet recruiting. That last record now names its drug as
-"LNTH-2403 (177Lu-DOTA-DUNP19)", so it is the same antibody as Lu-TARGO. None has posted results.
+yet updated. NCT07272642, an imaging study of the same antibody (LNTH-2403) in adults with four carcinomas
+and not osteosarcoma, is not yet recruiting. None has posted results.
 Company news about SOT106 designations and posters was seen only in search summaries, because the
 pages were blocked here, so we do not quote it. Two PTK7 drugs were missing from our surface
 report: IDE034, a B7-H3 × PTK7 ADC (NCT07503808, recruiting), and Lilly's LY4175408
@@ -142,8 +147,9 @@ November 19, 2026; each report's change log records what changed.
 5. **New surface targets.** The HPA surface filter excluded TMEM119, which now has surface staining
    in patient tumours. Consider re-running the shortlist with TMEM119 admitted.
 6. **Why kinase-inhibitor pills work.** Add MYC status to the proposed amplification test (lead 2):
-   MYC amplification predicts poor survival and, in cell lines from MYC-driven mouse tumours,
-   cabozantinib resistance (in the mice themselves, cabozantinib-containing regimens still delayed
+   a 2025 study reports that MYC amplification predicts poor survival (this project's later test in 79
+   TARGET patients did not reproduce it; see *Do the leads predict survival*), and a preprint reports, in
+   cell lines from MYC-driven mouse tumours, cabozantinib resistance (in the mice themselves, cabozantinib-containing regimens still delayed
    progression). CabOSTar's posted results contain no efficacy data.
 7. **Osteosarcoma clinical trials landscape.** JCOG0905 (randomised, negative) is one more
    osteosarcoma-only randomised trial to check against the count of 27. *Checked November 19:* it
@@ -183,3 +189,16 @@ November 19, 2026; each report's change log records what changed.
   non-randomised. ARTEMIS-011 noted as open-label and China-only. Research Square DOIs added. PubMed
   query stated. Lead numbers updated after the ranked-leads split and re-ranking: ARTEMIS-011 now
   maps to leads 5, 6 and 7 (was lead 5); the COG benchmark to lead 7 (was 6); ctDNA is lead 8 (was 7).
+- **December 2, 2026 (deep audit, `research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).**
+  - Summary: ARTEMIS-011 now says open-label, China-only, after at least two earlier treatments,
+    against gemcitabine–docetaxel, with survival benefit not yet known. The COG figure is now limited
+    to patients whose relapse was confined to the lungs and surgically removed and who joined COG
+    phase 2 trials, and is stated not to be a prognosis for any individual child.
+  - Summary: "the trials … look well aimed" replaced, since LRRC15 protein in relapses and metastases
+    is less well measured. MYC amplification (also in "What should change" item 6) is now a reported
+    finding that this project's own survival test did not reproduce. PTK7 cell lines were detected,
+    not stained.
+  - New trials: the four trials were already in the trial data file, not "since added"; KXV01 ages
+    and site added; NCT07272642 described as an imaging study in adult carcinomas, not osteosarcoma.
+  - Table: DKK1 preprint effect now notes this project's negative tests; IL-15 dogs compared with
+    historical controls; SBRT pneumonitis is grade 3–4; Listeria-HER2 result attributed to the authors.

@@ -4,7 +4,7 @@
 
 ## Summary
 
-Most children who die of osteosarcoma die because it spreads to the lungs, and in forty years no drug added to standard chemotherapy has clearly reduced that (mifamurtide's benefit remains disputed). FAK and DKK1 are two of the best-supported drug targets against lung spread that have not reached a human osteosarcoma trial: in mice, blocking either one reduced lung metastasis in small studies. Pet dogs get the same cancer naturally, and work in dogs on both targets has already begun: Colorado State University lists a study giving the approved FAK drug defactinib to dogs with osteosarcoma (status and results unconfirmed), and Texas A&M is preparing a dog version of a DKK1-blocking drug for trials in pet dogs. This brief asks what those programmes have found, and what a study aimed at *preventing* lung spread after amputation would still need. It is based on published work, not new experiments.
+Most children who die of osteosarcoma die because it spreads to the lungs, and in forty years no drug added to standard chemotherapy has clearly reduced that (mifamurtide's benefit remains disputed). FAK and DKK1 are two of the best-supported drug targets against lung spread that have not reached a human osteosarcoma trial: in mice, blocking either one reduced lung metastasis in small studies. Pet dogs get the same cancer naturally, and dog programmes on both targets are listed or planned: Colorado State University lists a study adding the approved FAK drug defactinib to treatment for dogs with metastatic osteosarcoma (status and results unconfirmed), and Texas A&M is testing a dog version of a DKK1-blocking drug in canine tumour cells and in mice, with the aim of later trials in pet dogs. This brief asks what those programmes have found, and what a study aimed at *preventing* lung spread after amputation would still need. It is based on published work, not new experiments.
 
 **How to read the labels.** After key numbers we say where they come from:
 
@@ -24,7 +24,7 @@ We scored all 1,487 genes named in at least five of the 29,720 non-review papers
 
 The two targets have different strengths:
 - **FAK** has an approved drug, defactinib, that Colorado State lists in a study for dogs with osteosarcoma (web listing; status and results unconfirmed), and one small mouse study in which defactinib itself reduced lung metastasis.
-- **DKK1** has more mouse evidence against metastasis, including in the implant-amputate-watch design a dog study would copy, and a dog-specific DKK1 drug is in preclinical development. The clinical anti-DKK1 antibody has not, as far as we found, been given to dogs.
+- **DKK1** has more mouse evidence against metastasis, including from the implant-then-amputate design a dog study would copy, but in those studies the drug was started before amputation; the one test of treatment begun only after amputation (WAY262611) fell short of significance (p = 0.067; paper, full text; PMC12048250). A dog-specific DKK1 drug is in preclinical development. The clinical anti-DKK1 antibody has not, as far as we found, been given to dogs.
 
 ### FAK (PTK2)
 
@@ -45,8 +45,8 @@ The two targets have different strengths:
 
 - **Mouse evidence:** three ways of blocking DKK1 have been tested, from two laboratories, plus one independent group.
   - **An anti-DKK1 antibody, BHQ880** (Novartis; a different antibody from DKN-01), slowed growth of two patient-derived tumours implanted in bone and then amputated (PMID 27049730). Metastasis fell from 6 of 18 control mice to 4 of 27 treated mice, which was not significant as randomized (P = 0.17); it reached P = 0.03 only after three treated mice with local recurrence were excluded (paper, full text).
-  - **A DKK1-blocking morpholino** reduced lung metastasis in the same patient-derived model, from 7 of 9 control lungs to 2 of 10 treated lungs positive for human tumour DNA, and preserved bone (paper, full text; PMID 39805917). This is the strongest single metastasis result for DKK1. An earlier paper from that laboratory preserved bone but could not detect lung metastases, so it does not support a metastasis claim (paper, full text; PMID 35277659).
-  - **A small-molecule DKK1 inhibitor, WAY262611,** reduced metastasis in the antibody laboratory's own model (paper, abstract only; PMID 39781890; PMID 39713389 is its preprint, not a separate study). A free preprint version exists (PMC11661202), so its numbers can be checked; we have not yet done so.
+  - **A DKK1-blocking morpholino** reduced lung metastasis in the same patient-derived model, implanted without an amputation step, from 7 of 9 control lungs to 2 of 10 treated lungs positive for human tumour DNA, and preserved bone (paper, full text; PMID 39805917). This is the strongest single metastasis result for DKK1. An earlier paper from that laboratory preserved bone but could not detect lung metastases, so it does not support a metastasis claim (paper, full text; PMID 35277659).
+  - **A small-molecule DKK1 inhibitor, WAY262611,** reduced metastasis in the antibody laboratory's own implant-then-amputate model only when given before amputation: mean metastatic index 1.00 against 3.33 in controls (p = 0.005); started after amputation, 2.11 (p = 0.067, not significant). It had no significant effect on survival (paper, full text; PMID 39781890, PMC12048250; PMID 39713389 is its preprint, not a separate study).
   - **An independent group** in China reported that an oral compound that lowers DKK1 reduced lung metastasis and bone destruction in an orthotopic model, with methotrexate as an active comparator (paper, full text; PMID 39280613).
 - **Caution:**
   - The decisive work comes from two laboratories (one at Johns Hopkins, then Albert Einstein College of Medicine; one at Texas A&M), and they are less independent than they look. The antibody and small-molecule results come from the same laboratory, and the morpholino laboratory deliberately used the antibody laboratory's patient-derived model so the results could be compared.
@@ -60,7 +60,7 @@ The two targets have different strengths:
 
 ### What neither target has yet
 
-No published study has reported FAK, activated FAK or DKK1 protein in dog osteosarcoma tumours (PubMed search, November 2026). RNA levels could already be read from public canine osteosarcoma RNA sequencing (for example Gardner et al. 2019, PMID 31341965), and the Texas A&M grant's first aim characterises DKK1 in canine osteosarcoma models.
+No published study has reported FAK, activated FAK or DKK1 protein in dog osteosarcoma tumours (PubMed search, November 2026). Our own check of public tumour RNA data from 59 dogs treated with amputation and chemotherapy found that DKK1 RNA did not go with faster relapse (HR 0.92, 0.67–1.26) and FAK (PTK2) RNA was inconclusive (1.08, 0.80–1.46) (our calculation; `reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). This does not test whether blocking either target works. The Texas A&M grant's first aim characterises DKK1 in canine osteosarcoma models.
 
 ## Why dogs
 
@@ -71,8 +71,8 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 
 ## Why it is timely
 
-- NIH funds osteosarcoma work on both targets: FAK inhibition at Colorado State's veterinary school (R37 CA303990, to August 2030), DKK-1 at Albert Einstein College of Medicine (R01 CA262802, funded through June 2026) and the canine DKK1 morpholino at Texas A&M (R21 CA286523, to December 2027) (registry).
-- VEGFR2-blocking kinase pills are the most consistently active targeted drugs in relapsed osteosarcoma, but their benefit is brief and they have not improved survival (`reports/Why kinase-inhibitor pills work in osteosarcoma.md`). Relapse chemotherapy (ifosfamide and etoposide) also does well over the first months, and the only randomized win in relapse so far is an antibody-drug conjugate against B7-H3 (ARTEMIS-011). New anti-metastatic candidates are needed.
+- NIH funds osteosarcoma work on both targets: FAK inhibition at Colorado State's veterinary school (R37 CA303990, to August 2030) and the canine DKK1 morpholino at Texas A&M (R21 CA286523, to December 2027); a DKK-1 grant at Albert Einstein College of Medicine (R01 CA262802) ran to June 2026 (registry).
+- VEGFR2-blocking kinase pills are the most consistently active targeted drugs in relapsed osteosarcoma, but their benefit is brief and they have not improved survival (`reports/Why kinase-inhibitor pills work in osteosarcoma.md`). Relapse chemotherapy (ifosfamide and etoposide) also does well over the first months. In randomized trials in relapse, regorafenib (against placebo), apatinib added to chemotherapy, and a B7-H3 antibody-drug conjugate (against chemotherapy, ARTEMIS-011) delayed progression, but none has been shown to help patients live longer. New anti-metastatic candidates are needed.
 - Our close reading of MDM2, the most-studied untested target, found its osteosarcoma evidence weaker than its paper count suggests (`research_notes/Osteosarcoma literature map/orphan_targets_close_read.md`), which leaves FAK and DKK1 as the stronger candidates.
 
 ## A possible design, for discussion
@@ -80,11 +80,11 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 - **Population:** client-owned dogs with limb osteosarcoma, after amputation and standard carboplatin, with no visible lung metastases.
 - **Arms:** standard care with or without defactinib (or a DKK1 blocker: the canine morpholino once ready, or DKN-01 if it can be supplied), randomized, or single-arm against the large historical canine control data.
 - **Endpoint:** time to lung metastasis. Activated FAK in the amputated tumour, or DKK1 in blood, would be measured to define who benefits. In the BHQ880 mouse study, human DKK1 was measurable in mouse blood and tracked tumour growth (paper, full text); whether it gives early warning of metastasis is not established, and no canine assay or threshold exists yet, so one would have to be built first.
-- **Before the dog study:** measure FAK, activated FAK and DKK1 in banked canine osteosarcoma tissue, read their RNA levels from public canine data, and confirm drug activity in canine osteosarcoma cell lines. These are small, cheap steps, and for DKK1 the Texas A&M programme is already doing part of the last one.
+- **Before the dog study:** measure FAK, activated FAK and DKK1 protein in banked canine osteosarcoma tissue, and confirm drug activity in canine osteosarcoma cell lines. These are small, cheap steps, and for DKK1 the Texas A&M programme is already doing part of the last one.
 
 ## What we are asking
 
-1. **FAK:** what did the Colorado State defactinib study in dogs show, and is it still enrolling? Could the canine FAK study planned under the R37 grant include dogs after amputation with metastasis-free survival as an endpoint?
+1. **FAK:** has the Colorado State defactinib study enrolled dogs, and what has it found? Could the canine FAK study planned under the R37 grant include dogs after amputation with metastasis-free survival as an endpoint?
 2. **DKK1:** when might the canine DKK1 morpholino be ready for client-owned dogs, and would an independent expression survey or replication help? Could DKN-01 (sirexatamab) be supplied for a canine study?
 3. **Both:** would a post-amputation pet-dog study be feasible through an existing consortium, and roughly what would it cost? What evidence would you need first?
 
@@ -94,7 +94,8 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 - For FAK, the only mouse study that measured metastasis is small (6 mice per arm), uses one engineered cell line and reports an unusual dose; it needs repeating.
 - For DKK1, the decisive mouse results come from two laboratories sharing one model; the independent result uses a different compound and a rat cell line.
 - The Colorado State canine study details come from a web listing we could not open directly.
-- Two papers (PMIDs 23845472 and 39781890) were read only as abstracts.
+- No mouse study has shown that FAK or DKK1 blockade started only after amputation reduces metastasis; the one test of this (WAY262611) fell short of significance.
+- Several papers were read only as abstracts (for example PMID 23845472); each is labelled above.
 
 **Supporting files:**
 - `research_notes/Osteosarcoma literature map/fak_dkk1_full_text_check.md`
@@ -106,6 +107,12 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 
 ## Change log
 
+- **December 2, 2026 (deep audit, `research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).**
+  - "The only randomized win in relapse" corrected: regorafenib, apatinib with chemotherapy and the B7-H3 conjugate all delayed progression in randomized relapse trials; none has been shown to extend survival.
+  - DKK1 mouse evidence: in the implant-then-amputate studies the drug was started before amputation, and WAY262611 started after amputation was not significant (p = 0.067). That paper is now read in full (PMC12048250); a caveat was added.
+  - The Einstein DKK-1 grant (R01 CA262802) is described as having ended in June 2026, not as current funding.
+  - Our check of tumour RNA in 59 dogs (DKK1 not linked to faster relapse, FAK inconclusive) added; the RNA step removed from future work.
+  - The summary no longer says dog work on both targets "has already begun": the FAK study is a listing with status unconfirmed, and the DKK1 drug is still being tested in cells and mice. The FAK question now asks whether the study has enrolled dogs.
 - **November 20, 2026 (consistency check).**
   - Colorado State's canine defactinib study is now described everywhere as a web listing with status and results unconfirmed, not as a study that has already treated dogs (summary and "different strengths").
   - "The only drug class clearly above the historical benchmark" replaced: VEGFR2-blocking pills are the most consistently active targeted drugs in relapse, but IE chemotherapy alone also reaches 42–66% at four months, and the B7-H3 conjugate in ARTEMIS-011 beat gemcitabine–docetaxel in a randomized trial.
