@@ -37,7 +37,7 @@ Cycle 3 estimated that about one in seven relapsed osteosarcomas has lost the ge
 | NCT05732831 | Vopimetostat (TNG462) | Tango Therapeutics | 1/2 | **Has a group for MTAP-deleted sarcoma, soft tissue or bone.** Sites also in France and Spain |
 | NCT05245500 | Navlimetostat (BMS-986504, MRTX1719) | Bristol-Myers Squibb | 1 | Any solid tumour with MTAP deletion |
 | NCT07492680 | Navlimetostat, alone or with other drugs | Bristol-Myers Squibb | 2 | Groups may be organised by tumour type; the record does not list them |
-| NCT07382544 | Navlimetostat with olaparib | M.D. Anderson Cancer Center | 1 | Any solid tumour with MTAP loss |
+| NCT07382544 | Navlimetostat with olaparib | M.D. Anderson Cancer Center | 1 | Any solid tumour with MTAP loss in the dose-escalation part only, enriched for bile-duct and pancreatic cancer; the expansion part is limited to those two |
 | NCT06130553 | AZD3470 | AstraZeneca | 1/2 | One part takes any MTAP-deficient solid tumour |
 | NCT06810544 | TNG456, alone or with abemaciclib | Tango Therapeutics | 1/2 | Any tumour with confirmed MTAP loss |
 | NCT06914128 | BAY 3713372 | Bayer | 1/2 | MTAP-deleted solid tumours |
@@ -78,6 +78,7 @@ The other 13 trials in group A have sites only outside the United States (one li
 
 ## Change log
 
+- 2026-12-02: after the weekly audit, our description of NCT07382544's eligibility corrected: any solid tumour only in its dose-escalation part.
 - 2026-11-28: after a second independent check, an unsourced range replaced by the project's own figure (5 of 19) and advice-like wording removed.
 - 2026-11-27: after an independent check, search terms counted correctly, the CDKN2A wording narrowed to MTAP loss, one trial with no sites and one not requiring MTAP loss noted, and the phrase calling age changes small decisions removed.
 - 2026-11-24: search run, records read and classified, report written.

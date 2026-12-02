@@ -4,7 +4,7 @@
 
 ## Summary
 
-Osteosarcoma trials mostly fail to finish rather than fail to work. Of the 99 interventional trials that were terminated, withdrawn or suspended, 44 stopped mainly for poor recruitment and 20 for business or funding reasons, while only about 7 to 9 cited lack of efficacy; the 65 terminated trials had enrolled about 1,970 patients before they stopped. Randomized evidence is thin: we count 27 randomized trials devoted to osteosarcoma alone across about four decades, and the five largest have not updated their records in years. Trials with a site in China now make up about a fifth of new trials, yet none has posted results on ClinicalTrials.gov. Three trials that first looked unpublished turned out to be published, all with negative results. Four large randomized trials, together planning about 1,080 patients, still have no public results.
+Osteosarcoma trials mostly fail to finish rather than fail to work. Of the 99 interventional trials that include osteosarcoma and were terminated, withdrawn or suspended, 44 stopped mainly for poor recruitment and 20 for business or funding reasons, while only about 5 to 9 cited lack of efficacy. Most of the 99 (83) test drugs in several cancers at once; of the 14 for osteosarcoma alone, 11 stopped or paused mainly for poor recruitment (one of them also citing futility) and 1 or 2 for lack of efficacy. The 65 terminated trials had enrolled about 1,970 patients before they stopped, about 1,850 of them in multi-cancer trials, where the registry does not say how many had osteosarcoma. Randomized evidence is thin: we count 27 randomized trials devoted to osteosarcoma alone across about four decades, and the five largest whose status is "unknown" have not updated their records in years. Trials with a site in China now make up about a fifth of new trials, yet none has posted results on ClinicalTrials.gov. Three trials that first looked unpublished turned out to be published, all with negative results. Four large randomized trials, together planning about 1,080 patients, still have no public results.
 
 **How to read the labels.** After each key number we say where it comes from:
 
@@ -16,7 +16,7 @@ Osteosarcoma trials mostly fail to finish rather than fail to work. Of the 99 in
 
 ## Why trials stop
 
-Among the 99 interventional trials that were terminated (65), withdrawn before enrolling anyone (26) or suspended (8) (registry):
+Among the 99 interventional trials that include osteosarcoma and were terminated (65), withdrawn before enrolling anyone (26) or suspended (8) (registry). 83 of them test drugs in several cancers, 14 are for osteosarcoma alone and 2 for bone sarcomas:
 
 | Main reason in the registry, grouped automatically | Trials |
 |---|---|
@@ -31,9 +31,9 @@ Among the 99 interventional trials that were terminated (65), withdrawn before e
 
 (our calculation)
 
-The grouping takes the first matching keyword in each free-text reason, so mixed reasons are counted once. Two trials grouped under recruitment also cite futility or a missed primary objective (NCT00752206, NCT01313884). One trial grouped under efficacy, the tumour-infiltrating-lymphocyte trial NCT06566092, was in fact closed on a company decision "after reviewing the available safety and efficacy data". Another, NCT03468075, says only "stopping rules met". So **about 7 to 9 trials stopped for lack of efficacy**, depending on how these mixed reasons are read (our calculation). Poor recruitment ended roughly five to six times as many trials. Each trial and its stated reason is in `data/osteosarcoma_trials_flags.csv`.
+The grouping takes the first matching keyword in each free-text reason, so mixed reasons are counted once. Two trials grouped under recruitment also cite futility or a missed primary objective (NCT00752206, NCT01313884). One trial grouped under efficacy, the tumour-infiltrating-lymphocyte trial NCT06566092, was in fact closed on a company decision "after reviewing the available safety and efficacy data". Another, NCT03468075, says only "stopping rules met". So **about 5 to 9 trials stopped for lack of efficacy**, depending on how these mixed reasons are read: 5 if those two are set aside, 9 if the two recruitment trials that also cite futility are added (our calculation). Poor recruitment ended roughly five to nine times as many trials. **In the 14 osteosarcoma-only trials** the pattern is stronger: 11 were grouped under poor recruitment, 1 under lack of efficacy and 2 under other reasons (our calculation). One of the 11, NCT00752206 above, also cites futility, so 1 or 2 stopped for lack of efficacy. In the 83 multi-cancer trials, poor recruitment (31) also far outnumbers lack of efficacy (4 to 7, read the same way). Each trial and its stated reason is in `data/osteosarcoma_trials_flags.csv`.
 
-**Patients in stopped trials.** Terminated, suspended and withdrawn trials report enrolment differently, so we count them separately (our calculation, from registry enrolment fields):
+**Patients in stopped trials.** Terminated, suspended and withdrawn trials report enrolment differently, so we count them separately (our calculation, from registry enrolment fields). Of the 1,967 patients in terminated trials, 1,853 were in multi-cancer trials, 108 in the 11 osteosarcoma-only trials and 6 in bone-sarcoma trials; the registry does not say how many patients in multi-cancer trials had osteosarcoma.
 
 | Status | Trials | Patients | What the number means |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Nine of these were then searched one by one: PubMed, Europe PMC, conference abst
 
 On socazolimab's status: a 2025 phase 3 paper in lung cancer states that China's regulator gave it conditional approval for cervical cancer in December 2023 (paper, full text). We did not find the regulator's own notice. We found no osteosarcoma filing.
 
-**Finished trials with no posted results and no paper citing their registry number.** Among interventional trials that ended between 2010 and 2023, the automated check found 23, covering 949 patients (our calculation). The follow-up search found two of them published:
+**Finished trials with no posted results and no paper citing their registry number.** Among interventional trials that ended, or were due to end, between 2010 and 2023, the automated check found 23, covering 949 patients (our calculation); 6 of the 23 have unknown status, so are not known to have ended. The follow-up search found two of them published:
 
 | Trial | Status | Patients | Question | What the follow-up found |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@ That leaves 21 trials and about 810 patients with no results found (our calculat
 
 - **The pooled control dataset (gap 1 in the research report).** In total, 147 studies in the registry file have posted results. 92 of them are marked completed, and 117 report efficacy outcomes in a standard arm-level format. Extracting these is the cheapest first version of the historical-control dataset that the European FOSTER consortium says is missing. That extraction is now done: `reports/Osteosarcoma pooled control dataset.md`.
 - **Low-cost maintenance strategies.** Metronomic maintenance after standard therapy was tested in 296 randomized children and young adults in Latin America and did not help (paper, abstract only). DFMO is being tested now. The 400-patient lithium trial remains unreported.
-- **Recruitment is the bottleneck, not ideas.** Poor recruitment ended five to six times as many trials as lack of efficacy. So platform designs and pooled controls matter more than any single new drug. The new FOSTER platform (NCT07871864, Gustave Roussy, recruiting since October 2026, 530 planned across the whole platform) is one such design (registry).
+- **Recruitment is the bottleneck, not ideas.** Poor recruitment ended five to nine times as many trials as lack of efficacy (11 against 1 or 2 in osteosarcoma-only trials). So platform designs and pooled controls matter more than any single new drug. The new FOSTER platform (NCT07871864, Gustave Roussy, recruiting since October 2026, 530 planned across the whole platform) is one such design (registry).
 - **The China shift.** About a fifth of new trials now run in China, and none of them has posted results on ClinicalTrials.gov. Following them requires Chinese-language conference abstracts, journals and the Chinese trial registry, which this project has not yet searched.
 
 ## Limits
@@ -155,3 +155,9 @@ That leaves 21 trials and about 810 patients with no results found (our calculat
 - Robatumumab is no longer described as leaving its question unanswered, since it posted results.
 - Socazolimab's approval for cervical cancer is now sourced, with the caveat that we did not find the regulator's own notice.
 - "China trials often without posted results" became a number: 0 of 64.
+
+**December 2, 2026 (weekly audit, `research_notes/Audit/audit_weekly_2026-11-30.md`).**
+- The 99 stopped trials are now described as trials that include osteosarcoma: 83 test drugs in several cancers. The osteosarcoma-only figures are given beside them (14 stopped or paused: 11 mainly for poor recruitment, 1 or 2 for lack of efficacy), and the ~1,970 patients are split by trial type.
+- "About 7 to 9" stopped for lack of efficacy became "about 5 to 9", the range the text's own reasoning supports; "five to six times" became "five to nine times".
+- "The five largest" randomized trials became "the five largest whose status is unknown"; the largest overall include recently updated trials.
+- The 23 unpublished trials: 6 have unknown status, so "ended" became "ended, or were due to end".

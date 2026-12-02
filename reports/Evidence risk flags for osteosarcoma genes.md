@@ -76,7 +76,7 @@ Counts: **75 genes high, 100 elevated, 187 typical** (our calculation). For **52
 - **IL-6 receptor:** the three are one retracted paper on LINC01116 (PMID 30098545) and two corrections to it, all listed by PubMed as retracted.
 
 **What this means for the leads:**
-- **FAK and IL-6 have low retraction and low microRNA-type shares.** That is not the same as strong evidence. For FAK, the close reading found that only about 12 of 105 papers actually block FAK. For IL-6, 34% of all its osteosarcoma papers are cell-line-only (our calculation). IL-6 work should build on IL-6 itself, not on IL-6 receptor papers, 69% of which are microRNA-type.
+- **FAK and IL-6 have low retraction and low microRNA-type shares.** That is not the same as strong evidence. For FAK, the close reading found that only about 12 of 105 papers actually block FAK. For IL-6, 34% of its non-review osteosarcoma papers of all years (25% of those since 2010) are cell-line-only (our calculation). IL-6 work should build on IL-6 itself, not on IL-6 receptor papers, 69% of which are microRNA-type.
 - **DKK1's elevated flag should not count against it**, for the reasons above.
 - **Cyclin E1's high flag is fragile.** The case against a cyclin E1 trial rests on the close reading, not on this flag.
 - **CDK6** is now flagged high because 44% of its papers since 2010 are microRNA-type. CDK4/6 inhibitors have 14 osteosarcoma trials, so the CDK6 rationale in those trials deserves a second look.
@@ -109,3 +109,4 @@ Among journals with at least 30 osteosarcoma papers since 2010, the most retract
   - "FAK and IL-6 rest on clean literatures" is softened to low retraction and microRNA-type shares.
   - Stale references to numbered leads are removed.
   - The unsupported claim about publisher retraction rounds is softened.
+- **December 2, 2026 (weekly audit, `research_notes/Audit/audit_weekly_2026-11-30.md`).** The IL-6 cell-line-only share now states its base (non-review papers of all years) and gives the since-2010 figure used elsewhere in the report.

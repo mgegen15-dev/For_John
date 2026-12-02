@@ -59,11 +59,11 @@ All figures in this section are focused-tier totals for 2015–2025 unless state
 |---|---|---|---|
 | Drugs and targets | 133 | $47.9M | DKK-1 metastasis R01, $3.3M (7%) |
 | Genomics and epigenetics | 43 | $37.5M | NCI in-house genome project, $20.4M (54%) |
-| Dogs and comparative oncology | 31 | $28.5M | NCI Comparative Oncology Program laboratory, $13.6M (48%) |
-| Immunotherapy and the immune system | 51 | $26.5M | NCI in-house immune-evasion project, $4.9M (19%) |
+| Dogs and comparative oncology | 31 | $28.5M | NCI Comparative Oncology Program laboratory, $14.6M (51%) |
+| Immunotherapy and the immune system | 51 | $26.5M | NCI in-house immune-evasion project, $6.4M (24%) |
 | Metastasis and the lung | 83 | $23.2M | DKK-1 metastasis R01, $3.3M (14%) |
 | Germline and inherited risk | 18 | $14.8M | Genetic Modifiers of Cancer Risk (multi-cancer, in-house), $13.7M (93%) |
-| Laboratory models (PDX, 3D, mouse) | 35 | $9.9M | MD Anderson PDX U01, $2.0M (20%) |
+| Laboratory models (PDX, 3D, mouse) | 35 | $9.9M | Patient-derived xenograft U01 (Albert Einstein, then MD Anderson), $3.6M (36%) |
 | Clinical trials and outcomes | 12 | $4.7M | Testicular effects of chemotherapy R01, $3.2M (68%) |
 | ctDNA and liquid biopsy | 8 | $3.3M | Dana-Farber liquid-biopsy R37, $2.8M (85%) |
 
@@ -91,3 +91,4 @@ All figures in this section are focused-tier totals for 2015–2025 unless state
   - **Search widened** to "osteogenic sarcoma" as well as "osteosarcoma" (no new grants found).
   - **Topic classifier added to the tool** so the topic table can be rebuilt. Topic figures changed slightly with the new regexes and de-duplication; genomics fell from $53.2M to $37.5M because Count Me In left the substantial tier.
   - **Corrections:** K and F training grants total $4.8M, not "under $4M"; the dog total is about half NCI's in-house Comparative Oncology Program laboratory, not "mainly two U01s"; ctDNA has two current grants, not one, and all its funding is since 2020; the Sarcoma SPORE is partly counted, not wholly excluded. The opinion that few scientists are being trained, and an unsupported cross-report claim that "the big genome re-analysis has already been done", were removed. FY2018 and FY2024 upper-bound figures were re-rounded.
+- **December 2, 2026 (weekly audit, `research_notes/Audit/audit_weekly_2026-11-30.md`).** Three "largest single programme" figures in the topic table had been split by changes in a project's title between years. Grouped by core project number they are: dogs $14.6M (51%), immune $6.4M (24%) and laboratory models $3.6M (36%). No headline number changed.

@@ -1,5 +1,5 @@
 # For John: software used to build the analyses (verified November 2026).
-# Python 3.13.18 was used; any Python 3.10 or newer should work.
+# Python 3.13.18 was used; Python 3.12 or newer is needed for the pinned versions.
 # Most scripts in tools/ (including survival_analysis.py and the research-engine
 # scripts engine_cycle*.py) need some of the pinned packages below: numpy, scipy,
 # pandas, h5py, matplotlib. Install them all with: pip install -r requirements.txt
