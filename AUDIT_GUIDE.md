@@ -14,7 +14,7 @@ If you have half an hour rather than a day, these three checks test the project'
    |---|---|
    | [NCT00634322](https://clinicaltrials.gov/study/NCT00634322) | Poor recruitment |
    | [NCT00673179](https://clinicaltrials.gov/study/NCT00673179) | Poor recruitment |
-   | [NCT00752206](https://clinicaltrials.gov/study/NCT00752206) | Poor recruitment (also cites futility) |
+   | [NCT00752206](https://clinicaltrials.gov/study/NCT00752206) | Poor recruitment (also cites futility, so it is counted in both ranges) |
    | [NCT01258634](https://clinicaltrials.gov/study/NCT01258634) | Poor recruitment (lead investigator left; 2 enrolled) |
    | [NCT01759303](https://clinicaltrials.gov/study/NCT01759303) | Poor recruitment |
    | [NCT01886105](https://clinicaltrials.gov/study/NCT01886105) | Poor recruitment |
@@ -25,7 +25,7 @@ If you have half an hour rather than a day, these three checks test the project'
    | [NCT06341712](https://clinicaltrials.gov/study/NCT06341712) | Poor recruitment |
    | [NCT03013127](https://clinicaltrials.gov/study/NCT03013127) | Lack of efficacy |
    | [NCT05558280](https://clinicaltrials.gov/study/NCT05558280) | Other (not started) |
-   | [NCT05691478](https://clinicaltrials.gov/study/NCT05691478) | Other (paused to extend follow-up in October 2026; listed as recruiting again in a registry update submitted November 23, 2026 (on December 2, 201 of its 205 sites were still marked suspended)) |
+   | [NCT05691478](https://clinicaltrials.gov/study/NCT05691478) | Other (paused in October 2026 to extend follow-up; listed as recruiting again in a registry update submitted November 23, 2026; on December 2, 201 of its 205 sites were still marked suspended) |
 
 2. **Retracted papers (about 10 minutes).** We say 8.7% of microRNA-type osteosarcoma papers since 2010 have been retracted. These 5 were drawn at random from the 244 we counted as retracted: [28109080](https://pubmed.ncbi.nlm.nih.gov/28109080/), [31434545](https://pubmed.ncbi.nlm.nih.gov/31434545/), [31454677](https://pubmed.ncbi.nlm.nih.gov/31454677/), [32596384](https://pubmed.ncbi.nlm.nih.gov/32596384/), [34949159](https://pubmed.ncbi.nlm.nih.gov/34949159/). Is each marked as retracted on PubMed? If you have longer, search PubMed for any osteosarcoma microRNA paper and compare.
 
