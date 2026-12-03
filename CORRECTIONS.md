@@ -50,8 +50,8 @@
 
 | Page | Last changed | History |
 |---|---|---|
+| [Home page](index.html) | December 3, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [How this was made](HOW_THIS_WAS_MADE.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
-| [Home page](index.html) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John: one-page summary](SUMMARY.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
 | [For Families](FAMILIES.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
 | [Auditor's guide](AUDIT_GUIDE.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |

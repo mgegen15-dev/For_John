@@ -290,6 +290,9 @@ def write_corrections():
             pages.append((max(e) if e else "", title, src, len(e)))
         else:
             changed = cs.git("log", "-1", "--format=%cs", "--", src).strip()
+            if cs.git("status", "--porcelain", "--", src).strip():   # being changed now: dated today, as last_updated() does
+                import datetime
+                changed = datetime.date.today().isoformat()
             inplace.append((changed, title, src))
     pages.sort(key=lambda p: (p[0], p[1]), reverse=True)
     inplace.sort(key=lambda p: (p[0], p[1]), reverse=True)
