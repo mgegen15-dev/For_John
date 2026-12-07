@@ -1,0 +1,864 @@
+{
+ "preregistration": "research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md",
+ "preregistration_commit": "81e6976",
+ "dogs": 186,
+ "dfi_events": 143,
+ "deaths": 124,
+ "km_median_dfi_days": 167.0,
+ "km_median_os_days": 280.0,
+ "one_year": {
+  "relapsed_before_365": 120,
+  "dfi_365_or_more": 41,
+  "excluded_censored_before_365": 25
+ },
+ "alp_elevated": 51,
+ "sirolimus_received_garg": 51,
+ "proximal_humerus": 39,
+ "trial_counts": {
+  "COTC021": 93,
+  "COTC022": 93
+ },
+ "trial_label_check": {
+  "COTC021|Rapa": 93,
+  "COTC021|SOC": 0,
+  "COTC022|Rapa": 0,
+  "COTC022|SOC": 93
+ },
+ "treatment_values": [
+  "SOC",
+  "SOC + Sirolimus"
+ ],
+ "expression": {
+  "gene_rows": 37952,
+  "tumour_columns_used": 186,
+  "tumour_columns_in_file": 190,
+  "library_size_min": 6587634.08,
+  "library_size_median": 10797170.515,
+  "library_size_max": 27420866.93,
+  "rows": {
+   "IL6": {
+    "row": "IL6_3",
+    "rows_for_symbol": 1
+   },
+   "IL1B": {
+    "row": "IL1B_3",
+    "rows_for_symbol": 1
+   },
+   "CXCL8": {
+    "row": "CXCL8_3",
+    "rows_for_symbol": 1
+   },
+   "IL1A": {
+    "row": "IL1A_3",
+    "rows_for_symbol": 1
+   },
+   "DKK1": {
+    "row": "DKK1_3",
+    "rows_for_symbol": 1
+   },
+   "PTK2": {
+    "row": "PTK2_3",
+    "rows_for_symbol": 1
+   },
+   "CD163": {
+    "row": "CD163_3",
+    "rows_for_symbol": 1
+   },
+   "CD14": {
+    "row": "CD14_3",
+    "rows_for_symbol": 1
+   },
+   "CD68": {
+    "row": "CD68_3",
+    "rows_for_symbol": 1
+   },
+   "CD3E": {
+    "row": "CD3E_3",
+    "rows_for_symbol": 1
+   },
+   "CD8A": {
+    "row": "CD8A_3",
+    "rows_for_symbol": 1
+   }
+  }
+ },
+ "zero_counts": {
+  "IL6": 18,
+  "IL1B": 89,
+  "CXCL8": 0,
+  "IL1A": 6,
+  "DKK1": 12,
+  "PTK2": 0,
+  "CD163": 0,
+  "CD14": 0,
+  "CD68": 0,
+  "CD3E": 0,
+  "CD8A": 35
+ },
+ "power": {
+  "schoenfeld_min_hr_per_sd_80pct": 1.2639987735103368,
+  "expected_ci_if_null": [
+   0.8488265408564879,
+   1.1780969984644616
+  ]
+ },
+ "composite_sd_before_rescaling": {
+  "H1": 0.8098041950163112,
+  "H4": 0.8157750873483068,
+  "H5": 0.972377356512627
+ },
+ "check_alp_hr_above_1": true,
+ "check_alp_ci_above_1": false,
+ "verdicts": {
+  "H1": "Refuted",
+  "H2": "Inconclusive",
+  "H3": "Refuted",
+  "H4": "Supported",
+  "H5": "Supported"
+ },
+ "adjusted_verdicts": {
+  "H1": "Refuted",
+  "H2": "Refuted",
+  "H3": "Refuted",
+  "H4": "Supported",
+  "H5": "Inconclusive"
+ },
+ "adjusted_verdict_differs": {
+  "H1": false,
+  "H2": true,
+  "H3": false,
+  "H4": false,
+  "H5": true
+ },
+ "adjusted_trial_verdicts": {
+  "H1": "Refuted",
+  "H2": "Inconclusive",
+  "H3": "Refuted",
+  "H4": "Supported",
+  "H5": "Supported"
+ },
+ "treatment_label_diagnostic": {
+  "COTC021 | SOC": {
+   "dogs": 42,
+   "events": 32,
+   "km_median_dfi_days": 70.0
+  },
+  "COTC021 | SOC + Sirolimus": {
+   "dogs": 51,
+   "events": 39,
+   "km_median_dfi_days": 322.0
+  },
+  "COTC022 | SOC": {
+   "dogs": 93,
+   "events": 72,
+   "km_median_dfi_days": 160.0
+  }
+ },
+ "il1b": {
+  "verdict_by_h1_rule": "Refuted",
+  "detected": 97,
+  "not_detected": 89
+ },
+ "rank_based_verdicts": {
+  "H1": "Refuted",
+  "H2": "Refuted",
+  "H3": "Refuted",
+  "H4": "Supported",
+  "H5": "Supported"
+ },
+ "pooled_with_cycle13": {
+  "H1": {
+   "hr": 1.064637246303055,
+   "lo": 0.9362624954760739,
+   "hi": 1.2106139802592542,
+   "p": 0.3393836342937312,
+   "cochran_q": 1.3259999744291593,
+   "i2": 0.2458521724855249,
+   "q_p": 0.2495180750314843,
+   "n": 245,
+   "events": 190,
+   "cycle13": {
+    "hr": 1.2394367121281713,
+    "lo": 0.9284453197582428,
+    "hi": 1.654597562914208
+   }
+  },
+  "H2": {
+   "hr": 1.0551766740392081,
+   "lo": 0.9070455641468947,
+   "hi": 1.227499320261415,
+   "p": 0.4865046493010253,
+   "cochran_q": 0.9923214423727437,
+   "i2": 0.0,
+   "q_p": 0.31917565485224786,
+   "n": 245,
+   "events": 190,
+   "cycle13": {
+    "hr": 0.9159638552382653,
+    "lo": 0.6672415070617449,
+    "hi": 1.2574004692806195
+   }
+  },
+  "H3": {
+   "hr": 1.0426977788207727,
+   "lo": 0.9041263086472295,
+   "hi": 1.2025074898931871,
+   "p": 0.5655039014078611,
+   "cochran_q": 0.07448605737481866,
+   "i2": 0.0,
+   "q_p": 0.7849136827208343,
+   "n": 245,
+   "events": 190,
+   "cycle13": {
+    "hr": 1.0813511809625354,
+    "lo": 0.8028744233541834,
+    "hi": 1.4564175200450138
+   }
+  },
+  "IL1B": {
+   "hr": 1.0660593542800054,
+   "lo": 0.9299843139474926,
+   "hi": 1.2220448558147063,
+   "p": 0.3585497879883469,
+   "cochran_q": 4.335590506812782,
+   "i2": 0.7693509111553228,
+   "q_p": 0.03732346715898424,
+   "n": 245,
+   "events": 190,
+   "cycle13": {
+    "hr": 1.335910218836138,
+    "lo": 1.0378024501361507,
+    "hi": 1.719649161125691
+   }
+  }
+ },
+ "results": {
+  "check": {
+   "ALP elevated vs normal": {
+    "hr": 1.3018233368903245,
+    "lo": 0.9027552271053492,
+    "hi": 1.8773017863395733,
+    "p": 0.15788467222323554,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   }
+  },
+  "H1": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.0254641989845497,
+    "lo": 0.8884124335599155,
+    "hi": 1.1836583817105084,
+    "p": 0.7312015226031123,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   }
+  },
+  "H2": {
+   "DKK1": {
+    "hr": 1.100194030587028,
+    "lo": 0.9261904506652744,
+    "hi": 1.3068876968769125,
+    "p": 0.2770107014190717,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Inconclusive"
+   }
+  },
+  "H3": {
+   "PTK2 (FAK)": {
+    "hr": 1.031464399457077,
+    "lo": 0.8768185651002844,
+    "hi": 1.213385356668018,
+    "p": 0.7085500018480599,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   }
+  },
+  "H4": {
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.8067663072446739,
+    "lo": 0.6940117695045818,
+    "hi": 0.9378398221831751,
+    "p": 0.005182270358912711,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   }
+  },
+  "H5": {
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.8252672004748948,
+    "lo": 0.6948050964932324,
+    "hi": 0.9802259016479506,
+    "p": 0.02870969343101161,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   }
+  },
+  "adjusted (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8), adjusted for sirolimus, ALP and proximal humerus": {
+    "hr": 1.0179920767057333,
+    "lo": 0.8890058371848301,
+    "hi": 1.165692985230868,
+    "p": 0.7964321397059099,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "DKK1, adjusted for sirolimus, ALP and proximal humerus": {
+    "hr": 1.0832121218892028,
+    "lo": 0.906871427360089,
+    "hi": 1.2938421760881116,
+    "p": 0.3779503465392088,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "PTK2 (FAK), adjusted for sirolimus, ALP and proximal humerus": {
+    "hr": 1.084081567814705,
+    "lo": 0.9116559768603608,
+    "hi": 1.2891187854907256,
+    "p": 0.3610028140205581,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "macrophage score (CD163, CD14, CD68), adjusted for sirolimus, ALP and proximal humerus": {
+    "hr": 0.8049039523034963,
+    "lo": 0.6843980835094101,
+    "hi": 0.9466279757998202,
+    "p": 0.008720823508717742,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   },
+   "T-cell score (CD3E, CD8A), adjusted for sirolimus, ALP and proximal humerus": {
+    "hr": 0.8781761721146183,
+    "lo": 0.7393395756548575,
+    "hi": 1.0430841451802606,
+    "p": 0.13899416474755608,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Inconclusive"
+   }
+  },
+  "adjusted, trial in place of treatment received (unplanned)": {
+   "inflammation score (IL6, IL1B, CXCL8), adjusted for trial, ALP and proximal humerus": {
+    "hr": 1.0179817704853846,
+    "lo": 0.8834804173676438,
+    "hi": 1.172959654417928,
+    "p": 0.805298277677916,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "DKK1, adjusted for trial, ALP and proximal humerus": {
+    "hr": 1.0964326341895905,
+    "lo": 0.9219573368282233,
+    "hi": 1.3039264110112598,
+    "p": 0.29783889768487226,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Inconclusive"
+   },
+   "PTK2 (FAK), adjusted for trial, ALP and proximal humerus": {
+    "hr": 1.0374703918185988,
+    "lo": 0.8784636702524559,
+    "hi": 1.2252581983167423,
+    "p": 0.6647458846493742,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "macrophage score (CD163, CD14, CD68), adjusted for trial, ALP and proximal humerus": {
+    "hr": 0.8063819383665953,
+    "lo": 0.6910453999163353,
+    "hi": 0.9409683222008183,
+    "p": 0.006283944554843351,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   },
+   "T-cell score (CD3E, CD8A), adjusted for trial, ALP and proximal humerus": {
+    "hr": 0.8370775656860753,
+    "lo": 0.7027962759842614,
+    "hi": 0.9970156002798987,
+    "p": 0.04621028797424987,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   }
+  },
+  "IL1B (secondary, queue item 25)": {
+   "IL1B alone": {
+    "hr": 0.9711216727967146,
+    "lo": 0.8255969098717174,
+    "hi": 1.142297520859212,
+    "p": 0.7235066558243346,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "IL1B detected vs not detected": {
+    "hr": 1.3566241275475484,
+    "lo": 0.9740690463567325,
+    "hi": 1.8894235786752716,
+    "p": 0.07114982376013693,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   }
+  },
+  "single gene (secondary)": {
+   "IL6": {
+    "hr": 1.0039708441156656,
+    "lo": 0.8526851124997878,
+    "hi": 1.1820981052188513,
+    "p": 0.9620697229453057,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "IL1B": {
+    "hr": 0.9711216727967146,
+    "lo": 0.8255969098717174,
+    "hi": 1.142297520859212,
+    "p": 0.7235066558243346,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CXCL8": {
+    "hr": 1.0907600287140935,
+    "lo": 0.9451842565409483,
+    "hi": 1.2587571492086378,
+    "p": 0.23458543169912105,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "IL1A": {
+    "hr": 0.906819372432543,
+    "lo": 0.7700010215602121,
+    "hi": 1.067948419799139,
+    "p": 0.2411339616242294,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CD163": {
+    "hr": 0.84859262012934,
+    "lo": 0.7220252646316794,
+    "hi": 0.997346589118764,
+    "p": 0.04634859417371858,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CD14": {
+    "hr": 0.8336409781803776,
+    "lo": 0.7146476801462038,
+    "hi": 0.9724474028368236,
+    "p": 0.020584598579303854,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CD68": {
+    "hr": 0.8082412707478532,
+    "lo": 0.6896272111376136,
+    "hi": 0.9472566354545272,
+    "p": 0.008560659793376937,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CD3E": {
+    "hr": 0.8332589133432705,
+    "lo": 0.7064455535144616,
+    "hi": 0.9828364170626699,
+    "p": 0.030350155607719267,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "CD8A": {
+    "hr": 0.8270215564721071,
+    "lo": 0.6933285970861301,
+    "hi": 0.9864942218510274,
+    "p": 0.0347627884089023,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   }
+  },
+  "overall survival (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.0058417858474689,
+    "lo": 0.8479160731774242,
+    "hi": 1.1931814128320295,
+    "p": 0.94670809673539,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   },
+   "DKK1": {
+    "hr": 1.1762107466867164,
+    "lo": 0.9800927121130655,
+    "hi": 1.411572296705052,
+    "p": 0.08117630411518463,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.0920192035589036,
+    "lo": 0.9096572119388903,
+    "hi": 1.3109399071323287,
+    "p": 0.3450331685654503,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   },
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.814099829372751,
+    "lo": 0.6910421021213867,
+    "hi": 0.9590711335100736,
+    "p": 0.013903168658168931,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   },
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.8708010975660861,
+    "lo": 0.7281205448951322,
+    "hi": 1.0414409493575185,
+    "p": 0.12971570926147852,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   },
+   "ALP elevated vs normal": {
+    "hr": 1.4444848617417734,
+    "lo": 0.9755541091661922,
+    "hi": 2.1388219230448593,
+    "p": 0.0663020060749158,
+    "n": 186,
+    "events": 124,
+    "converged": true
+   }
+  },
+  "one-year relapse (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.0538582377770658,
+    "lo": 0.7184199965753674,
+    "hi": 1.5459163033111245,
+    "p": 0.7884399766132483,
+    "n": 161,
+    "events": 120
+   },
+   "DKK1": {
+    "hr": 1.220892659099629,
+    "lo": 0.8389708760420483,
+    "hi": 1.7766753621715188,
+    "p": 0.29709575633112273,
+    "n": 161,
+    "events": 120
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.148094047295997,
+    "lo": 0.8078649785432152,
+    "hi": 1.6316092124867283,
+    "p": 0.4412148424088147,
+    "n": 161,
+    "events": 120
+   },
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.6611975614054094,
+    "lo": 0.44780521777531174,
+    "hi": 0.9762776266439539,
+    "p": 0.037460144941891524,
+    "n": 161,
+    "events": 120
+   },
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.6467956944375091,
+    "lo": 0.4622609813369781,
+    "hi": 0.9049967166446512,
+    "p": 0.011008413069135609,
+    "n": 161,
+    "events": 120
+   },
+   "ALP elevated vs normal": {
+    "hr": 1.6308139534883717,
+    "lo": 0.6842772810404474,
+    "hi": 3.8866614815101066,
+    "p": 0.26970034505991125,
+    "n": 161,
+    "events": 120
+   }
+  },
+  "rank-based (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.0928444910886803,
+    "lo": 0.9444911666175124,
+    "hi": 1.2645000016040724,
+    "p": 0.232968440403706,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "DKK1": {
+    "hr": 1.0781226686462342,
+    "lo": 0.9044651099837621,
+    "hi": 1.2851225280207275,
+    "p": 0.40122961455985673,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.0433035651263023,
+    "lo": 0.884768918278175,
+    "hi": 1.2302447639362362,
+    "p": 0.6141872384606237,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Refuted"
+   },
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.8036542850933671,
+    "lo": 0.6899929781570768,
+    "hi": 0.9360388154586422,
+    "p": 0.004961193734012875,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   },
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.8052213279072719,
+    "lo": 0.685458887191702,
+    "hi": 0.9459084987184908,
+    "p": 0.008368832152853264,
+    "n": 186,
+    "events": 143,
+    "converged": true,
+    "verdict": "Supported"
+   }
+  },
+  "COTC021 alone (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 0.8583597586664669,
+    "lo": 0.6526317757799173,
+    "hi": 1.1289390168253397,
+    "p": 0.27462465210690723,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   },
+   "DKK1": {
+    "hr": 1.2853038682191795,
+    "lo": 1.0241502422912416,
+    "hi": 1.6130504738868172,
+    "p": 0.030320025751494787,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.0622479103544578,
+    "lo": 0.8498858903951649,
+    "hi": 1.327673086239568,
+    "p": 0.595659638893431,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   },
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.79641102041001,
+    "lo": 0.6553375844495689,
+    "hi": 0.9678531011818128,
+    "p": 0.02211177688513554,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   },
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.7747937395452112,
+    "lo": 0.6102870068811551,
+    "hi": 0.9836443051709174,
+    "p": 0.03613639888225748,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   },
+   "ALP elevated vs normal": {
+    "hr": 1.7031352494861722,
+    "lo": 1.0176094117036767,
+    "hi": 2.8504744990379356,
+    "p": 0.04272422122395196,
+    "n": 93,
+    "events": 71,
+    "converged": true
+   }
+  },
+  "COTC022 alone (secondary)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.0961569388137162,
+    "lo": 0.9426211879819467,
+    "hi": 1.2747008552628354,
+    "p": 0.23307721904035783,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   },
+   "DKK1": {
+    "hr": 0.8839715099783534,
+    "lo": 0.6744347530857167,
+    "hi": 1.1586081928285479,
+    "p": 0.3716153896352641,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.0248163931209355,
+    "lo": 0.804590784348901,
+    "hi": 1.305320244823953,
+    "p": 0.8425845934925247,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   },
+   "macrophage score (CD163, CD14, CD68)": {
+    "hr": 0.8151601793984798,
+    "lo": 0.6388910473520946,
+    "hi": 1.040061714483161,
+    "p": 0.10017843977713746,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   },
+   "T-cell score (CD3E, CD8A)": {
+    "hr": 0.8770178999782119,
+    "lo": 0.6878907211337791,
+    "hi": 1.1181432940605236,
+    "p": 0.2896493690891434,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   },
+   "ALP elevated vs normal": {
+    "hr": 1.0275915279300276,
+    "lo": 0.6020812454528259,
+    "hi": 1.7538236845085449,
+    "p": 0.9205110572213845,
+    "n": 93,
+    "events": 72,
+    "converged": true
+   }
+  },
+  "pooled with cycle 13 (secondary, descriptive)": {
+   "inflammation score (IL6, IL1B, CXCL8)": {
+    "hr": 1.064637246303055,
+    "lo": 0.9362624954760739,
+    "hi": 1.2106139802592542,
+    "p": 0.3393836342937312,
+    "cochran_q": 1.3259999744291593,
+    "i2": 0.2458521724855249,
+    "q_p": 0.2495180750314843,
+    "n": 245,
+    "events": 190
+   },
+   "DKK1": {
+    "hr": 1.0551766740392081,
+    "lo": 0.9070455641468947,
+    "hi": 1.227499320261415,
+    "p": 0.4865046493010253,
+    "cochran_q": 0.9923214423727437,
+    "i2": 0.0,
+    "q_p": 0.31917565485224786,
+    "n": 245,
+    "events": 190
+   },
+   "PTK2 (FAK)": {
+    "hr": 1.0426977788207727,
+    "lo": 0.9041263086472295,
+    "hi": 1.2025074898931871,
+    "p": 0.5655039014078611,
+    "cochran_q": 0.07448605737481866,
+    "i2": 0.0,
+    "q_p": 0.7849136827208343,
+    "n": 245,
+    "events": 190
+   },
+   "IL1B alone": {
+    "hr": 1.0660593542800054,
+    "lo": 0.9299843139474926,
+    "hi": 1.2220448558147063,
+    "p": 0.3585497879883469,
+    "cochran_q": 4.335590506812782,
+    "i2": 0.7693509111553228,
+    "q_p": 0.03732346715898424,
+    "n": 245,
+    "events": 190
+   }
+  },
+  "check (secondary)": {
+   "sirolimus received vs not (Garg)": {
+    "hr": 0.41772917709729623,
+    "lo": 0.2873529790634321,
+    "hi": 0.6072589397441556,
+    "p": 4.8057021640477475e-06,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "COTC021 vs COTC022 (trial)": {
+    "hr": 0.9102675335230398,
+    "lo": 0.654917723725108,
+    "hi": 1.26517721626649,
+    "p": 0.5756841416268685,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   },
+   "proximal humerus vs other": {
+    "hr": 1.1296776556644081,
+    "lo": 0.7464680794751106,
+    "hi": 1.7096130977292303,
+    "p": 0.5640832218863026,
+    "n": 186,
+    "events": 143,
+    "converged": true
+   }
+  }
+ },
+ "P56": "wrong",
+ "P57": "right",
+ "all_converged": true
+}

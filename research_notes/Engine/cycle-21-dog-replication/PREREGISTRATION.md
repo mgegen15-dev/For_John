@@ -129,4 +129,10 @@ In `PREDICTIONS.md`:
 
 ## Deviations
 
-*None yet.*
+Recorded December 7, 2026, after the run. None changes a verdict.
+
+1. **One unplanned analysis added.** The secondary check on sirolimus (item 9) was expected near 1 but gave a hazard ratio of 0.42 (0.29–0.61) for Garg's "treatment received". Within COTC021, the 42 dogs that Garg lists as standard care had a Kaplan–Meier median disease-free interval of 70 days, against 322 days for the 51 listed as receiving sirolimus. So this label seems to record whether a dog stayed relapse-free long enough to start sirolimus, not a baseline assignment. A covariate like that does not belong in the adjusted model. The adjusted model was therefore run a second time, with the trial (COTC021 or COTC022, the assigned arm, known at baseline) in place of treatment received. Both versions are reported. The pre-registered version remains the one named in the plan.
+2. **Details the plan left open.**
+   - The rank-based inverse-normal transform (item 6) uses Blom's offsets, (rank − 3/8) / (n + 1/4), with ties averaged.
+   - The analyses of each trial alone (item 7) and of one-year relapse (item 5) keep the scale of one SD across all 186 dogs. Each trial is not rescaled on its own, and neither are the 161 dogs in the one-year analysis.
+3. **One descriptive addition.** Besides H1 to H3, IL1B alone is also pooled with cycle 13 (item 8), because research queue item 25 asks about it.
