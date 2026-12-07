@@ -11,7 +11,7 @@ How much of the tumour chemotherapy kills before surgery is one of the strongest
   - All three cohorts pointed the same way (1.32, 1.87 and 1.86), with no sign of disagreement between them (I² = 0%).
   - This is the engine's first "Supported" verdict in fifteen cycles.
 - **CCNE1: refuted.** 0.88 (0.59–1.30); an odds ratio of 1.5 or more is ruled out.
-- **9p21 loss: inconclusive.** 1.32 per unit of the score (0.83–2.10); per standard deviation 1.29 (0.85–1.97). In cycle 22, 9p21 copy-number loss leaned the same way more strongly (2.56 per SD, 98.33% CI 0.98–6.71), also inconclusive.
+- **9p21 loss: inconclusive.** 1.32 per unit of the score (0.83–2.10); per standard deviation 1.29 (0.85–1.97). In cycle 22, 9p21 copy-number loss leaned the same way more strongly (2.56 per SD, 98.33% CI 0.98–6.71), also inconclusive, just missing its rule.
 - **Predictions:** P43 (MYC supported, given 20%) was right. P44 (none supported) was wrong.
 
 **Why this needs replication before anyone relies on it.**
@@ -65,7 +65,7 @@ How much of the tumour chemotherapy kills before surgery is one of the strongest
 - **The right next test:**
   - MYC copy number, not RNA, against histologic response in a larger cohort with both measured. Hospital sequencing cohorts record copy number but, on cBioPortal, not response.
   - So it needs a centre's own records, or a public cohort. One such cohort (GEO GSE154540, 50 patients) was later found and tested in engine cycle 22: inconclusive, 1.19 per SD (98.33% CI 0.59–2.37). A larger cohort is still needed.
-  - It is added to the Research Queue.
+  - It was added as question 28 and tested in cycle 22.
 - **CCNE1 gain does not look like a marker of poor chemotherapy response.** That separates the CCNE1-drug question (cycles 6, 7 and 10) from the question of who responds to standard treatment.
 - **For families:** nothing here changes care. Histologic response is already measured after surgery and used by care teams. A gene test is not a substitute for it.
 

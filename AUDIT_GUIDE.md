@@ -133,7 +133,7 @@ These are the places we already know the work is weakest:
 - **Trial classification by one reader.** The trial counts in engine cycles 4 and 7 rest on one reading of each registry record. One error was found and corrected on November 25, 2026 (see the cycle 4 change log), and independent checks on November 26 and 27 found one more in each of cycles 7 and 12, now corrected (see their change logs).
 - **Unplanned observations.** Some engine reports describe things that were not in the plan (MCL1 in cycle 7, the microsatellite check in cycle 9). They are labelled as such and should not be read as results.
 - **Deviation records.** For cycles 1 to 3 the Deviations sections were committed before the results; for cycles 4 to 9 they were first committed together with the results, so git cannot show which came first. Changes made after a run are labelled as such.
-- **Not independent people.** All internal checks were run by AI models, not by independent people. Your review is the first independent check.
+- **Not independent people.** All internal checks were run by frontier AI models, not by independent people. Your review is the first independent check.
 
 ## How to report findings
 
