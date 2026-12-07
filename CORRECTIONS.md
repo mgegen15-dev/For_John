@@ -53,6 +53,7 @@
 | Page | Last changed | History |
 |---|---|---|
 | [Predictions log](PREDICTIONS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
+| [How work is checked before it is published](PROCESS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [How this was made](HOW_THIS_WAS_MADE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
 | [Home page](index.html) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John: one-page summary](SUMMARY.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
@@ -60,13 +61,13 @@
 | [Auditor's guide](AUDIT_GUIDE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
 | [All Reports](REPORTS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
 | [For Families](FAMILIES.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
-| [How work is checked before it is published](PROCESS.md) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [Evidence Explorer](explorer.html) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/explorer.html) |
 
 ## Audit records, newest first
 
 | Date | Record |
 |---|---|
+| December 7, 2026 | [Audit Q: the second-model protocol, December 7, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Q_second_model_protocol_2026-12-07.md) |
 | December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |
 | December 3, 2026 | [Audit O: home-page layout fix, December 3, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_O_homepage_layout_2026-12-03.md) |
 | December 2, 2026 | [Audit N: final verification of the deep-audit fixes and the new trust features](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md) |

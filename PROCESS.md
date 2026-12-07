@@ -1,13 +1,13 @@
 # How work is checked before it is published
 
-*The rules every change to For John follows. Adopted November 28, 2026, after independent checks in one week each found errors in published work. The aim: nothing reaches a family, researcher or funder until a reviewer other than its author has checked it.*
+*The rules every change to For John follows. Adopted November 28, 2026, after independent checks in one week each found errors in published work. Amended December 7, 2026 (second-model checks, rules 2 and 7). The aim: nothing reaches a family, researcher or funder until a reviewer other than its author has checked it.*
 
 **Who does the checking.** The reviews described here are run by separate frontier-AI review sessions, not by people. No human expert has yet reviewed this work; clinician and researcher review is being sought.
 
 ## The rules
 
 1. **Plan before data.** Every new test is written down, with the result that would count against it, and committed to git before its analysis is run (`research_notes/Engine/cycle-NN-*/PREREGISTRATION.md`). Any data downloaded or read before the plan is disclosed in the report. Changes after that are listed under "Deviations".
-2. **Independent check before publishing.** Every new or changed public file is checked by a separate frontier-AI review session that did not write it. The reviewer reads the file, its data and its sources fresh. It may read the project's working notes, but it does not share the author's session. It checks:
+2. **Independent check before publishing.** Every new or changed public file is checked by a separate frontier-AI review session that did not write it. Since December 7, 2026, that review session runs on a different frontier AI model from the one that did the work, so the check is less likely to share the author's blind spots. Before then, most checks ran in separate sessions of the same model. The reviewer reads the file, its data and its sources fresh. It may read the project's working notes, but it does not share the author's session. It checks:
    - every number against the data;
    - every claim against its source;
    - every sentence for overstatement.
@@ -32,7 +32,8 @@
    - They carry no statistics a family could misread as a personal prognosis.
    - They say where each fact comes from.
    - Clinician review is sought before wider outreach.
-7. **When in doubt, say less.** If a claim cannot be checked, it is labelled "unverified" or removed.
+7. **A second opinion at decision points.** Before a new research cycle is planned, or a major change to the site is made, the plan is reviewed by the second frontier AI model used for checks (rule 2), which says what it would do differently. Its advice, and what was done about it, is recorded with the plan: for a research cycle, in or beside its pre-registration; for a site change, in its audit record in `research_notes/Audit/`.
+8. **When in doubt, say less.** If a claim cannot be checked, it is labelled "unverified" or removed.
 
 ## What a public file is
 
