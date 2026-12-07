@@ -167,3 +167,10 @@ In `PREDICTIONS.md`:
 ## Deviations
 
 None yet.
+
+**2026-12-07 (run).** No departure from the analysis above. Three details the plan left open were fixed in `tools/engine_cycle22_copy_number_response.py` before it was first run:
+- **Noisy arrays left out (secondary 4):** each measure is re-standardised across the 43 remaining tumours, so the effect stays per SD.
+- **Rank-based version (secondary 5):** normal scores use Blom's offset, (rank − 3/8)/(n + 1/4), with average ranks for ties.
+- **Genome-wide spread (secondary 6):** the spread is z-scored before it enters the model; this does not change the gene's odds ratio.
+
+Also: `power_sim.py`, `qc_outcome_blind.py` and `thresholds_fixed_before_distributions.txt` from the planning folder are copied unchanged next to this file, so the plan's references to them can be checked. The full text of PMID 34036394 could not be read after the run either (the publisher's site was blocked from the analysis session), so the comparison with the paper rests on its abstract.

@@ -1,0 +1,18 @@
+Written 2026-12-07 before any gene-level copy-number value was computed or viewed (only the VALUE column definition,
+the first 3 data rows of the matrix printed by `sed`, and the platform annotation had been seen):
+- sample re-centring: subtract each sample's median log2 ratio over autosomal probes
+- gene value: median re-centred log2 ratio of probes within gene body +/- 250 kb (hg19); min probes 3 (else widen to +/-500 kb)
+- gain (main) >= 1.0 (2x sample average), lenient >= log2(1.5)=0.585
+- relative loss < log2(0.65) = -0.621 ; likely deep deletion <= -1.0 (descriptive only)
+
+Addendum, still before any gene-level value was computed: after counting platform probe POSITIONS only (no values),
+the gene window was widened from +/-250 kb to +/-500 kb because MYC has only 6 probes within +/-250 kb
+(8 within +/-500 kb). The 9p21 measure becomes one region (CDKN2A-MTAP span, chr9:21,802,635-21,995,323, +/-500 kb).
+Gene body +/-100 kb kept as a sensitivity window.
+
+Second addendum, after the outcome-blind distribution check (qc.py; response labels never loaded):
+the 9p21 region value at +/-500 kb gave 2 tumours <= -1.0 against 6 at +/-100 kb, i.e. the wider window dilutes focal
+deletions; MYC and CCNE1 values were nearly the same in both windows. The primary window is therefore set to gene
+body +/-100 kb for every measure (MYC 5 probes, CCNE1 5, 9p21 region 12, CDK4 19), with +/-500 kb as a sensitivity
+analysis. Thresholds unchanged. Gene coordinates switched to NCBI Gene GRCh37 annotation RS_2024_09 (probe counts at
++/-100 kb unchanged).
