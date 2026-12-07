@@ -1,6 +1,6 @@
 # How work is checked before it is published
 
-*The rules every change to For John follows. Adopted November 28, 2026; amended December 7, 2026 (second-model checks, rules 2 and 7); after independent checks in one week each found errors in published work. The aim: nothing reaches a family, researcher or funder until a reviewer other than its author has checked it.*
+*The rules every change to For John follows. Adopted November 28, 2026, after independent checks in one week each found errors in published work. Amended December 7, 2026 (second-model checks, rules 2 and 7). The aim: nothing reaches a family, researcher or funder until a reviewer other than its author has checked it.*
 
 **Who does the checking.** The reviews described here are run by separate frontier-AI review sessions, not by people. No human expert has yet reviewed this work; clinician and researcher review is being sought.
 

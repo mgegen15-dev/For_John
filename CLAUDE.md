@@ -17,7 +17,7 @@ For John is a public osteosarcoma research project and website (`docs/`, built b
 
 - **The work** (writing, analysis, fixes) runs on the session's default model.
 - **Every independent check runs on Fable** (`model: "fable"` in the Agent tool). That covers verification passes, pre-publication reviews, deep audits and re-checks of fixes. The checker must be a different model from the one that did the work.
-- **Fable as consultant at decision points.** Before planning a new research-engine cycle, or making a major change to the site, ask a Fable agent to review the plan and say what it would do differently. Record its advice, and what was done about it, with the plan (for a cycle, in the pre-registration or a note beside it).
+- **Fable as consultant at decision points.** Before planning a new research-engine cycle, or making a major change to the site, ask a Fable agent to review the plan and say what it would do differently. Record its advice, and what was done about it, with the plan (for a cycle, in the pre-registration or a note beside it; for a site change, in its audit record in `research_notes/Audit/`).
 - **The weekly audit** (a scheduled task in the owner's account) runs on Fable.
 - **Fallback.** If the session's default model is Fable, do the work on another model so that checker and author differ. If that is not possible, do not publish; tell the owner.
 

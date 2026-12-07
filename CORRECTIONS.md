@@ -67,6 +67,7 @@
 
 | Date | Record |
 |---|---|
+| December 7, 2026 | [Audit Q: the second-model protocol, December 7, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Q_second_model_protocol_2026-12-07.md) |
 | December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |
 | December 3, 2026 | [Audit O: home-page layout fix, December 3, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_O_homepage_layout_2026-12-03.md) |
 | December 2, 2026 | [Audit N: final verification of the deep-audit fixes and the new trust features](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md) |
