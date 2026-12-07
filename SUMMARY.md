@@ -28,10 +28,11 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
    - A canine trial that instead boosted immunity after amputation did worse than historical controls.
    - Approved IL-1 and IL-6 blockers have no registered efficacy trial in osteosarcoma on ClinicalTrials.gov.
    - Against the idea: a large trial of IL-1 beta blockade after surgery for lung cancer, in 1,382 patients, did not improve disease-free survival. That drug blocks IL-1 beta, not the IL-1 alpha that starts the osteosarcoma circuit, so it is not a direct test, but it is the biggest test of this approach after cancer surgery so far.
+   - In 186 pet dogs, tumour inflammation RNA did not go with faster relapse ([cycle 21](reports/Engine%20cycle%2021%20-%20in%20186%20more%20pet%20dogs%20do%20the%20leads%20go%20with%20faster%20relapse.md)). This tested the tumour, not inflammation after surgery.
    - [Lung metastasis report](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md)
 4. **FAK and DKK1 are the best-supported untested drug targets.** *Lead.*
    - Blocking either reduced lung metastasis in small mouse studies.
-   - Dog programmes for both are listed or planned; their results are not yet public.
+   - Dog programmes for both are listed or planned; their results are not yet public. In two groups of pet dogs (59 and 186), neither gene's tumour RNA marked faster relapse (cycles 13 and 21); this does not test whether blocking either helps.
    - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, which slowed every mouse model tested, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
    - [Brief](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) · [Approved drugs](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md)
 5. **One antibody-drug conjugate slowed relapsed osteosarcoma in a randomized trial, and LRRC15 is now confirmed as protein.** *Lead.*
@@ -48,7 +49,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
    - The areas flagged above as gaps get the least.
    - [Funding report](reports/NIH%20funding%20for%20osteosarcoma.md)
 8. **Testing ideas against data.** *Results.*
-   - Since November 24 the project has run 20 research-engine cycles, each planned in writing and committed before its analysis was run. Most were inconclusive or refuted. Of the biological questions, one (MYC and chemotherapy response) met its "Supported" rule, modestly, and needs replication; LRRC15 (cycle 11) met its "Maintained" rule on a measure that proved unstable. The trial counts (cycles 4, 7, 12 and 16–19) are listed in the Research Queue.
+   - Since November 24 the project has run 22 research-engine cycles, each planned in writing and committed before its analysis was run. Most were inconclusive or refuted. Of the biological questions, three results met their "Supported" rule. One is MYC and chemotherapy response (cycle 15), modestly; a direct test of MYC copy number in 50 new patients (cycle 22) was inconclusive, so it is still unreplicated. The other two come from 186 pet dogs (cycle 21): tumours with more macrophage or T-cell signal went with slower relapse, a pattern the source paper had already reported, so these were not blind tests. In the same dogs, the tumour inflammation score behind item 3 was refuted. LRRC15 (cycle 11) met its "Maintained" rule on a measure that proved unstable. The trial counts (cycles 4, 7, 12 and 16–19) are listed in the Research Queue.
    - Early trials of new cancer drugs rarely take teenagers: 78 of 1,434 early-phase solid-tumour trials recruiting or about to recruit accept 12- to 17-year-olds. Across trials of all statuses, those started in 2020–2024 took teenagers half as often as those started in 2014–2018.
    - None of the markers behind the leads was convincingly linked to survival in 89 young patients, in a small study that could miss modest links.
    - [Research Queue](RESEARCH_QUEUE.md) · [Survival test](reports/Do%20the%20leads%20predict%20survival.md)

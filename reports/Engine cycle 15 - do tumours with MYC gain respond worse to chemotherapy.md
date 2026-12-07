@@ -11,13 +11,13 @@ How much of the tumour chemotherapy kills before surgery is one of the strongest
   - All three cohorts pointed the same way (1.32, 1.87 and 1.86), with no sign of disagreement between them (I² = 0%).
   - This is the engine's first "Supported" verdict in fifteen cycles.
 - **CCNE1: refuted.** 0.88 (0.59–1.30); an odds ratio of 1.5 or more is ruled out.
-- **9p21 loss: inconclusive.** 1.32 per unit of the score (0.83–2.10); per standard deviation 1.29 (0.85–1.97).
+- **9p21 loss: inconclusive.** 1.32 per unit of the score (0.83–2.10); per standard deviation 1.29 (0.85–1.97). In cycle 22, 9p21 copy-number loss leaned the same way more strongly (2.56 per SD, 98.33% CI 0.98–6.71), also inconclusive.
 - **Predictions:** P43 (MYC supported, given 20%) was right. P44 (none supported) was wrong.
 
 **Why this needs replication before anyone relies on it.**
 - Three genes were tested and the plan fixed no correction for that. With a simple correction for three tests (p below 0.017), the MYC result would not pass.
 - The interval's lower end sits just above 1.
-- MYC RNA stands in for MYC gain. In the one cohort with copy-number calls (TARGET-OS), amplified tumours leaned the same way but too few to judge.
+- MYC RNA stands in for MYC gain. In the one cohort with copy-number calls (TARGET-OS), amplified tumours leaned the same way but too few to judge. Engine cycle 22 (December 7, 2026) later tested MYC copy number directly in 50 new patients (GEO GSE154540): odds ratio 1.19 per SD (98.33% CI 0.59–2.37), inconclusive. It neither confirms nor contradicts this result.
 - A poor response is a sign of risk; it does not mean a different treatment would help.
 
 **How to read the labels.** Every number here is **(our calculation)** from open data unless marked otherwise.
@@ -64,7 +64,7 @@ How much of the tumour chemotherapy kills before surgery is one of the strongest
 - **MYC is worth a proper replication.** The direction held in every cohort, and MYC gain is one of the more common changes in osteosarcoma. This project's copy-number report and cycle 7 found it in a meaningful minority of tumours, and prediction P2 already asks whether MYC gain marks poorer outcomes on kinase pills.
 - **The right next test:**
   - MYC copy number, not RNA, against histologic response in a larger cohort with both measured. Hospital sequencing cohorts record copy number but, on cBioPortal, not response.
-  - So it needs a centre's own records, or a public cohort not yet found.
+  - So it needs a centre's own records, or a public cohort. One such cohort (GEO GSE154540, 50 patients) was later found and tested in engine cycle 22: inconclusive, 1.19 per SD (98.33% CI 0.59–2.37). A larger cohort is still needed.
   - It is added to the Research Queue.
 - **CCNE1 gain does not look like a marker of poor chemotherapy response.** That separates the CCNE1-drug question (cycles 6, 7 and 10) from the question of who responds to standard treatment.
 - **For families:** nothing here changes care. Histologic response is already measured after surgery and used by care teams. A gene test is not a substitute for it.
@@ -93,6 +93,7 @@ How much of the tumour chemotherapy kills before surgery is one of the strongest
 
 ## Change log
 
+- 2026-12-07: notes added pointing to engine cycle 22, which tested MYC and 9p21 copy number in a new cohort (inconclusive); this report's results and verdicts are unchanged.
 - 2026-11-28: the figure's alt text and the Measures line state the 9p21 score's scale.
 - 2026-11-28: the 9p21 score's scale declared as a deviation, with the per-SD result in the summary.
 - 2026-11-28: after an independent check, the 9p21 score's result noted per standard deviation (1.29, 0.85–1.97); it had been reported per unit of the averaged score. Verdict unchanged.

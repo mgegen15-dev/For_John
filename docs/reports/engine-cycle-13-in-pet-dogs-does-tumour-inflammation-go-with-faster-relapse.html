@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#files-and-reproduction">Files and Reproduction</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Report · Updated November 27, 2026 · 4 min read</p>
-    <p class="crumb reviewed">Last independently checked November 28, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_H_final_verification_2026-11-28.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Report · Updated December 7, 2026 · 5 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>Engine Cycle 13: In Pet Dogs with Osteosarcoma, Does Tumour Inflammation Go with Faster Relapse?</h1>
     <p><em>Run November 26, 2026. The thirteenth cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-13-dog-inflammation/PREREGISTRATION.md"><code>research_notes/Engine/cycle-13-dog-inflammation/PREREGISTRATION.md</code></a>, committed at commit <code>4794e2e</code> before any expression value was read. The file containing the values had already been downloaded to read the clinical columns, so the order of reading rests on our account; the commit order shows only that the plan came before the results. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle13_dog_inflammation.py"><code>tools/engine_cycle13_dog_inflammation.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle13/results.csv"><code>data/engine/cycle13/results.csv</code></a>.</em></p>
     <h2 id="summary">Summary</h2>
@@ -57,12 +57,13 @@
     </ul>
     <p>We asked whether dogs whose tumours carried more of these signals before treatment relapsed sooner. The data come from a public trial of 59 dogs treated with amputation and chemotherapy, 47 of whom progressed or died during follow-up.</p>
     <ul>
-    <li><strong>Inflammation score (IL6, IL1B, CXCL8): inconclusive.</strong> Hazard ratio 1.24 per standard deviation (95% CI 0.93–1.66). It leans towards faster relapse but could be chance.</li>
+    <li><strong>Inflammation score (IL6, IL1B, CXCL8): inconclusive.</strong> Hazard ratio 1.24 per standard deviation (95% CI 0.93–1.65). It leans towards faster relapse but could be chance.</li>
     <li><strong>DKK1: refuted</strong> by the pre-registered rule: 0.92 (0.67–1.26). Dogs with more tumour DKK1 RNA did not relapse faster; an effect of 1.3 or more is ruled out.</li>
     <li><strong>PTK2 (FAK): inconclusive:</strong> 1.08 (0.80–1.46).</li>
     <li><strong>The built-in check was weak.</strong> Serum alkaline phosphatase, a long-known bad sign in dogs, leaned the expected way (1.22, 0.89–1.68) without reaching clarity. These 59 dogs are a small sample.</li>
     <li><strong>An exploratory flag, not a result:</strong> IL1B on its own leaned towards faster relapse (1.34, 1.04–1.72). It is one of four single genes looked at as a secondary analysis, with no correction for multiple tests.</li>
     <li><strong>Predictions:</strong> P38, P39 and P40 were all wrong. The scorecard records them.</li>
+    <li><strong>Later result (December 7, 2026):</strong> engine cycle 21 repeated this test in 186 other dogs with 143 relapses. Neither the inflammation score (1.03, 0.89–1.18) nor IL1B alone (0.97, 0.83–1.14) went with faster relapse; both were refuted, so the lean and the IL1B flag here did not replicate (<a href="../reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html"><code>reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md</code></a>).</li>
     </ul>
     <p><strong>What it does and does not say about the leads.</strong></p>
     <ul>
@@ -119,7 +120,7 @@
     </tr>
     <tr>
     <td><strong>H1: inflammation score (IL6, IL1B, CXCL8)</strong></td>
-    <td><strong>1.24 (0.93–1.66)</strong></td>
+    <td><strong>1.24 (0.93–1.65)</strong></td>
     <td>1.39 (0.77–2.51)</td>
     <td><strong>Inconclusive</strong></td>
     </tr>
@@ -171,7 +172,7 @@
     <li><strong>For lead 1 (IL-1 or IL-6 after amputation in dogs):</strong>
     <ul>
     <li>The tumour signal leans the expected way without being clear. The one gene that stood out on its own is IL1B, the gene for IL-1β.</li>
-    <li>That is a weak, unplanned pointer. It fits the IL-1 half of the lead and is worth testing in a second dog dataset with outcomes.</li>
+    <li>That is a weak, unplanned pointer. It fits the IL-1 half of the lead and is worth testing in a second dog dataset with outcomes. Engine cycle 21 did so in 186 dogs, and it did not replicate.</li>
     <li>It is not evidence that blocking IL-1 would help.</li>
     </ul>
     </li>
@@ -199,6 +200,7 @@
     <p><strong>Data source and credit.</strong> NCBI GEO series GSE180303, a prospective clinical trial of gene-expression models of drug response in dogs with osteosarcoma (submitted by Colorado State University; PubMed 34263337 and 34635775).</p>
     <h2 id="change-log">Change Log</h2>
     <ul>
+    <li>2026-12-07: H1's upper limit corrected from 1.66 to 1.65 (1.6546 at full precision in <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle13/summary.json"><code>data/engine/cycle13/summary.json</code></a>; it had been rounded from the CSV's 1.655). Notes added pointing to engine cycle 21, in which neither the inflammation score nor IL1B replicated in 186 more dogs. No verdict changed.</li>
     <li>2026-11-26: after an independent check, the DKK1 conclusion narrowed to these dogs and to outcome under standard treatment; arrays per dog and the scope of the sensitivity check stated correctly.</li>
     <li>2026-11-26: cycle run and reported. Under the pre-registered rules: H1 inconclusive, H2 refuted, H3 inconclusive. The alkaline-phosphatase check leaned the expected way without reaching clarity. P38 to P40 wrong. No deviations.</li>
     </ul>

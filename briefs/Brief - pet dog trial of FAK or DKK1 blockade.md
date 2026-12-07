@@ -60,7 +60,7 @@ The two targets have different strengths:
 
 ### What neither target has yet
 
-No published study has reported FAK, activated FAK or DKK1 protein in dog osteosarcoma tumours (PubMed search, November 2026). Our own check of public tumour RNA data from 59 dogs treated with amputation and chemotherapy found that DKK1 RNA did not go with faster relapse (HR 0.92, 0.67–1.26) and FAK (PTK2) RNA was inconclusive (1.08, 0.80–1.46) (our calculation; `reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). This does not test whether blocking either target works. The Texas A&M grant's first aim characterises DKK1 in canine osteosarcoma models.
+No published study has reported FAK, activated FAK or DKK1 protein in dog osteosarcoma tumours (PubMed search, November 2026). Our own check of public tumour RNA data from 59 dogs treated with amputation and chemotherapy found that DKK1 RNA did not go with faster relapse (HR 0.92, 0.67–1.26) and FAK (PTK2) RNA was inconclusive (1.08, 0.80–1.46) (our calculation; `reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). In a second, larger group of 186 dogs from two US trials (143 relapses), FAK RNA did not go with faster relapse (1.03, 0.88–1.21; refuted) and DKK1 was inconclusive (1.10, 0.93–1.31) (our calculation; `reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md`). This does not test whether blocking either target works. The Texas A&M grant's first aim characterises DKK1 in canine osteosarcoma models.
 
 ## Why dogs
 
@@ -107,6 +107,7 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 
 ## Change log
 
+- **December 7, 2026 (engine cycle 21).** Added the 186-dog result: FAK RNA refuted and DKK1 inconclusive as markers of faster relapse. Nothing else changed.
 - **December 2, 2026 (deep audit, `research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).**
   - "The only randomized win in relapse" corrected: regorafenib, apatinib with chemotherapy and the B7-H3 conjugate all delayed progression in randomized relapse trials; none has been shown to extend survival.
   - DKK1 mouse evidence: in the implant-then-amputate studies the drug was started before amputation, and WAY262611 started after amputation was not significant (p = 0.067). That paper is now read in full (PMC12048250); a caveat was added.

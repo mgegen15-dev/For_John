@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine Cycle 22: In Biopsies Taken Before Chemotherapy, Does MYC Copy-Number Gain, Measured Directly, Go with a Poor Response to Chemotherapy Before Surgery? · For John</title>
+<meta name="description" content="Run December 7, 2026. The twenty-second cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md, committed at commit…">
+<link rel="canonical" href="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html">
+<meta name="theme-color" content="#14264a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="For John">
+<meta property="og:title" content="Engine Cycle 22: In Biopsies Taken Before Chemotherapy, Does MYC Copy-Number Gain, Measured Directly, Go with a Poor Response to Chemotherapy Before Surgery? · For John">
+<meta property="og:description" content="Run December 7, 2026. The twenty-second cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md, committed at commit…">
+<meta property="og:url" content="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html">
+<meta property="og:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../doc.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="wordmark" href="../index.html">For John</a>
+    <nav aria-label="Site">
+      <a href="../families.html">For Families</a>
+      <a href="../index.html#findings">Findings</a>
+      <a href="../research-queue.html">Research Engine</a>
+      <a href="../reports.html">All Reports</a>
+      <a href="../how-this-was-made.html">Methods</a>
+    </nav>
+    <a class="btn btn-gold" href="../audit-guide.html">Review This Work</a>
+  </div>
+</header>
+
+<div class="doclayout">
+  <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#built-in-check-reported-first-not-a-gate">Built-In Check (Reported First; Not a Gate)</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#secondary-analyses-not-used-for-the-verdicts">Secondary Analyses (Not Used for the Verdicts)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
+  <main id="main" class="doc">
+    <p class="crumb">Report · Updated December 7, 2026 · 9 min read</p>
+    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <h1>Engine Cycle 22: In Biopsies Taken Before Chemotherapy, Does MYC Copy-Number Gain, Measured Directly, Go with a Poor Response to Chemotherapy Before Surgery?</h1>
+    <p><em>Run December 7, 2026. The twenty-second cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md"><code>research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md</code></a>, committed at commit <code>81e6976</code> before any copy-number value was compared with response. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle22_copy_number_response.py"><code>tools/engine_cycle22_copy_number_response.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle22"><code>data/engine/cycle22/</code></a>. Research only; not about any patient's treatment.</em></p>
+    <h2 id="summary">Summary</h2>
+    <p>Engine cycle 15 found that tumours with more MYC RNA responded worse to chemotherapy before surgery (odds ratio 1.58 per standard deviation, 95% CI 1.05–2.40), and said the right next test was MYC copy number itself. This cycle runs that test in a new cohort: 50 children and adolescents from one Japanese hospital, with copy number measured on a biopsy taken before any treatment, 21 of whom had a poor response (less than 90% of the tumour killed). CCNE1 gain and 9p21 loss were tested alongside, as in cycle 15. This time the plan fixed a correction for three tests: each verdict uses a 98.33% interval.</p>
+    <ul>
+    <li><strong>MYC copy number: inconclusive.</strong>
+    <ul>
+    <li>Odds ratio for poor response 1.19 per standard deviation (98.33% CI 0.59–2.37; 95% CI 0.67–2.09; p = 0.56).</li>
+    <li>It points the same way as cycle 15, more weakly. Cycle 15's 1.58 lies inside this interval, so the two do not disagree; this cohort is too small to tell them apart.</li>
+    <li>Cycle 15's MYC result is therefore still unreplicated.</li>
+    </ul>
+    </li>
+    <li><strong>CCNE1 copy number: inconclusive,</strong> 0.86 (0.42–1.77). No sign of a link, which fits cycle 15's refuted result, but 50 patients cannot rule out an effect on their own.</li>
+    <li><strong>9p21 loss (the MTAP–CDKN2A region): inconclusive, by a small margin.</strong>
+    <ul>
+    <li>2.56 per standard deviation of loss (98.33% CI 0.98–6.71; 95% CI 1.16–5.63; p = 0.020).</li>
+    <li>This was the strongest of the three and points the same way as cycle 15's 9p21 RNA score (1.29 per SD). Without the correction for three tests it would have passed; with it, the lower end falls just below 1.</li>
+    <li>In every sensitivity analysis it stayed between 2.0 and 3.1 per SD, with the 95% interval above 1. But it comes from one cohort. It is a question for a new pre-registered test, not a finding.</li>
+    </ul>
+    </li>
+    <li><strong>Built-in check: passed.</strong> CDK4 gain was found in 4 of 21 poor responders and 0 of 29 good responders (Fisher's p = 0.026). The dataset's paper reports 5 of 21 against 0 of 29 (paper, abstract only), so our processing reads the copy number and the response labels close to the way the authors did.</li>
+    <li><strong>Predictions:</strong> P58 (MYC supported, given 10%) was wrong. P59 (the MYC odds ratio above 1, given 60%) was right.</li>
+    </ul>
+    <p><strong>How to read the labels.</strong> Every number here is <strong>(our calculation)</strong> from open data unless marked otherwise.</p>
+    <h2 id="what-was-tested">What Was Tested</h2>
+    <ul>
+    <li><strong>Data:</strong> NCBI GEO GSE154540, from Chiba Cancer Center, Japan.
+    <ul>
+    <li>50 patients with high-grade osteosarcoma, one biopsy each, taken before any treatment (paper, abstract only).</li>
+    <li>Agilent 4x44K array comparative genomic hybridisation: tumour DNA against normal placenta DNA, as normalised log2 ratios. 43,072 probes, no missing values.</li>
+    <li>All patients received MAP chemotherapy (methotrexate, doxorubicin, cisplatin) before surgery, with ifosfamide added if the tumour grew on imaging.</li>
+    <li>No patient in this cohort has been used by the engine before.</li>
+    </ul>
+    </li>
+    <li><strong>Outcome:</strong> poor response, meaning less than 90% of the tumour necrotic at surgery (21 poor, 29 good). The labels in the sample titles and descriptions agree for all 50.</li>
+    <li><strong>Measures:</strong>
+    <ul>
+    <li>Each tumour was re-centred on its own median over the autosomes, so 0 means the tumour's typical copy number and +1 about twice it.</li>
+    <li>The gene value is the median of the probes within the gene ±100 kb: MYC 5 probes, CCNE1 5, the 9p21 region (MTAP start to CDKN2A end) 12.</li>
+    <li>H1: MYC copy number. H2: CCNE1 copy number. H3: 9p21 loss, the negative of the 9p21 region value.</li>
+    <li>Each measure was converted to a z-score across the 50 tumours, so every effect is <strong>per standard deviation</strong> of that measure. One SD is 0.45 log2 units for MYC, 1.00 for CCNE1 and 0.63 for 9p21 loss.</li>
+    </ul>
+    </li>
+    <li><strong>Effect:</strong> odds ratio for poor response from an unadjusted logistic model (cycle 15's code).</li>
+    <li><strong>Verdict rules, fixed in advance</strong> (98.33% interval, Bonferroni for three tests):
+    <ul>
+    <li>Supported: odds ratio above 1, whole interval above 1.</li>
+    <li>Refuted: upper end below 1.5.</li>
+    <li>Inconclusive: anything else.</li>
+    </ul>
+    </li>
+    <li><strong>Power, stated in the plan:</strong> with 50 patients, the chance of &quot;Supported&quot; was 14% if the true effect were cycle 15's 1.58, and 35% at 2.0. &quot;Inconclusive&quot; was the expected result.</li>
+    </ul>
+    <h2 id="built-in-check-reported-first-not-a-gate">Built-In Check (Reported First; Not a Gate)</h2>
+    <p>The paper's abstract reports gain of 12q14.1 (CDK4) in 5 of 21 poor responders and 0 of 29 good responders (paper, abstract only). We asked whether our processing finds the same pattern.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>CDK4 measure</th>
+    <th>Poor responders with it</th>
+    <th>Good responders with it</th>
+    <th>Result</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Lenient gain (≥ 0.585, at least 1.5 times typical)</td>
+    <td>4 of 21</td>
+    <td>0 of 29</td>
+    <td>Fisher's p = 0.026. <strong>Passed</strong></td>
+    </tr>
+    <tr>
+    <td>Amplification (≥ 1.0, at least 2 times)</td>
+    <td>4 of 21</td>
+    <td>0 of 29</td>
+    <td>the same 4 tumours</td>
+    </tr>
+    <tr>
+    <td>Per standard deviation</td>
+    <td></td>
+    <td></td>
+    <td>6.83 (98.33% CI 0.31–149; 95% CI 0.55–85), driven by these 4 tumours</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>We find one fewer gained tumour than the paper. The paper may define a gain differently or use the raw array files; we used the processed values. The check is not independent evidence, because it uses the same data.</p>
+    <h2 id="results">Results</h2>
+    <p><img src="../figures/engine22_copy_number_response.svg" alt="Poor response to chemotherapy before surgery: odds ratio per standard deviation of each copy-number measure; loss measures per SD of loss" /></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Measure</th>
+    <th>Odds ratio per SD</th>
+    <th>98.33% CI (verdict)</th>
+    <th>95% CI</th>
+    <th>p</th>
+    <th>Verdict</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><strong>H1: MYC copy number</strong></td>
+    <td class="num"><strong>1.19</strong></td>
+    <td><strong>0.59–2.37</strong></td>
+    <td>0.67–2.09</td>
+    <td class="num">0.56</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td><strong>H2: CCNE1 copy number</strong></td>
+    <td class="num"><strong>0.86</strong></td>
+    <td><strong>0.42–1.77</strong></td>
+    <td>0.48–1.55</td>
+    <td class="num">0.62</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td><strong>H3: 9p21 loss</strong></td>
+    <td class="num"><strong>2.56</strong></td>
+    <td><strong>0.98–6.71</strong></td>
+    <td>1.16–5.63</td>
+    <td class="num">0.020</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td>For comparison: cycle 15, MYC RNA, three cohorts</td>
+    <td class="num">1.58</td>
+    <td></td>
+    <td>1.05–2.40</td>
+    <td class="num">0.03</td>
+    <td>Supported (95% rule)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>Per doubling instead of per SD:</strong> MYC 1.46 per doubling of copy number (98.33% CI 0.32–6.72). For 9p21, 4.43 per halving (0.96–20.4). These are the same results on another scale.</li>
+    <li><strong>CCNE1 was not refuted:</strong> the upper end, 1.77, is above the 1.5 needed.</li>
+    </ul>
+    <h2 id="secondary-analyses-not-used-for-the-verdicts">Secondary Analyses (Not Used for the Verdicts)</h2>
+    <p><strong>Binary calls.</strong> Share of each group with a poor response; conditional odds ratio with exact 95% CI, and Fisher's exact p. Uncorrected for the number of calls.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Call</th>
+    <th>Poor response, with the change</th>
+    <th>Poor response, without</th>
+    <th>Odds ratio (95% CI)</th>
+    <th>p</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>MYC amplification (≥ 2 times typical)</td>
+    <td>3 of 7</td>
+    <td>18 of 43</td>
+    <td>1.04 (0.14–7.00)</td>
+    <td class="num">1.00</td>
+    </tr>
+    <tr>
+    <td>MYC lenient gain (≥ 1.5 times)</td>
+    <td>6 of 16</td>
+    <td>15 of 34</td>
+    <td>0.76 (0.18–2.98)</td>
+    <td class="num">0.76</td>
+    </tr>
+    <tr>
+    <td>CCNE1 amplification</td>
+    <td>4 of 9</td>
+    <td>17 of 41</td>
+    <td>1.13 (0.19–6.13)</td>
+    <td class="num">1.00</td>
+    </tr>
+    <tr>
+    <td>CCNE1 lenient gain</td>
+    <td>7 of 14</td>
+    <td>14 of 36</td>
+    <td>1.56 (0.38–6.52)</td>
+    <td class="num">0.53</td>
+    </tr>
+    <tr>
+    <td>9p21 region relative loss (&lt; 0.65 times)</td>
+    <td>9 of 11</td>
+    <td>12 of 39</td>
+    <td>9.62 (1.65–105)</td>
+    <td class="num">0.004</td>
+    </tr>
+    <tr>
+    <td>9p21 region likely deep deletion (≤ 0.5 times)</td>
+    <td>5 of 6</td>
+    <td>16 of 44</td>
+    <td>8.39 (0.84–428)</td>
+    <td class="num">0.070</td>
+    </tr>
+    <tr>
+    <td>CDKN2A relative loss</td>
+    <td>7 of 10</td>
+    <td>14 of 40</td>
+    <td>4.20 (0.80–29.2)</td>
+    <td class="num">0.073</td>
+    </tr>
+    <tr>
+    <td>CDKN2A likely deep deletion</td>
+    <td>6 of 8</td>
+    <td>15 of 42</td>
+    <td>5.21 (0.80–59.1)</td>
+    <td class="num">0.056</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>MTAP alone uses the same 12 probes as the 9p21 region at ±100 kb, so its results are identical to the 9p21 region's.</p>
+    <p><strong>Sensitivity analyses,</strong> odds ratio per SD (98.33% CI):</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Analysis</th>
+    <th>MYC</th>
+    <th>CCNE1</th>
+    <th>9p21 loss</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Main analysis</td>
+    <td>1.19 (0.59–2.37)</td>
+    <td>0.86 (0.42–1.77)</td>
+    <td>2.56 (0.98–6.71)</td>
+    </tr>
+    <tr>
+    <td>±500 kb window</td>
+    <td>1.17 (0.59–2.35)</td>
+    <td>0.78 (0.37–1.65)</td>
+    <td>2.56 (0.86–7.62)</td>
+    </tr>
+    <tr>
+    <td>7 noisiest arrays left out (43 patients, 18 poor)</td>
+    <td>1.25 (0.59–2.64)</td>
+    <td>1.00 (0.47–2.11)</td>
+    <td>3.09 (0.995–9.61)</td>
+    </tr>
+    <tr>
+    <td>Rank-based normal scores</td>
+    <td>1.50 (0.72–3.11)</td>
+    <td>0.80 (0.39–1.61)</td>
+    <td>2.04 (0.92–4.54)</td>
+    </tr>
+    <tr>
+    <td>Adjusted for genome-wide copy-number spread</td>
+    <td>1.35 (0.64–2.84)</td>
+    <td>0.91 (0.44–1.89)</td>
+    <td>2.69 (0.95–7.63)</td>
+    </tr>
+    <tr>
+    <td>GEO values without re-centring</td>
+    <td>1.09 (0.54–2.17)</td>
+    <td>0.84 (0.41–1.72)</td>
+    <td>2.66 (1.01–7.01)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>CDKN2A alone</strong> (8 probes): 2.61 per SD of loss (98.33% CI 0.99–6.85; 95% CI 1.18–5.75).</li>
+    <li><strong>Genome-wide copy-number spread alone:</strong> 0.65 per SD (98.33% CI 0.31–1.35). Tumours with more copy-number change overall did not respond worse, so the 9p21 lean is not explained by general genome disorder.</li>
+    <li><strong>The rank-based MYC estimate (1.50) is higher than the main one (1.19).</strong> The tumours with the highest MYC values responded poorly no more often than the rest (3 of the 7 amplified, against 18 of 43). The main model weighs those extreme values more, which is likely why its estimate is lower (our inference).</li>
+    </ul>
+    <p><strong>Frequencies at diagnosis,</strong> against TARGET-OS from this project's copy-number report:</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Change</th>
+    <th>This cohort (Wilson 95% CI)</th>
+    <th>TARGET-OS</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>MYC amplification (≥ 2 times)</td>
+    <td>7 of 50, 14% (7–26%)</td>
+    <td class="num">32.1%</td>
+    </tr>
+    <tr>
+    <td>CCNE1 amplification</td>
+    <td>9 of 50, 18% (10–31%)</td>
+    <td class="num">18.5%</td>
+    </tr>
+    <tr>
+    <td>CDKN2A relative loss</td>
+    <td>10 of 50, 20% (11–33%)</td>
+    <td class="num">48.1%</td>
+    </tr>
+    <tr>
+    <td>CDKN2A likely deep deletion</td>
+    <td>8 of 50, 16% (8–29%)</td>
+    <td class="num">13.6%</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>MYC amplification and CDKN2A relative loss look rarer here than in TARGET-OS. That is expected: array ratios are compressed and diluted by normal cells, so fixed cut-offs call fewer changes. It is one reason the continuous measure was the main test.</p>
+    <h2 id="what-this-means">What This Means</h2>
+    <ul>
+    <li><strong>MYC.</strong> The direct test of copy number neither confirms nor contradicts cycle 15.
+    <ul>
+    <li>The estimate points the same way, more weakly, and its interval includes both no effect and cycle 15's estimate.</li>
+    <li>With 50 patients this test had about a one-in-seven chance of a clear result even if cycle 15's effect were real, as the plan said in advance.</li>
+    <li>Cycle 15's MYC result stays where it was: one modest RNA result, uncorrected for three tests, not yet replicated. A cohort several times larger, with copy number and response, is still needed.</li>
+    </ul>
+    </li>
+    <li><strong>CCNE1.</strong> Neither cohort suggests that CCNE1 gain marks a poor response to standard chemotherapy. This keeps the CCNE1-drug question (cycles 6, 7 and 10) separate from the question of who responds to standard treatment.</li>
+    <li><strong>9p21 loss.</strong> This is the result to watch, and also the one most easily over-read.
+    <ul>
+    <li>It was a planned test, not a search, and it points the same way as cycle 15's RNA score in different patients.</li>
+    <li>But it missed the pre-set rule, it comes from one hospital's 50 patients, and the striking binary result (9 of 11 with loss responding poorly) is a secondary, uncorrected analysis with a very wide interval.</li>
+    <li>The fair next step is a new pre-registered test in an independent cohort with 9p21 copy number and histologic response. It is added to the Research Queue.</li>
+    <li>Loss of 9p21 (CDKN2A and MTAP) is also the marker that the MTAP-selected drug trials in cycles 4 and 5 use. A link between 9p21 loss and poor response to standard chemotherapy, if it held, would not show that those drugs help.</li>
+    </ul>
+    </li>
+    <li><strong>For families:</strong> nothing here changes care. Response to chemotherapy is already measured on the removed tumour and used by care teams; no gene test replaces it. A poor response is a sign of risk; it does not mean a different treatment would help.</li>
+    </ul>
+    <h2 id="limits">Limits</h2>
+    <ul>
+    <li>50 patients from one hospital, 21 poor responders. Moderate effects can be missed, as the plan's power estimate said.</li>
+    <li>Array ratios, not absolute copy numbers. There is no purity or ploidy estimate, so true copy-number changes are understated. MYC has only 5 probes in its window.</li>
+    <li>The dataset records no age, sex, tumour site, Huvos grade or survival, so nothing could be adjusted for.</li>
+    <li>Spreads of these measures across all 50 tumours were seen before the plan, without response. That led to the choice of the ±100 kb window, as the plan disclosed; ±500 kb gave the same conclusions.</li>
+    <li>The built-in check uses the same data and a finding the authors reported, so it tests our processing, not the biology.</li>
+    <li>The full text of the dataset's paper (PMID 34036394) could not be read in this session, after the run either, so the comparison rests on its abstract.</li>
+    <li>Whether the gene changes in these tumours overlap one another (for example 9p21 loss with CDK4 gain) was not examined.</li>
+    </ul>
+    <h2 id="predictions">Predictions</h2>
+    <ul>
+    <li><strong>P58: wrong.</strong> MYC copy number was not supported under the 98.33% rule: 1.19 per SD (0.59–2.37). Given 10%.</li>
+    <li><strong>P59: right.</strong> The odds ratio was above 1 (1.19), the same direction as cycle 15. Given 60%.</li>
+    </ul>
+    <h2 id="deviations">Deviations</h2>
+    <p>None in the analysis. Three details the plan left open (re-standardising after leaving out noisy arrays, Blom's offset for the rank-based scores, and z-scoring the genome-wide spread) were fixed in the script before it was first run, and are recorded in the plan's Deviations section.</p>
+    <h2 id="re-running">Re-Running</h2>
+    <ul>
+    <li><code>python3 tools/engine_cycle22_copy_number_response.py fetch</code> downloads the GSE154540 series matrix and the GPL5477 platform table into <code>data/engine/cycle22/raw/</code> (about 19 MB, not in git) and checks their SHA-256 against the copies the plan was written from.</li>
+    <li><code>python3 tools/engine_cycle22_copy_number_response.py</code> runs the analysis in seconds.</li>
+    <li>Outputs: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle22/results.csv"><code>data/engine/cycle22/results.csv</code></a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle22/summary.json"><code>data/engine/cycle22/summary.json</code></a> and <a href="https://github.com/mgegen15-dev/For_John/blob/main/docs/figures/engine22_copy_number_response.svg"><code>docs/figures/engine22_copy_number_response.svg</code></a>. They hold aggregate results only.</li>
+    <li>The planning scripts (<code>power_sim.py</code>, <code>qc_outcome_blind.py</code>) are next to the plan.</li>
+    </ul>
+    <h2 id="data-sources-and-credit">Data Sources and Credit</h2>
+    <ul>
+    <li><strong>NCBI GEO GSE154540:</strong> array copy number from pre-chemotherapy osteosarcoma biopsies, Chiba Cancer Center Research Institute and Division of Orthopedic Surgery, Chiba, Japan. Paper: Iwata et al., &quot;CDK4 overexpression is a predictive biomarker for resistance to conventional chemotherapy in patients with osteosarcoma&quot;, <em>Oncology Reports</em> 2021 (PubMed 34036394).</li>
+    <li><strong>NCBI GEO GPL5477:</strong> Agilent Human Genome CGH 4x44K platform table (probe positions, GRCh37).</li>
+    <li><strong>NCBI Gene:</strong> gene coordinates, GRCh37 annotation RS_2024_09.</li>
+    <li><strong>TARGET-OS frequencies:</strong> <a href="../reports/copy-number-changes-and-the-kinase-pill-biomarker.html"><code>reports/Copy-number changes and the kinase-pill biomarker.md</code></a> (NCI TARGET, via the Genomic Data Commons).</li>
+    </ul>
+    <h2 id="change-log">Change Log</h2>
+    <ul>
+    <li>2026-12-07: cycle run and reported. H1 (MYC), H2 (CCNE1) and H3 (9p21 loss) inconclusive under the pre-registered 98.33% rule; 9p21 loss narrowly (lower end 0.98). Built-in CDK4 check passed. P58 wrong, P59 right. No deviations in the analysis.</li>
+    </ul>
+    <hr>
+    <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/reports/Engine%20cycle%2022%20-%20does%20MYC%20copy%20number%20go%20with%20poor%20chemotherapy%20response.md">reports/Engine cycle 22 - does MYC copy number go with poor chemotherapy response.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
+  </main>
+</div>
+
+<footer class="site">
+ <div class="wrap">
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+ </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById("themeToggle"), root = document.documentElement;
+  try { var s = localStorage.getItem("forjohn-theme"); if (s) root.setAttribute("data-theme", s); } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("forjohn-theme", next); } catch (e) {}
+    label();
+  });
+  function label() {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    btn.textContent = dark ? "Light mode" : "Dark mode";
+  }
+  label();
+  var toc = document.getElementById("toc");
+  if (toc && "IntersectionObserver" in window) {
+    var links = Array.prototype.slice.call(toc.querySelectorAll("a"));
+    var secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+    var cur = null;
+    var io = new IntersectionObserver(function (es) {
+      var vis = es.filter(function (e) { return e.isIntersecting; })
+        .sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+      if (!vis.length) return;
+      var id = vis[0].target.id;
+      if (id === cur) return;
+      cur = id;
+      links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
+    }, { rootMargin: "-15% 0px -70% 0px" });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

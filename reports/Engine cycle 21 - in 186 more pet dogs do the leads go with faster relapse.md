@@ -67,7 +67,7 @@ Engine cycle 13 asked whether, in 59 pet dogs, tumour RNA for two of the project
 | **H4: macrophage score (CD163, CD14, CD68)** | **0.81 (0.69–0.94)** | **Supported** |
 | **H5: T-cell score (CD3E, CD8A)** | **0.83 (0.69–0.98)** | **Supported** |
 
-- **For comparison, cycle 13 (59 dogs, 47 events):** H1 1.24 (0.93–1.65; reported there as 0.93–1.66 after rounding twice), H2 0.92 (0.67–1.26), H3 1.08 (0.80–1.46).
+- **For comparison, cycle 13 (59 dogs, 47 events):** H1 1.24 (0.93–1.65; first reported there as 0.93–1.66 after rounding twice, since corrected), H2 0.92 (0.67–1.26), H3 1.08 (0.80–1.46).
 - **The results fell close to what the power statement expected under no effect** for H1 and H3. The two immune scores fell outside that range, on the protective side.
 - **Multiple tests:** the plan judged each of the five tests on its own, without correction.
   - If none had any real effect, the chance of at least one "Supported" verdict by chance was about 12%.
@@ -218,3 +218,4 @@ Recorded in the plan on December 7, 2026, after the run. None changes a verdict.
 ## Change log
 
 - 2026-12-07: cycle run and reported. Under the pre-registered rules: H1 (inflammation) refuted, H2 (DKK1) inconclusive, H3 (PTK2) refuted, H4 (macrophage) supported and H5 (T-cell) supported. IL1B alone (secondary) refuted. The alkaline-phosphatase check leaned the expected way without reaching clarity. P56 wrong, P57 right. One unplanned adjusted model added and declared as a deviation; no verdict changed.
+- 2026-12-07: comparison note updated, because cycle 13's report has now corrected its H1 upper limit to 1.65; no result changed.

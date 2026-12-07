@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#who">Who</a></li><li class="l1"><a href="#from-what">From What</a></li><li class="l1"><a href="#how-claims-were-checked">How Claims Were Checked</a></li><li class="l1"><a href="#what-the-ai-did-well-and-where-it-went-wrong">What the AI Did Well, and Where It Went Wrong</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#re-running-the-analyses">Re-Running the Analyses</a></li><li class="l1"><a href="#contact-and-corrections">Contact and Corrections</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 2, 2026 · 8 min read</p>
-    <p class="crumb reviewed">Last independently checked December 2, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_L_weekly_fixes_2026-12-02.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 7, 2026 · 9 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>How This Was Made</h1>
     <p><em>For John is an open, independent project. This page explains who built it, how, from what, how claims were checked, and what its limits are, so that anyone can judge how much to trust it.</em></p>
     <h2 id="who">Who</h2>
@@ -385,6 +385,18 @@
     <td><a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle20_immune_response.py"><code>tools/engine_cycle20_immune_response.py</code></a> (<code>fetch</code>, then no argument)</td>
     <td>engine cycle 20: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle20"><code>data/engine/cycle20/</code></a> results and one figure</td>
     <td>NCBI GEO GSE289059 (under 1 MB); needs cycle 1's downloads and the TARGET-OS files (<code>tools/survival_analysis.py fetch</code> and <code>build</code>)</td>
+    <td>seconds</td>
+    </tr>
+    <tr>
+    <td><a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle21_dog_replication.py"><code>tools/engine_cycle21_dog_replication.py</code></a> (<code>fetch</code>, then no argument)</td>
+    <td>engine cycle 21: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle21"><code>data/engine/cycle21/</code></a> results and one figure</td>
+    <td>NCBI GEO GSE238110 (counts and series matrix), Mannheimer et al. 2023 Supplementary Data 1 from the publisher's file host and Garg et al. 2026 Table S2 from Europe PMC (four files, about 6.4 MB); needs cycle 13's <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle13/summary.json"><code>data/engine/cycle13/summary.json</code></a> (in git)</td>
+    <td>under a minute</td>
+    </tr>
+    <tr>
+    <td><a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle22_copy_number_response.py"><code>tools/engine_cycle22_copy_number_response.py</code></a> (<code>fetch</code>, then no argument)</td>
+    <td>engine cycle 22: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle22"><code>data/engine/cycle22/</code></a> results and one figure</td>
+    <td>NCBI GEO GSE154540 series matrix and the GPL5477 platform table (about 19 MB); imports cycle 15's script, no download from it</td>
     <td>seconds</td>
     </tr>
     <tr>
