@@ -65,6 +65,10 @@
 | P53 | At least one of those trials has sites in 20 or more states | None does | Same as P52 | 60% | **Right** (see Outcomes) |
 | P54 | Tumours with more macrophage gene signal (CD163, CD14, CD68) respond better to chemotherapy before surgery (pooled odds ratio for poor response per SD below 1, interval excluding 1) | The verdict is anything other than "Supported" | GEO GSE289059, GSE21257, GSE14827 and TARGET-OS; engine cycle 20, pre-registered in `research_notes/Engine/cycle-20-immune-response/PREREGISTRATION.md`; result due within days | 25% | **Wrong** (see Outcomes) |
 | P55 | Tumours with more T-cell gene signal (CD3E, CD8A) respond better by the same rule | The verdict is anything other than "Supported" | Same as P54 | 20% | **Wrong** (see Outcomes) |
+| P56 | In 186 more pet dogs treated with amputation and carboplatin (COTC021/022), a tumour inflammation score (IL6, IL1B, CXCL8 RNA) goes with faster relapse (hazard ratio for disease-free interval per SD above 1, interval excluding 1) | The verdict is anything other than "Supported" | Pet-dog trial data, GEO GSE238110 with outcomes from Mannheimer et al. 2023 Supplementary Data 1; engine cycle 21, pre-registered in `research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md`; result due within days | 15% | Unresolved |
+| P57 | In the same dogs, a tumour macrophage gene score (CD163, CD14, CD68) goes with slower relapse (hazard ratio per SD below 1, interval excluding 1) | The verdict is anything other than "Supported" | Same as P56 | 45% | Unresolved |
+| P58 | In 50 pre-chemotherapy biopsies, tumours with more MYC copy number (array CGH, relative to the tumour's own typical copy number) respond worse to chemotherapy before surgery (odds ratio for poor response per SD above 1, with the whole 98.33% interval, Bonferroni for three genes, above 1) | The verdict is anything other than "Supported" | GEO GSE154540; engine cycle 22, pre-registered in `research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md`; result due within days | 10% | Unresolved |
+| P59 | In the same biopsies, the odds ratio for poor response per SD of MYC copy number is above 1 (the same direction as cycle 15's MYC RNA result) | The point estimate is 1 or below | Same as P58 | 60% | Unresolved |
 
 ## Outcomes
 
@@ -116,7 +120,7 @@
 
 | Resolved | Right | Wrong | Unresolved |
 |---|---|---|---|
-| 30 | 19 | 11 | 25 |
+| 30 | 19 | 11 | 29 |
 
 *"Unresolved" counts predictions still open, those unresolved by their own rule, and those recorded as ambiguous and not scored.*
 
