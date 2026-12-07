@@ -1,6 +1,6 @@
 # Data manifest
 
-*Generated 2026-11-28 by `tools/build_manifest.py`. Re-run it on your copy and compare the SHA-256 checksums to confirm you have the same files.*
+*Generated 2026-12-07 by `tools/build_manifest.py`. Re-run it on your copy and compare the SHA-256 checksums to confirm you have the same files.*
 
 Files in git are the analysed outputs. The large raw downloads are not stored in git; their checksums are listed so a re-download can be compared. Live databases change, so a fresh download will usually differ slightly: the retrieval dates below say when each was taken.
 
@@ -16,7 +16,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/nih_neuroblastoma_projects.csv` | 2919 | 684 | 2026-11-14 | `fa477a2d793ae682cd36f876b1ae06b1444359dc1dcad5efebb8b0ef037f1a98` |
 | `data/nih_osteosarcoma_projects.csv` | 2697 | 642 | 2026-11-14 | `d2d6f5dbcc4cca47a949e2a0be44be61a625bb3f9e32ecd607f5e8446c5f2b6f` |
 | `data/osteosarcoma_contradictions.csv` | 172 | 196 | 2026-11-22 | `a64b3afa518ac8fa172aaaf7b7cdf91a2fabff998c4751d117bd588597bd933a` |
-| `data/osteosarcoma_copy_number_frequencies.csv` | 71 | 9 | 2026-11-19 | `72b9a5c1cced2e5d26fd5b15abd97a460507ee89419c23826a7399a93cfe4473` |
+| `data/osteosarcoma_copy_number_frequencies.csv` | 71 | 9 | 2026-11-19 | `061d124732686d57978857dd6cdf129c37a39d3d5c1ff2def396bf2871d3b9c3` |
 | `data/osteosarcoma_evidence_risk_genes.csv` | 362 | 15 | 2026-11-14 | `4dfb669ff8e0c2ca1af709eeee70bd1455e16d62b63df53a8cfad30bba94cfa9` |
 | `data/osteosarcoma_evidence_risk_journals.csv` | 130 | 3 | 2026-11-14 | `f6464e695923d68931eb08a761074ee1901c6254cfb09e4957c527e0a7fac581` |
 | `data/osteosarcoma_gene_evidence.csv` | 1487 | 63 | 2026-11-14 | `63a9a165cb0ae0634b23493fd242fb3db10abb920c134e5f44ff8aa8dec91fcf` |
@@ -34,7 +34,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/osteosarcoma_trials.csv` | 758 | 489 | 2026-11-14 | `9211e126d7639ce788846226754b1efe2083dd68a28f155b5358297c2b2790ff` |
 | `data/osteosarcoma_trials_flags.csv` | 168 | 34 | 2026-11-14 | `d3c5fb8cf09d19e7b4a2061a74dd0522e41563cc0eff3ce59cef4c2b4bebf90b` |
 | `data/osteosarcoma_trials_publications.csv` | 387 | 88 | 2026-11-14 | `12890fc385cb3b8f682a81df1d465bc70a45450bbb4776c8b682625a3a539205` |
-| `data/review_log.csv` | 49 | 10 | 2026-11-28 | `1ce4145570bf66770f795c4ab2175cfab635a774c13c1247100d03414e575127` |
+| `data/review_log.csv` | 49 | 10 | 2026-11-28 | `37dbf119f7d3c83e3eb13ffb26b22691990f3549e929ade52f9afb0b6a435729` |
 | `data/literature/osteosarcoma_retracted_pmids.txt` | 418 | 3 | 2026-11-14 | `62bddf36921d30de8c1be3c69fd14ef10352a2819a17cc4026ef057c260ee2ec` |
 | `data/literature/osteosarcoma_reviews_pmids.txt` | 3533 | 30 | 2026-11-14 | `155b2b30719c789a8718476cccc456c6cf94b4a382feaa6511c54a149595adaf` |
 | `data/engine/cycle03/results.csv` | 21 | 1 | 2026-11-24 | `3c677c34fc4c4e7a2be4306d9b6a44c0fa696ce0e0746148ae05c97da3c02e55` |
@@ -68,6 +68,8 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle09/loss_calls.csv` | 1178 | 53 | 2026-11-24 | `1011abbcf6abbbe65d76c2e0e51e033b7a8cb413936f38ddf6d8a5d6f397f33e` |
 | `data/engine/cycle09/patients.csv` | 5 | 0 | 2026-11-24 | `d21b5619c33e80cc6cf6cfe600646c6e89ca5134d286489a7943ff399df87005` |
 | `data/engine/cycle09/summary.json` |  | 4 | 2026-11-24 | `0aee50eb1d457b37ffddb4c258887298d5bc262d791a3ebe80fc5c730dc4e4ab` |
+| `data/engine/cycle22/results.csv` | 54 | 6 | 2026-12-07 | `b51c0bc4a2c7620220e38b810c831d1248ee063dd34b81fa2406a51cd8d19407` |
+| `data/engine/cycle22/summary.json` |  | 16 | 2026-12-07 | `7a00d566c2df929ea57c2cd4f60d966fa14b4f5fbd126b9f937944f7b4102500` |
 | `data/engine/cycle13/results.csv` | 13 | 1 | 2026-11-26 | `ff5388157555b95c5bba42cc300a30b000b7e751638e2bd0caaf015b214674c3` |
 | `data/engine/cycle13/summary.json` |  | 6 | 2026-11-26 | `1a2c286222c304b3406d68c155c5db3f85af6985e94bdd4825be24846731739c` |
 | `data/engine/cycle10/osteosarcoma_lines.csv` | 95 | 6 | 2026-11-25 | `5f6748fa717ff9c0a2f444d105a91a4cce8a9d3afaa57514c169f1f5ba4ee57e` |
@@ -97,6 +99,8 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle02/results.csv` | 77 | 5 | 2026-11-24 | `eead41b51364b1d9e1defe2c6c8682c81fe9570cee9215849e58c819fee0a3fd` |
 | `data/engine/cycle02/sample_values.csv` | 148 | 15 | 2026-11-24 | `cf145d923cb2f2122dd47df5ba9bd0313229bf20687f6c0ba4c2a2f9f8d02b67` |
 | `data/engine/cycle02/summary.json` |  | 49 | 2026-11-24 | `9c7bc616c2a3b266128f599c9940a4447a2e2b3d72a64c42dd46a861d4d53f8e` |
+| `data/engine/cycle21/results.csv` | 63 | 7 | 2026-12-07 | `ba2ed39341010a7bfab090268d8c48c7214fb9266fd852862797331a273a9fd3` |
+| `data/engine/cycle21/summary.json` |  | 19 | 2026-12-07 | `a40502010fe2b1f212ee64e5f9356d262a5c91191e4d5964674c8aa58d65711f` |
 | `data/engine/cycle12/hand_check_sample.csv` | 30 | 7 | 2026-11-26 | `7e50860f7e0cacea48efd03b3fbf3b86081cb315538890cfa072c160d9554f13` |
 | `data/engine/cycle12/hand_classification.csv` | 72 | 2 | 2026-11-26 | `c69884a8584cb2f7d5ba62772092222b49000372eff7b1822dc5a26a6f472838` |
 | `data/engine/cycle12/set_a.csv` | 72 | 23 | 2026-11-26 | `e34cd2ee14d82263dc976dda1689654e12cfcbed34052ce89e33c3313765f271` |
@@ -108,7 +112,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | Location | Source | Files | Size (MB) | Combined SHA-256 of file checksums |
 |---|---|---|---|---|
 | `data/literature/osteosarcoma_pubtator.jsonl` | PubMed + PubTator3, via tools/literature_fetch.py; retrieved 2026-11-14 | 1 | 65 | `ac01e96998d3eccb1e79aeb25708a66667e9a6f13f1f2c26c3e56e6f3b1d0089` |
-| `data/copy_number_raw` | NCI GDC, TARGET-OS open copy-number files, via tools/copy_number_map.py; retrieved 2026-11-19 | 197 | 287 | `6aede47fd6a452cb23ce361a4c656dd2b97e045edd013a1430ad4ae5164d09f7` |
+| `data/copy_number_raw` | NCI GDC, TARGET-OS open copy-number files, via tools/copy_number_map.py; retrieved 2026-11-19 | 197 | 287 | `2cc6834c0dd3c3193db3205ccc4ff47dbd58451d8492394c13ddbf0a425bfb34` |
 | `data/surface_targets_raw` | NCI GDC TARGET-OS RNA-seq, GTEx v8, Human Protein Atlas, via tools/surface_targets.py; retrieved 2026-11-14 | 100 | 389 | `65b740105d96fa3adf8fcdb6cd227fe3234b131aaf10d61c49020ca16ec51981` |
 | `data/repurposing_raw` | ChEMBL, ClinicalTrials.gov and PubMed caches, via tools/repurposing_screen.py; retrieved 2026-11-19 | 27 | 22 | `eb0e4b8011ee179877fabb0697564a3d04a638ae046aa0ce1178e8bcee542101` |
 | `data/engine/cycle01/raw` | NCBI GEO series matrices and platform tables (engine cycles 1, 14 and 15), via tools/engine_cycle01_ramp1.py; retrieved 2026-11-24 | 30 | 228 | `e3ddca78597b553b98f2601a702c8f6c6c35c88a991ac14556bac799a9d38721` |
@@ -123,7 +127,9 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle17/raw` | ClinicalTrials.gov records (engine cycle 17), via tools/engine_cycle17_fda_all_trials.py fetch; retrieved 2026-11-26; not in git because records include trial staff contact details | 2 | 204 | `7b1e3ec53917d53ab7de90118065f71474a20ea8c1549b7ff3b84edfe4f6c94b` |
 | `data/engine/cycle18/raw` | ClinicalTrials.gov records (engine cycle 18), via tools/engine_cycle18_sarcoma_teen_access.py fetch; retrieved 2026-11-26; not in git because records include trial staff contact details | 3 | 12 | `23f6afac18e52087ace264ff8f51b3abde8dae8c8d2e2250a8251562e7090879` |
 | `data/engine/cycle20/raw` | NCBI GEO GSE289059 series matrix (engine cycle 20), via tools/engine_cycle20_immune_response.py fetch; retrieved 2026-11-27 | 1 | 0 | `99af27de057936dbd3cd4a498ae56d0c960d46786195347c4a952880d6ec1d8e` |
-| `data/survival_raw` | NCI GDC TARGET-OS clinical records and open clinical spreadsheets, and the per-patient table built from them, via tools/survival_analysis.py fetch and build; retrieved 2026-11-22; not in git because they hold one row per patient | 6 | 1 | `a6825a8c25d4cece79c99c6cddf08d318ba016d9c79fbe353329358d251313a0` |
+| `data/survival_raw` | NCI GDC TARGET-OS clinical records and open clinical spreadsheets, and the per-patient table built from them, via tools/survival_analysis.py fetch and build; retrieved 2026-11-22; not in git because they hold one row per patient | not present on this machine | | |
+| `data/engine/cycle21/raw` | NCBI GEO GSE238110 counts and series matrix, Mannheimer et al. 2023 Supplementary Data 1 (publisher file host) and Garg et al. 2026 Table S2 (Europe PMC) (engine cycle 21), via tools/engine_cycle21_dog_replication.py fetch; retrieved 2026-12-07 | 4 | 6 | `95768ca4e0534c824cbe72e339ca147d9d0f0ae526055c1fa75bf1fdeab998cb` |
+| `data/engine/cycle22/raw` | NCBI GEO GSE154540 series matrix and GPL5477 platform table (engine cycle 22), via tools/engine_cycle22_copy_number_response.py fetch; retrieved 2026-12-07 | 2 | 19 | `9e6596d7a6b8e7303e5d4404a1439103cf6320a80d4f0d7a23fb824e35dd9904` |
 | `data/engine/depmap/raw` | DepMap 24Q4 Public and DEMETER2, from Figshare (engine cycles 5, 6, 8, 9), via tools/engine_cycle05_06_depmap.py fetch; retrieved 2026-11-24 | 13 | 2643 | `0e4c001879378c706bd87f6ec346cfddb456dc419a9138994a226847d5e22c7f` |
 
 **Other retrieval dates:** ClinicalTrials.gov trial list 2026-11-14 (individual records re-checked through 2026-11-20); NIH RePORTER 2026-11-14; NCBI SRA dog genome metadata 2026-11-14; Europe PMC publication checks 2026-11-14.

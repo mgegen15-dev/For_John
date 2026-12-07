@@ -48,6 +48,8 @@ RAW = {
     "data/engine/cycle18/raw": "ClinicalTrials.gov records (engine cycle 18), via tools/engine_cycle18_sarcoma_teen_access.py fetch; retrieved 2026-11-26; not in git because records include trial staff contact details",
     "data/engine/cycle20/raw": "NCBI GEO GSE289059 series matrix (engine cycle 20), via tools/engine_cycle20_immune_response.py fetch; retrieved 2026-11-27",
     "data/survival_raw": "NCI GDC TARGET-OS clinical records and open clinical spreadsheets, and the per-patient table built from them, via tools/survival_analysis.py fetch and build; retrieved 2026-11-22; not in git because they hold one row per patient",
+    "data/engine/cycle21/raw": "NCBI GEO GSE238110 counts and series matrix, Mannheimer et al. 2023 Supplementary Data 1 (publisher file host) and Garg et al. 2026 Table S2 (Europe PMC) (engine cycle 21), via tools/engine_cycle21_dog_replication.py fetch; retrieved 2026-12-07",
+    "data/engine/cycle22/raw": "NCBI GEO GSE154540 series matrix and GPL5477 platform table (engine cycle 22), via tools/engine_cycle22_copy_number_response.py fetch; retrieved 2026-12-07",
     "data/engine/depmap/raw": "DepMap 24Q4 Public and DEMETER2, from Figshare (engine cycles 5, 6, 8, 9), via tools/engine_cycle05_06_depmap.py fetch; retrieved 2026-11-24",
 }
 

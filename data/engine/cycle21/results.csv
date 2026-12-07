@@ -1,0 +1,64 @@
+kind,measure,outcome,scale,dogs,events,ratio,lo,hi,p,verdict
+check,ALP elevated vs normal,DFI,elevated vs normal,186,143,1.302,0.903,1.877,0.1579,
+H1,"inflammation score (IL6, IL1B, CXCL8)",DFI,per SD,186,143,1.025,0.888,1.184,0.7312,Refuted
+H2,DKK1,DFI,per SD,186,143,1.100,0.926,1.307,0.2770,Inconclusive
+H3,PTK2 (FAK),DFI,per SD,186,143,1.031,0.877,1.213,0.7086,Refuted
+H4,"macrophage score (CD163, CD14, CD68)",DFI,per SD,186,143,0.807,0.694,0.938,0.0052,Supported
+H5,"T-cell score (CD3E, CD8A)",DFI,per SD,186,143,0.825,0.695,0.980,0.0287,Supported
+adjusted (secondary),"inflammation score (IL6, IL1B, CXCL8), adjusted for sirolimus, ALP and proximal humerus",DFI,per SD,186,143,1.018,0.889,1.166,0.7964,Refuted
+adjusted (secondary),"DKK1, adjusted for sirolimus, ALP and proximal humerus",DFI,per SD,186,143,1.083,0.907,1.294,0.3780,Refuted
+adjusted (secondary),"PTK2 (FAK), adjusted for sirolimus, ALP and proximal humerus",DFI,per SD,186,143,1.084,0.912,1.289,0.3610,Refuted
+adjusted (secondary),"macrophage score (CD163, CD14, CD68), adjusted for sirolimus, ALP and proximal humerus",DFI,per SD,186,143,0.805,0.684,0.947,0.0087,Supported
+adjusted (secondary),"T-cell score (CD3E, CD8A), adjusted for sirolimus, ALP and proximal humerus",DFI,per SD,186,143,0.878,0.739,1.043,0.1390,Inconclusive
+"adjusted, trial in place of treatment received (unplanned)","inflammation score (IL6, IL1B, CXCL8), adjusted for trial, ALP and proximal humerus",DFI,per SD,186,143,1.018,0.883,1.173,0.8053,Refuted
+"adjusted, trial in place of treatment received (unplanned)","DKK1, adjusted for trial, ALP and proximal humerus",DFI,per SD,186,143,1.096,0.922,1.304,0.2978,Inconclusive
+"adjusted, trial in place of treatment received (unplanned)","PTK2 (FAK), adjusted for trial, ALP and proximal humerus",DFI,per SD,186,143,1.037,0.878,1.225,0.6647,Refuted
+"adjusted, trial in place of treatment received (unplanned)","macrophage score (CD163, CD14, CD68), adjusted for trial, ALP and proximal humerus",DFI,per SD,186,143,0.806,0.691,0.941,0.0063,Supported
+"adjusted, trial in place of treatment received (unplanned)","T-cell score (CD3E, CD8A), adjusted for trial, ALP and proximal humerus",DFI,per SD,186,143,0.837,0.703,0.997,0.0462,Supported
+"IL1B (secondary, queue item 25)",IL1B alone,DFI,per SD,186,143,0.971,0.826,1.142,0.7235,Refuted
+"IL1B (secondary, queue item 25)",IL1B detected vs not detected,DFI,detected vs not,186,143,1.357,0.974,1.889,0.0711,
+single gene (secondary),IL6,DFI,per SD,186,143,1.004,0.853,1.182,0.9621,
+single gene (secondary),IL1B,DFI,per SD,186,143,0.971,0.826,1.142,0.7235,
+single gene (secondary),CXCL8,DFI,per SD,186,143,1.091,0.945,1.259,0.2346,
+single gene (secondary),IL1A,DFI,per SD,186,143,0.907,0.770,1.068,0.2411,
+single gene (secondary),CD163,DFI,per SD,186,143,0.849,0.722,0.997,0.0463,
+single gene (secondary),CD14,DFI,per SD,186,143,0.834,0.715,0.972,0.0206,
+single gene (secondary),CD68,DFI,per SD,186,143,0.808,0.690,0.947,0.0086,
+single gene (secondary),CD3E,DFI,per SD,186,143,0.833,0.706,0.983,0.0304,
+single gene (secondary),CD8A,DFI,per SD,186,143,0.827,0.693,0.986,0.0348,
+overall survival (secondary),"inflammation score (IL6, IL1B, CXCL8)",OS,per SD,186,124,1.006,0.848,1.193,0.9467,
+overall survival (secondary),DKK1,OS,per SD,186,124,1.176,0.980,1.412,0.0812,
+overall survival (secondary),PTK2 (FAK),OS,per SD,186,124,1.092,0.910,1.311,0.3450,
+overall survival (secondary),"macrophage score (CD163, CD14, CD68)",OS,per SD,186,124,0.814,0.691,0.959,0.0139,
+overall survival (secondary),"T-cell score (CD3E, CD8A)",OS,per SD,186,124,0.871,0.728,1.041,0.1297,
+overall survival (secondary),ALP elevated vs normal,OS,elevated vs normal,186,124,1.444,0.976,2.139,0.0663,
+one-year relapse (secondary),"inflammation score (IL6, IL1B, CXCL8)",relapse before day 365,odds ratio per SD,161,120,1.054,0.718,1.546,0.7884,
+one-year relapse (secondary),DKK1,relapse before day 365,odds ratio per SD,161,120,1.221,0.839,1.777,0.2971,
+one-year relapse (secondary),PTK2 (FAK),relapse before day 365,odds ratio per SD,161,120,1.148,0.808,1.632,0.4412,
+one-year relapse (secondary),"macrophage score (CD163, CD14, CD68)",relapse before day 365,odds ratio per SD,161,120,0.661,0.448,0.976,0.0375,
+one-year relapse (secondary),"T-cell score (CD3E, CD8A)",relapse before day 365,odds ratio per SD,161,120,0.647,0.462,0.905,0.0110,
+one-year relapse (secondary),ALP elevated vs normal,relapse before day 365,"odds ratio, elevated vs normal",161,120,1.631,0.684,3.887,0.2697,
+rank-based (secondary),"inflammation score (IL6, IL1B, CXCL8)",DFI,per SD (inverse-normal ranks),186,143,1.093,0.944,1.265,0.2330,Refuted
+rank-based (secondary),DKK1,DFI,per SD (inverse-normal ranks),186,143,1.078,0.904,1.285,0.4012,Refuted
+rank-based (secondary),PTK2 (FAK),DFI,per SD (inverse-normal ranks),186,143,1.043,0.885,1.230,0.6142,Refuted
+rank-based (secondary),"macrophage score (CD163, CD14, CD68)",DFI,per SD (inverse-normal ranks),186,143,0.804,0.690,0.936,0.0050,Supported
+rank-based (secondary),"T-cell score (CD3E, CD8A)",DFI,per SD (inverse-normal ranks),186,143,0.805,0.685,0.946,0.0084,Supported
+COTC021 alone (secondary),"inflammation score (IL6, IL1B, CXCL8)",DFI,per SD (186-dog scale),93,71,0.858,0.653,1.129,0.2746,
+COTC021 alone (secondary),DKK1,DFI,per SD (186-dog scale),93,71,1.285,1.024,1.613,0.0303,
+COTC021 alone (secondary),PTK2 (FAK),DFI,per SD (186-dog scale),93,71,1.062,0.850,1.328,0.5957,
+COTC021 alone (secondary),"macrophage score (CD163, CD14, CD68)",DFI,per SD (186-dog scale),93,71,0.796,0.655,0.968,0.0221,
+COTC021 alone (secondary),"T-cell score (CD3E, CD8A)",DFI,per SD (186-dog scale),93,71,0.775,0.610,0.984,0.0361,
+COTC021 alone (secondary),ALP elevated vs normal,DFI,elevated vs normal,93,71,1.703,1.018,2.850,0.0427,
+COTC022 alone (secondary),"inflammation score (IL6, IL1B, CXCL8)",DFI,per SD (186-dog scale),93,72,1.096,0.943,1.275,0.2331,
+COTC022 alone (secondary),DKK1,DFI,per SD (186-dog scale),93,72,0.884,0.674,1.159,0.3716,
+COTC022 alone (secondary),PTK2 (FAK),DFI,per SD (186-dog scale),93,72,1.025,0.805,1.305,0.8426,
+COTC022 alone (secondary),"macrophage score (CD163, CD14, CD68)",DFI,per SD (186-dog scale),93,72,0.815,0.639,1.040,0.1002,
+COTC022 alone (secondary),"T-cell score (CD3E, CD8A)",DFI,per SD (186-dog scale),93,72,0.877,0.688,1.118,0.2896,
+COTC022 alone (secondary),ALP elevated vs normal,DFI,elevated vs normal,93,72,1.028,0.602,1.754,0.9205,
+"pooled with cycle 13 (secondary, descriptive)","inflammation score (IL6, IL1B, CXCL8)",progression (c13) / DFI (c21),per SD (within each cohort),245,190,1.065,0.936,1.211,0.3394,
+"pooled with cycle 13 (secondary, descriptive)",DKK1,progression (c13) / DFI (c21),per SD (within each cohort),245,190,1.055,0.907,1.227,0.4865,
+"pooled with cycle 13 (secondary, descriptive)",PTK2 (FAK),progression (c13) / DFI (c21),per SD (within each cohort),245,190,1.043,0.904,1.203,0.5655,
+"pooled with cycle 13 (secondary, descriptive)",IL1B alone,progression (c13) / DFI (c21),per SD (within each cohort),245,190,1.066,0.930,1.222,0.3585,
+check (secondary),sirolimus received vs not (Garg),DFI,received vs not,186,143,0.418,0.287,0.607,0.0000,
+check (secondary),COTC021 vs COTC022 (trial),DFI,COTC021 vs COTC022,186,143,0.910,0.655,1.265,0.5757,
+check (secondary),proximal humerus vs other,DFI,proximal humerus vs other,186,143,1.130,0.746,1.710,0.5641,

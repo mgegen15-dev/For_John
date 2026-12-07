@@ -6,16 +6,21 @@
 
 | Page | Latest change-log entry | Dated entries |
 |---|---|---|
+| [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 7, 2026 | 4 |
+| [Research Queue](RESEARCH_QUEUE.md) | December 7, 2026 | 18 |
+| [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 7, 2026 | 9 |
+| [Engine cycle 22: in biopsies taken before chemotherapy, does MYC copy-number gain, measured directly, go with a poor response to chemotherapy before surgery?](reports/Engine%20cycle%2022%20-%20does%20MYC%20copy%20number%20go%20with%20poor%20chemotherapy%20response.md) | December 7, 2026 | 2 |
+| [Engine cycle 21: in 186 more pet dogs with osteosarcoma, do the project's leads go with faster relapse?](reports/Engine%20cycle%2021%20-%20in%20186%20more%20pet%20dogs%20do%20the%20leads%20go%20with%20faster%20relapse.md) | December 7, 2026 | 3 |
+| [Engine cycle 15: do tumours with MYC gain, CCNE1 gain or 9p21 loss respond worse to chemotherapy before surgery?](reports/Engine%20cycle%2015%20-%20do%20tumours%20with%20MYC%20gain%20respond%20worse%20to%20chemotherapy.md) | December 7, 2026 | 5 |
+| [Engine cycle 13: in pet dogs with osteosarcoma, does tumour inflammation go with faster relapse?](reports/Engine%20cycle%2013%20-%20in%20pet%20dogs%20does%20tumour%20inflammation%20go%20with%20faster%20relapse.md) | December 7, 2026 | 3 |
 | [Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [What's new in osteosarcoma research](reports/Whats%20new%20in%20osteosarcoma%20research.md) | December 2, 2026 | 4 |
 | [The osteosarcoma literature map: what 33,000 papers say, and what they don't](reports/Osteosarcoma%20literature%20map.md) | December 2, 2026 | 4 |
 | [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
-| [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 2, 2026 | 3 |
 | [Osteosarcoma research landscape and gaps](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md) | December 2, 2026 | 6 |
 | [Osteosarcoma clinical trials: what 40 years of registrations show](reports/Osteosarcoma%20clinical%20trials%20landscape.md) | December 2, 2026 | 3 |
 | [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [NIH funding for osteosarcoma, 2015–2025](reports/NIH%20funding%20for%20osteosarcoma.md) | December 2, 2026 | 3 |
-| [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 2, 2026 | 8 |
 | [Evidence risk flags for osteosarcoma genes](reports/Evidence%20risk%20flags%20for%20osteosarcoma%20genes.md) | December 2, 2026 | 3 |
 | [Engine cycle 4: which MTAP-selected drug trials could an osteosarcoma patient join?](reports/Engine%20cycle%204%20-%20MTAP-selected%20trials%20open%20to%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [Dog genome re-analysis: what's available and what it would take](reports/Dog%20genome%20re-analysis%20scope.md) | December 2, 2026 | 4 |
@@ -27,11 +32,9 @@
 | [Engine cycle 6: do osteosarcoma cells with more CCNE1 depend more on PKMYT1?](reports/Engine%20cycle%206%20-%20do%20osteosarcoma%20cells%20with%20more%20CCNE1%20depend%20on%20PKMYT1.md) | November 28, 2026 | 4 |
 | [Engine cycle 20: do tumours with more macrophage or T-cell signal respond better to chemotherapy before surgery?](reports/Engine%20cycle%2020%20-%20does%20tumour%20immune%20signal%20go%20with%20better%20chemotherapy%20response.md) | November 28, 2026 | 4 |
 | [Engine cycle 19: where in the United States can a teenager with relapsed osteosarcoma reach a trial?](reports/Engine%20cycle%2019%20-%20where%20in%20the%20US%20can%20a%20teenager%20with%20relapsed%20osteosarcoma%20reach%20a%20trial.md) | November 28, 2026 | 3 |
-| [Engine cycle 15: do tumours with MYC gain, CCNE1 gain or 9p21 loss respond worse to chemotherapy before surgery?](reports/Engine%20cycle%2015%20-%20do%20tumours%20with%20MYC%20gain%20respond%20worse%20to%20chemotherapy.md) | November 28, 2026 | 4 |
 | [Engine cycle 12: across the whole trial registry, how often can a teenager with osteosarcoma get into a drug trial?](reports/Engine%20cycle%2012%20-%20how%20often%20can%20a%20teenager%20with%20osteosarcoma%20get%20into%20a%20drug%20trial.md) | November 28, 2026 | 4 |
 | [Contradictions and hidden links in the osteosarcoma literature](reports/Contradictions%20and%20hidden%20links%20in%20the%20osteosarcoma%20literature.md) | November 28, 2026 | 2 |
 | [Research brief: new targeted-drug trials mostly leave out teenagers with osteosarcoma](briefs/Brief%20-%20trial%20access%20for%20teenagers%20with%20osteosarcoma.md) | November 27, 2026 | 4 |
-| [Research Queue](RESEARCH_QUEUE.md) | November 27, 2026 | 17 |
 | [Engine cycle 9: weaknesses that go with the tumour-suppressor genes osteosarcoma loses](reports/Engine%20cycle%209%20-%20weaknesses%20that%20go%20with%20the%20tumour-suppressor%20genes%20osteosarcoma%20loses.md) | November 27, 2026 | 4 |
 | [Engine cycle 8: a scan for drug weaknesses that go with osteosarcoma's gene changes](reports/Engine%20cycle%208%20-%20a%20scan%20for%20drug%20weaknesses%20that%20go%20with%20osteosarcoma%27s%20gene%20changes.md) | November 27, 2026 | 4 |
 | [Engine cycle 5: do osteosarcoma cells without MTAP depend more on PRMT5?](reports/Engine%20cycle%205%20-%20do%20osteosarcoma%20cells%20without%20MTAP%20depend%20on%20PRMT5.md) | November 27, 2026 | 4 |
@@ -42,7 +45,6 @@
 | [Engine cycle 17: before and after the FDA's 2019 guidance, across all trials](reports/Engine%20cycle%2017%20-%20before%20and%20after%20the%20FDA%20guidance%20across%20all%20trials.md) | November 26, 2026 | 2 |
 | [Engine cycle 16: since the FDA's 2019 guidance, are new early-phase cancer trials more likely to take teenagers?](reports/Engine%20cycle%2016%20-%20since%20the%20FDA%20guidance%20are%20new%20trials%20more%20open%20to%20teenagers.md) | November 26, 2026 | 1 |
 | [Engine cycle 14: does more macrophage signal in the tumour go with a better outcome, in patients outside the study that found it?](reports/Engine%20cycle%2014%20-%20does%20tumour%20macrophage%20signal%20predict%20a%20better%20outcome%20in%20new%20patients.md) | November 26, 2026 | 1 |
-| [Engine cycle 13: in pet dogs with osteosarcoma, does tumour inflammation go with faster relapse?](reports/Engine%20cycle%2013%20-%20in%20pet%20dogs%20does%20tumour%20inflammation%20go%20with%20faster%20relapse.md) | November 26, 2026 | 2 |
 | [Engine cycle 11: do lung metastases keep the surface targets that new drugs aim at?](reports/Engine%20cycle%2011%20-%20do%20lung%20metastases%20keep%20the%20surface%20targets.md) | November 26, 2026 | 2 |
 | [Engine cycle 10: do the gene-change weaknesses hold up with real drugs?](reports/Engine%20cycle%2010%20-%20do%20the%20gene-change%20weaknesses%20hold%20up%20with%20real%20drugs.md) | November 26, 2026 | 2 |
 
@@ -50,21 +52,22 @@
 
 | Page | Last changed | History |
 |---|---|---|
-| [Home page](index.html) | December 3, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
-| [How this was made](HOW_THIS_WAS_MADE.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
-| [For John: one-page summary](SUMMARY.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
+| [Predictions log](PREDICTIONS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
+| [How this was made](HOW_THIS_WAS_MADE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
+| [Home page](index.html) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
+| [For John: one-page summary](SUMMARY.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
+| [For John](README.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
+| [Auditor's guide](AUDIT_GUIDE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
+| [All Reports](REPORTS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
 | [For Families](FAMILIES.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
-| [Auditor's guide](AUDIT_GUIDE.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
-| [For John](README.md) | November 29, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
-| [Predictions log](PREDICTIONS.md) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
 | [How work is checked before it is published](PROCESS.md) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [Evidence Explorer](explorer.html) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/explorer.html) |
-| [All Reports](REPORTS.md) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
 
 ## Audit records, newest first
 
 | Date | Record |
 |---|---|
+| December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |
 | December 3, 2026 | [Audit O: home-page layout fix, December 3, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_O_homepage_layout_2026-12-03.md) |
 | December 2, 2026 | [Audit N: final verification of the deep-audit fixes and the new trust features](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md) |
 | December 2, 2026 | [Audit M: deep audit of the ten older reports, December 2, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_M_legacy_reports_2026-12-02.md) |

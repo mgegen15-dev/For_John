@@ -75,6 +75,8 @@ Leads with equal totals keep their previous order; new leads go below existing l
 
 **Later result (no score changed):** in 59 pet dogs treated with amputation and chemotherapy, a tumour inflammation score (IL6, IL1B, CXCL8) leaned towards faster relapse but was inconclusive (`reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). Tumour RNA does not measure inflammation after surgery, so this neither supports nor weakens the lead.
 
+**Later result (no score changed):** in 186 more pet dogs from two US trials (143 relapses), the same score did not go with faster relapse (hazard ratio 1.03 per standard deviation, 95% CI 0.89–1.18; refuted), and nor did IL1B alone, so cycle 13's lean and its unplanned IL1B result did not replicate (our calculation, `reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md`). The lead no longer has even an indirect signal from dog tumour data. This was again tumour RNA before surgery, not inflammation after it: the mouse results are untouched, and the idea of blocking IL-1 or IL-6 after surgery remains untested. The lead's score never rested on the dog tumour data, so it is unchanged.
+
 **Details:** `reports/Stopping lung metastasis in osteosarcoma.md`.
 
 ### 2. Do gene amplifications predict who benefits from VEGFR2-blocking pills?
@@ -96,7 +98,7 @@ Leads with equal totals keep their previous order; new leads go below existing l
 - COG (ADVL1622).
 - MD Anderson Cancer Center's NIH-funded programme for genomically selected drug testing in osteosarcoma patient-derived models (U01 CA199221; registry).
 
-**Later result (no score changed):** in three small cohorts (109 patients), more tumour MYC RNA went with a poor response to chemotherapy before surgery, a modest result that would not pass a correction for the three tests run, and needs replication with MYC copy number (`reports/Engine cycle 15 - do tumours with MYC gain respond worse to chemotherapy.md`).
+**Later result (no score changed):** in three small cohorts (109 patients), more tumour MYC RNA went with a poor response to chemotherapy before surgery, a modest result that would not pass a correction for the three tests run, and needs replication with MYC copy number (`reports/Engine cycle 15 - do tumours with MYC gain respond worse to chemotherapy.md`). A direct test of MYC copy number in 50 new patients was inconclusive (odds ratio 1.19 per standard deviation, 98.33% CI 0.59–2.37), so that result is still unreplicated (our calculation, `reports/Engine cycle 22 - does MYC copy number go with poor chemotherapy response.md`).
 
 **Details:** `reports/Why kinase-inhibitor pills work in osteosarcoma.md`.
 
@@ -135,7 +137,7 @@ Leads with equal totals keep their previous order; new leads go below existing l
 - Albert Einstein College of Medicine's DKK-1 metastasis programme (NIH R01 CA262802, funded through June 2026; registry).
 - The NCI Comparative Oncology Program.
 
-**Later result (no score changed):** in 59 pet dogs, tumour DKK1 RNA did not go with faster relapse under standard treatment (refuted as a marker of relapse; the cohort's built-in check was weak) and FAK RNA was inconclusive (`reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). This does not test whether blocking either works.
+**Later result (no score changed):** in 59 pet dogs, tumour DKK1 RNA did not go with faster relapse under standard treatment (refuted as a marker of relapse; the cohort's built-in check was weak) and FAK RNA was inconclusive (`reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md`). In 186 more dogs, FAK RNA was refuted as a marker of faster relapse (1.03, 0.88–1.21) and DKK1 was inconclusive (1.10, 0.93–1.31) (our calculation, `reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md`). So neither cohort supports choosing dogs for a FAK or DKK1 study by tumour RNA. This does not test whether blocking either works.
 
 **Details:** `briefs/Brief - pet dog trial of FAK or DKK1 blockade.md`.
 
@@ -287,6 +289,7 @@ The completed paediatric trial of the CD248 antibody MORAb-004 (NCT01748721) is 
 
 ## Change log
 
+- **December 7, 2026 (engine cycles 21 and 22).** Later results added to leads 1, 2 and 4. Lead 1: in 186 more dogs, the tumour inflammation score and IL1B were refuted, so cycle 13's lean did not replicate; the post-surgery idea remains untested. Lead 2: a direct test of MYC copy number was inconclusive, so cycle 15's MYC result is still unreplicated. Lead 4: FAK refuted and DKK1 inconclusive as markers of faster relapse in 186 dogs. No scores changed: no score was tied to cycle 13's or cycle 15's result.
 - **December 2, 2026 (independent check).** Osteosarcoma-only recruitment figure is "10 or 11". After the deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`): "strict" threshold renamed "main"; about 320 pill-treated patients, not 309 (OLIE's 14 crossovers); NCT03612466 described correctly; CXCR4 "expression", not "staining"; LY4175408 now named as PTK7-directed, and the PTK7 trials as adults-only; lead 1 now gives the CANOPY-A trial against it, the mouse dose caveat, and the source paper's own adjuvant proposal.
 - **December 2, 2026 (weekly audit; `research_notes/Audit/audit_weekly_2026-11-30.md`).** The stopped-trial figure in lead 13's context now says the trials include osteosarcoma, gives the osteosarcoma-only figures, and uses "five to nine times".
 - **November 28, 2026 (after an independent check).** Later results added to leads 1, 2, 4, 5, 12 and 13, and the knowledge graph's platelet-axis drugs to lead 10. No scores changed. Lead 14's description of the knowledge-graph finding corrected.

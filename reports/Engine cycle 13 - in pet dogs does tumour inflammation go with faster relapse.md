@@ -10,12 +10,13 @@ Two of this project's leads propose drug trials in pet dogs with osteosarcoma:
 
 We asked whether dogs whose tumours carried more of these signals before treatment relapsed sooner. The data come from a public trial of 59 dogs treated with amputation and chemotherapy, 47 of whom progressed or died during follow-up.
 
-- **Inflammation score (IL6, IL1B, CXCL8): inconclusive.** Hazard ratio 1.24 per standard deviation (95% CI 0.93–1.66). It leans towards faster relapse but could be chance.
+- **Inflammation score (IL6, IL1B, CXCL8): inconclusive.** Hazard ratio 1.24 per standard deviation (95% CI 0.93–1.65). It leans towards faster relapse but could be chance.
 - **DKK1: refuted** by the pre-registered rule: 0.92 (0.67–1.26). Dogs with more tumour DKK1 RNA did not relapse faster; an effect of 1.3 or more is ruled out.
 - **PTK2 (FAK): inconclusive:** 1.08 (0.80–1.46).
 - **The built-in check was weak.** Serum alkaline phosphatase, a long-known bad sign in dogs, leaned the expected way (1.22, 0.89–1.68) without reaching clarity. These 59 dogs are a small sample.
 - **An exploratory flag, not a result:** IL1B on its own leaned towards faster relapse (1.34, 1.04–1.72). It is one of four single genes looked at as a secondary analysis, with no correction for multiple tests.
 - **Predictions:** P38, P39 and P40 were all wrong. The scorecard records them.
+- **Later result (December 7, 2026):** engine cycle 21 repeated this test in 186 other dogs with 143 relapses. Neither the inflammation score (1.03, 0.89–1.18) nor IL1B alone (0.97, 0.83–1.14) went with faster relapse; both were refuted, so the lean and the IL1B flag here did not replicate (`reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md`).
 
 **What it does and does not say about the leads.**
 - Tumour RNA before treatment is not the same as inflammation in the body after surgery, which is what lead 1 is about. So this neither supports nor undermines the idea of blocking IL-1 or IL-6 after amputation.
@@ -45,7 +46,7 @@ We asked whether dogs whose tumours carried more of these signals before treatme
 |---|---|---|---|
 | Check: alkaline phosphatase (log) | 1.22 (0.89–1.68) | 1.35 (0.74–2.46) | weak |
 | Check: monocyte count | 1.28 (0.97–1.68) | 1.82 (0.87–3.77) | weak |
-| **H1: inflammation score (IL6, IL1B, CXCL8)** | **1.24 (0.93–1.66)** | 1.39 (0.77–2.51) | **Inconclusive** |
+| **H1: inflammation score (IL6, IL1B, CXCL8)** | **1.24 (0.93–1.65)** | 1.39 (0.77–2.51) | **Inconclusive** |
 | **H2: DKK1** | **0.92 (0.67–1.26)** | 0.71 (0.40–1.24) | **Refuted** |
 | **H3: PTK2 (FAK)** | **1.08 (0.80–1.46)** | 1.11 (0.64–1.93) | **Inconclusive** |
 | IL6 alone | 0.99 (0.74–1.33) | 1.02 (0.59–1.77) | secondary |
@@ -61,7 +62,7 @@ We asked whether dogs whose tumours carried more of these signals before treatme
 
 - **For lead 1 (IL-1 or IL-6 after amputation in dogs):**
   - The tumour signal leans the expected way without being clear. The one gene that stood out on its own is IL1B, the gene for IL-1β.
-  - That is a weak, unplanned pointer. It fits the IL-1 half of the lead and is worth testing in a second dog dataset with outcomes.
+  - That is a weak, unplanned pointer. It fits the IL-1 half of the lead and is worth testing in a second dog dataset with outcomes. Engine cycle 21 did so in 186 dogs, and it did not replicate.
   - It is not evidence that blocking IL-1 would help.
 - **For lead 4 (FAK or DKK1 in dogs):**
   - Neither gene's tumour RNA marked the dogs that did worse. In people, this project found only a weak, non-significant trend for DKK1 (`reports/Do the leads predict survival.md`).
@@ -85,5 +86,6 @@ We asked whether dogs whose tumours carried more of these signals before treatme
 
 ## Change log
 
+- 2026-12-07: H1's upper limit corrected from 1.66 to 1.65 (1.6546 at full precision in `data/engine/cycle13/summary.json`; it had been rounded from the CSV's 1.655). Notes added pointing to engine cycle 21, in which neither the inflammation score nor IL1B replicated in 186 more dogs. No verdict changed.
 - 2026-11-26: after an independent check, the DKK1 conclusion narrowed to these dogs and to outcome under standard treatment; arrays per dog and the scope of the sensitivity check stated correctly.
 - 2026-11-26: cycle run and reported. Under the pre-registered rules: H1 inconclusive, H2 refuted, H3 inconclusive. The alkaline-phosphatase check leaned the expected way without reaching clarity. P38 to P40 wrong. No deviations.

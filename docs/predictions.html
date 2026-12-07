@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#outcomes">Outcomes</a></li><li class="l1"><a href="#scorecard">Scorecard</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated November 28, 2026 · 20 min read</p>
-    <p class="crumb reviewed">Last independently checked November 28, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_I_verification_rounds_2026-11-28.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 7, 2026 · 22 min read</p>
+    <p class="crumb reviewed">Last independently checked December 7, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>Predictions Log</h1>
     <p><em>Started November 22, 2026. This is a public, dated record of what For John predicts, written before the answers are known. When trials, studies or reviewers report, each prediction will be marked right, wrong or unresolved. Entries are never edited after the fact; corrections and outcomes are added below each one with a date.</em></p>
     <p><strong>Why keep this.</strong> Anyone can explain results after they arrive. Committing to predictions in advance is the honest test of whether connecting the published evidence, as this project does, finds real signals. If our hit rate is poor, that is worth knowing too.</p>
@@ -504,6 +504,38 @@
     <td class="num">20%</td>
     <td><strong>Wrong</strong> (see Outcomes)</td>
     </tr>
+    <tr>
+    <td>P56</td>
+    <td>In 186 more pet dogs treated with amputation and carboplatin (COTC021/022), a tumour inflammation score (IL6, IL1B, CXCL8 RNA) goes with faster relapse (hazard ratio for disease-free interval per SD above 1, interval excluding 1)</td>
+    <td>The verdict is anything other than &quot;Supported&quot;</td>
+    <td>Pet-dog trial data, GEO GSE238110 with outcomes from Mannheimer et al. 2023 Supplementary Data 1; engine cycle 21, pre-registered in <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md"><code>research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md</code></a>; result due within days</td>
+    <td class="num">15%</td>
+    <td><strong>Wrong</strong> (see Outcomes)</td>
+    </tr>
+    <tr>
+    <td>P57</td>
+    <td>In the same dogs, a tumour macrophage gene score (CD163, CD14, CD68) goes with slower relapse (hazard ratio per SD below 1, interval excluding 1)</td>
+    <td>The verdict is anything other than &quot;Supported&quot;</td>
+    <td>Same as P56</td>
+    <td class="num">45%</td>
+    <td><strong>Right</strong> (see Outcomes)</td>
+    </tr>
+    <tr>
+    <td>P58</td>
+    <td>In 50 pre-chemotherapy biopsies, tumours with more MYC copy number (array CGH, relative to the tumour's own typical copy number) respond worse to chemotherapy before surgery (odds ratio for poor response per SD above 1, with the whole 98.33% interval, Bonferroni for three genes, above 1)</td>
+    <td>The verdict is anything other than &quot;Supported&quot;</td>
+    <td>GEO GSE154540; engine cycle 22, pre-registered in <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md"><code>research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md</code></a>; result due within days</td>
+    <td class="num">10%</td>
+    <td><strong>Wrong</strong> (see Outcomes)</td>
+    </tr>
+    <tr>
+    <td>P59</td>
+    <td>In the same biopsies, the odds ratio for poor response per SD of MYC copy number is above 1 (the same direction as cycle 15's MYC RNA result)</td>
+    <td>The point estimate is 1 or below</td>
+    <td>Same as P58</td>
+    <td class="num">60%</td>
+    <td><strong>Right</strong> (see Outcomes)</td>
+    </tr>
     </tbody>
     </table></div>
     <h2 id="outcomes">Outcomes</h2>
@@ -533,7 +565,7 @@
     <li><strong>P36, 2026-11-26: right.</strong> Of 69 trials naming osteosarcoma that the pre-registered text rule flagged as taking relapsed disease, 53 (77%) accept 12- to 17-year-olds. A full reading of each record, corrected after an independent check, found 58 such treatment trials, 44 (76%) accepting teenagers. Same source.</li>
     <li><strong>P37, 2026-11-26: right.</strong> Companies lead 77% of the 1,434 solid-tumour trials but 37% (29 of 78) of those accepting teenagers. Same source.</li>
     <li><strong>P38, 2026-11-26: wrong.</strong> Log serum alkaline phosphatase in 59 dogs: hazard ratio per SD 1.22 (95% CI 0.89–1.68), leaning the expected way but with the interval including 1. Source: <a href="reports/engine-cycle-13-in-pet-dogs-does-tumour-inflammation-go-with-faster-relapse.html"><code>reports/Engine cycle 13 - in pet dogs does tumour inflammation go with faster relapse.md</code></a> (our calculation).</li>
-    <li><strong>P39, 2026-11-26: wrong.</strong> Tumour inflammation score (IL6, IL1B, CXCL8): 1.24 (0.93–1.66), inconclusive. Same source.</li>
+    <li><strong>P39, 2026-11-26: wrong.</strong> Tumour inflammation score (IL6, IL1B, CXCL8): 1.24 (0.93–1.65), inconclusive. Same source.</li>
     <li><strong>P40, 2026-11-26: wrong.</strong> Tumour DKK1 RNA: 0.92 (0.67–1.26), refuted by the pre-registered rule. Same source.</li>
     <li><strong>P41, 2026-11-26: right.</strong> Macrophage gene score in GSE21257, metastasis-free survival: hazard ratio per SD 0.63 (95% CI 0.44–0.91), 39 patients, 20 events. Source: <a href="reports/engine-cycle-14-does-tumour-macrophage-signal-predict-a-better-outcome-in-new-patients.html"><code>reports/Engine cycle 14 - does tumour macrophage signal predict a better outcome in new patients.md</code></a> (our calculation).</li>
     <li><strong>P42, 2026-11-26: wrong.</strong> Pooled across GSE16091, GSE39055 and TARGET-OS (155 patients, 74 events): 0.85 (0.67–1.08), inconclusive. Same source.</li>
@@ -550,6 +582,10 @@
     <li><strong>P53, 2026-11-27: right by its rule.</strong> One trial (NCT04616560) lists sites in 21 states and DC (22 of 51); counting only sites marked recruiting or not yet recruiting, no trial reaches 20 states. Same source.</li>
     <li><strong>P54, 2026-11-27: wrong.</strong> Macrophage score and poor response, four cohorts, 171 patients: odds ratio per unit of the score 0.67 (95% CI 0.43–1.04; per standard deviation 0.72, 0.52–1.01), inconclusive. Source: <a href="reports/engine-cycle-20-does-tumour-immune-signal-go-with-better-chemotherapy-response.html"><code>reports/Engine cycle 20 - does tumour immune signal go with better chemotherapy response.md</code></a> (our calculation).</li>
     <li><strong>P55, 2026-11-27: wrong.</strong> T-cell score: 0.78 per unit of the score (0.55–1.10; per standard deviation 0.79, 0.57–1.10), inconclusive. Same source.</li>
+    <li><strong>P56, 2026-12-07: wrong.</strong> Tumour inflammation score (IL6, IL1B, CXCL8) in 186 dogs from COTC021/022, disease-free interval: hazard ratio per SD 1.03 (95% CI 0.89–1.18), 143 events, refuted by the pre-registered rule (an effect of 1.3 per SD or more is ruled out). IL1B alone, the pointer from cycle 13, was also refuted (0.97, 0.83–1.14). Source: <a href="reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html"><code>reports/Engine cycle 21 - in 186 more pet dogs do the leads go with faster relapse.md</code></a> (our calculation).</li>
+    <li><strong>P57, 2026-12-07: right.</strong> Tumour macrophage score (CD163, CD14, CD68): 0.81 (95% CI 0.69–0.94), supported. Not a blind test: the paper that published these dogs had reported a similar immune pattern, and the stated probability took that into account. Same source.</li>
+    <li><strong>P58, 2026-12-07: wrong.</strong> MYC copy number (array CGH) and poor response to chemotherapy before surgery in 50 new pre-chemotherapy biopsies (21 poor responders): odds ratio per SD 1.19 (98.33% CI 0.59–2.37; 95% CI 0.67–2.09), inconclusive. Cycle 15's RNA estimate of 1.58 lies inside the 95% interval, so the two do not disagree; this cohort was too small to decide. Source: <a href="reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html"><code>reports/Engine cycle 22 - does MYC copy number go with poor chemotherapy response.md</code></a> (our calculation).</li>
+    <li><strong>P59, 2026-12-07: right.</strong> The MYC copy-number odds ratio per SD was above 1 (1.19), the same direction as cycle 15. Same source.</li>
     </ul>
     <h2 id="scorecard">Scorecard</h2>
     <div class="tablewrap"><table>
@@ -563,15 +599,15 @@
     </thead>
     <tbody>
     <tr>
-    <td class="num">30</td>
-    <td class="num">19</td>
-    <td class="num">11</td>
+    <td class="num">34</td>
+    <td class="num">21</td>
+    <td class="num">13</td>
     <td class="num">25</td>
     </tr>
     </tbody>
     </table></div>
     <p><em>&quot;Unresolved&quot; counts predictions still open, those unresolved by their own rule, and those recorded as ambiguous and not scored.</em></p>
-    <p><em>Change log:</em> 2026-11-22: log started with 14 predictions drawn from the ranked leads and reports as of version 1.0. 2026-11-24: P15 added, the first prediction from the research engine, pre-registered before its data were examined; outcome recorded the same day. 2026-11-24: P16 and P17 added for engine cycle 2, before its expression data were opened; outcomes recorded the same day. 2026-11-24: P18 added for engine cycle 3, before its copy-number data were opened; outcome recorded the same day. 2026-11-24: P19, P20 and P21 added for engine cycles 4, 5 and 6, before their data were opened; outcomes recorded the same day. P19 is the first prediction to resolve. 2026-11-24: P22 to P25 added for engine cycles 7 and 8, before their data were opened; outcomes recorded the same day. 2026-11-24: P26 to P28 added for engine cycle 9, before its data were opened; outcomes recorded the same day. 2026-11-25: P29 to P32 added for engine cycle 10, before its drug-response data were opened; outcomes recorded the same day. 2026-11-25: P33 and P34 added for engine cycle 11, before its target genes were read; outcomes recorded the same day. 2026-11-26: P35 to P37 added for engine cycle 12, before the registry was searched; outcomes recorded the same day. 2026-11-26: P38 to P40 added for engine cycle 13, before its expression data were opened; outcomes recorded the same day. 2026-11-26: P41 and P42 added for engine cycle 14, before its genes were read; outcomes recorded the same day. 2026-11-26: P43 and P44 added for engine cycle 15, before its expression data were read; outcomes recorded the same day. 2026-11-26: P45 and P46 added for engine cycle 16, before trial start dates were read; outcomes recorded the same day. 2026-11-26: P47 and P48 added for engine cycle 17, before the registry was searched; outcomes recorded the same day. 2026-11-26: P49 to P51 added for engine cycle 18, before the registry was searched; outcomes recorded the same day. 2026-11-27: P52 and P53 added for engine cycle 19, before trial site locations were read; outcomes recorded the same day. 2026-11-27: P54 and P55 added for engine cycle 20, before its expression data were read for this question; outcomes recorded the same day. 2026-11-28: P53 and P54 outcome texts corrected after an independent check (21 states and DC; per-standard-deviation results added), and the P55 per-SD result added; no status changed.</p>
+    <p><em>Change log:</em> 2026-11-22: log started with 14 predictions drawn from the ranked leads and reports as of version 1.0. 2026-11-24: P15 added, the first prediction from the research engine, pre-registered before its data were examined; outcome recorded the same day. 2026-11-24: P16 and P17 added for engine cycle 2, before its expression data were opened; outcomes recorded the same day. 2026-11-24: P18 added for engine cycle 3, before its copy-number data were opened; outcome recorded the same day. 2026-11-24: P19, P20 and P21 added for engine cycles 4, 5 and 6, before their data were opened; outcomes recorded the same day. P19 is the first prediction to resolve. 2026-11-24: P22 to P25 added for engine cycles 7 and 8, before their data were opened; outcomes recorded the same day. 2026-11-24: P26 to P28 added for engine cycle 9, before its data were opened; outcomes recorded the same day. 2026-11-25: P29 to P32 added for engine cycle 10, before its drug-response data were opened; outcomes recorded the same day. 2026-11-25: P33 and P34 added for engine cycle 11, before its target genes were read; outcomes recorded the same day. 2026-11-26: P35 to P37 added for engine cycle 12, before the registry was searched; outcomes recorded the same day. 2026-11-26: P38 to P40 added for engine cycle 13, before its expression data were opened; outcomes recorded the same day. 2026-11-26: P41 and P42 added for engine cycle 14, before its genes were read; outcomes recorded the same day. 2026-11-26: P43 and P44 added for engine cycle 15, before its expression data were read; outcomes recorded the same day. 2026-11-26: P45 and P46 added for engine cycle 16, before trial start dates were read; outcomes recorded the same day. 2026-11-26: P47 and P48 added for engine cycle 17, before the registry was searched; outcomes recorded the same day. 2026-11-26: P49 to P51 added for engine cycle 18, before the registry was searched; outcomes recorded the same day. 2026-11-27: P52 and P53 added for engine cycle 19, before trial site locations were read; outcomes recorded the same day. 2026-11-27: P54 and P55 added for engine cycle 20, before its expression data were read for this question; outcomes recorded the same day. 2026-11-28: P53 and P54 outcome texts corrected after an independent check (21 states and DC; per-standard-deviation results added), and the P55 per-SD result added; no status changed. 2026-12-07: P56 and P57 added for engine cycle 21, before its expression data were compared with outcome, and P58 and P59 added for engine cycle 22, before its copy-number data were compared with response; outcomes recorded the same day. 2026-12-07: P39's upper limit corrected from 1.66 to 1.65 (a rounding error; 1.6546 at full precision); no status changed.</p>
     <hr>
     <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/PREDICTIONS.md">PREDICTIONS.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
   </main>
