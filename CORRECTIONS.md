@@ -9,8 +9,8 @@
 | [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 7, 2026 | 4 |
 | [Research Queue](RESEARCH_QUEUE.md) | December 7, 2026 | 18 |
 | [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 7, 2026 | 9 |
-| [Engine cycle 22: in biopsies taken before chemotherapy, does MYC copy-number gain, measured directly, go with a poor response to chemotherapy before surgery?](reports/Engine%20cycle%2022%20-%20does%20MYC%20copy%20number%20go%20with%20poor%20chemotherapy%20response.md) | December 7, 2026 | 1 |
-| [Engine cycle 21: in 186 more pet dogs with osteosarcoma, do the project's leads go with faster relapse?](reports/Engine%20cycle%2021%20-%20in%20186%20more%20pet%20dogs%20do%20the%20leads%20go%20with%20faster%20relapse.md) | December 7, 2026 | 2 |
+| [Engine cycle 22: in biopsies taken before chemotherapy, does MYC copy-number gain, measured directly, go with a poor response to chemotherapy before surgery?](reports/Engine%20cycle%2022%20-%20does%20MYC%20copy%20number%20go%20with%20poor%20chemotherapy%20response.md) | December 7, 2026 | 2 |
+| [Engine cycle 21: in 186 more pet dogs with osteosarcoma, do the project's leads go with faster relapse?](reports/Engine%20cycle%2021%20-%20in%20186%20more%20pet%20dogs%20do%20the%20leads%20go%20with%20faster%20relapse.md) | December 7, 2026 | 3 |
 | [Engine cycle 15: do tumours with MYC gain, CCNE1 gain or 9p21 loss respond worse to chemotherapy before surgery?](reports/Engine%20cycle%2015%20-%20do%20tumours%20with%20MYC%20gain%20respond%20worse%20to%20chemotherapy.md) | December 7, 2026 | 5 |
 | [Engine cycle 13: in pet dogs with osteosarcoma, does tumour inflammation go with faster relapse?](reports/Engine%20cycle%2013%20-%20in%20pet%20dogs%20does%20tumour%20inflammation%20go%20with%20faster%20relapse.md) | December 7, 2026 | 3 |
 | [Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
@@ -67,6 +67,7 @@
 
 | Date | Record |
 |---|---|
+| December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |
 | December 3, 2026 | [Audit O: home-page layout fix, December 3, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_O_homepage_layout_2026-12-03.md) |
 | December 2, 2026 | [Audit N: final verification of the deep-audit fixes and the new trust features](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_N_final_verification_2026-12-02.md) |
 | December 2, 2026 | [Audit M: deep audit of the ten older reports, December 2, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_M_legacy_reports_2026-12-02.md) |

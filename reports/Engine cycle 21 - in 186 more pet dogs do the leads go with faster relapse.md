@@ -11,12 +11,12 @@ Engine cycle 13 asked whether, in 59 pet dogs, tumour RNA for two of the project
 - **DKK1 (lead 4): inconclusive,** 1.10 (0.93–1.31). The upper end, 1.307, misses the refutation threshold of 1.3 by a hair. The planned adjusted model and the rank-based analysis both refuted it.
 - **PTK2 (FAK; lead 4): refuted,** 1.03 (0.88–1.21).
 - **Macrophage score (CD163, CD14, CD68): supported.** 0.81 (0.69–0.94): dogs whose tumours had more macrophage signal relapsed more slowly.
-- **T-cell score (CD3E, CD8A): supported,** 0.83 (0.69–0.98).
+- **T-cell score (CD3E, CD8A): supported,** 0.83 (0.69–0.98), but fragile: 0.88 (0.74–1.04) in the planned adjusted model, and it would not pass a correction for five tests (p = 0.03).
 - **The built-in check was weak again.** Elevated serum alkaline phosphatase leaned towards faster relapse, 1.30 (0.90–1.88), but its interval includes 1.
 - **Predictions:** P56 (inflammation score supported, 15%) was wrong. P57 (macrophage score supported, 45%) was right.
 
 **What it means for the leads.**
-- **Lead 1 is weakened.** In a cohort with three times cycle 13's events, the tumour inflammation score and IL1B are ruled out as markers of faster relapse. This removes the only supporting signal the project had found in dog tumour data.
+- **Lead 1 is weakened.** In a cohort with three times cycle 13's events, the tumour inflammation score and IL1B (per SD) are ruled out as markers of faster relapse. IL1B was undetected in 89 of 186 tumours; tumours with any IL1B detected leaned towards faster relapse (1.36, 95% CI 0.97–1.89), a secondary, uncorrected result. This removes the only supporting signal the project had found in dog tumour data.
 - This was an indirect test. Tumour RNA before surgery does not measure inflammation in the body after surgery, so the idea of blocking IL-1 or IL-6 after amputation is not itself tested here.
 - **For lead 4,** neither FAK nor DKK1 tumour RNA marked the dogs that did worse, here or in cycle 13. Whether blocking either helps is a different question, not tested here.
 - **The immune result is the clearest positive finding in the engine's dog data,** with two caveats:
@@ -217,5 +217,6 @@ Recorded in the plan on December 7, 2026, after the run. None changes a verdict.
 
 ## Change log
 
+- 2026-12-07: after an independent check, the IL1B sentence says "per SD" and gives the detected-versus-not lean, and the T-cell result is marked as fragile.
 - 2026-12-07: cycle run and reported. Under the pre-registered rules: H1 (inflammation) refuted, H2 (DKK1) inconclusive, H3 (PTK2) refuted, H4 (macrophage) supported and H5 (T-cell) supported. IL1B alone (secondary) refuted. The alkaline-phosphatase check leaned the expected way without reaching clarity. P56 wrong, P57 right. One unplanned adjusted model added and declared as a deviation; no verdict changed.
 - 2026-12-07: comparison note updated, because cycle 13's report has now corrected its H1 upper limit to 1.65; no result changed.

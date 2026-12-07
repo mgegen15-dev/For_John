@@ -46,7 +46,7 @@
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#built-in-check-reported-first-not-a-gate">Built-In Check (Reported First; Not a Gate)</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#secondary-analyses-not-used-for-the-verdicts">Secondary Analyses (Not Used for the Verdicts)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
     <p class="crumb">Report · Updated December 7, 2026 · 9 min read</p>
-    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <p class="crumb reviewed">Last independently checked December 7, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>Engine Cycle 22: In Biopsies Taken Before Chemotherapy, Does MYC Copy-Number Gain, Measured Directly, Go with a Poor Response to Chemotherapy Before Surgery?</h1>
     <p><em>Run December 7, 2026. The twenty-second cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md"><code>research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md</code></a>, committed at commit <code>81e6976</code> before any copy-number value was compared with response. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle22_copy_number_response.py"><code>tools/engine_cycle22_copy_number_response.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle22"><code>data/engine/cycle22/</code></a>. Research only; not about any patient's treatment.</em></p>
     <h2 id="summary">Summary</h2>
@@ -78,7 +78,7 @@
     <li>50 patients with high-grade osteosarcoma, one biopsy each, taken before any treatment (paper, abstract only).</li>
     <li>Agilent 4x44K array comparative genomic hybridisation: tumour DNA against normal placenta DNA, as normalised log2 ratios. 43,072 probes, no missing values.</li>
     <li>All patients received MAP chemotherapy (methotrexate, doxorubicin, cisplatin) before surgery, with ifosfamide added if the tumour grew on imaging.</li>
-    <li>No patient in this cohort has been used by the engine before.</li>
+    <li>No overlap with cohorts the engine has used was found; overlap with GSE14827 cannot be checked by ID.</li>
     </ul>
     </li>
     <li><strong>Outcome:</strong> poor response, meaning less than 90% of the tumour necrotic at surgery (21 poor, 29 good). The labels in the sample titles and descriptions agree for all 50.</li>
@@ -397,6 +397,7 @@
     </ul>
     <h2 id="change-log">Change Log</h2>
     <ul>
+    <li>2026-12-07: after an independent check, the overlap sentence states that GSE14827 cannot be checked by ID.</li>
     <li>2026-12-07: cycle run and reported. H1 (MYC), H2 (CCNE1) and H3 (9p21 loss) inconclusive under the pre-registered 98.33% rule; 9p21 loss narrowly (lower end 0.98). Built-in CDK4 check passed. P58 wrong, P59 right. No deviations in the analysis.</li>
     </ul>
     <hr>

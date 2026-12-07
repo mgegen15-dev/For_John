@@ -245,7 +245,7 @@ def finite(o):
 
 # ---------------------------------------------------------------- figure
 def forest(rows, path, title, subtitle):
-    """Rows: (label, result, colour). Thick line = 98.33% CI, thin line = 95% CI, dot = odds ratio; log scale."""
+    """Rows: (label, result, colour). Thick line = 95% CI, thin line = 98.33% CI (used for verdicts), dot = odds ratio; log scale."""
     W, top, rh, left = 900, 70, 30, 330
     H = top + rh * len(rows) + 60
     lo_ax, hi_ax = 0.125, 8.0

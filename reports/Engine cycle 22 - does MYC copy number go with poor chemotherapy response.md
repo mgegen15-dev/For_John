@@ -26,7 +26,7 @@ Engine cycle 15 found that tumours with more MYC RNA responded worse to chemothe
   - 50 patients with high-grade osteosarcoma, one biopsy each, taken before any treatment (paper, abstract only).
   - Agilent 4x44K array comparative genomic hybridisation: tumour DNA against normal placenta DNA, as normalised log2 ratios. 43,072 probes, no missing values.
   - All patients received MAP chemotherapy (methotrexate, doxorubicin, cisplatin) before surgery, with ifosfamide added if the tumour grew on imaging.
-  - No patient in this cohort has been used by the engine before.
+  - No overlap with cohorts the engine has used was found; overlap with GSE14827 cannot be checked by ID.
 - **Outcome:** poor response, meaning less than 90% of the tumour necrotic at surgery (21 poor, 29 good). The labels in the sample titles and descriptions agree for all 50.
 - **Measures:**
   - Each tumour was re-centred on its own median over the autosomes, so 0 means the tumour's typical copy number and +1 about twice it.
@@ -158,4 +158,5 @@ None in the analysis. Three details the plan left open (re-standardising after l
 
 ## Change log
 
+- 2026-12-07: after an independent check, the overlap sentence states that GSE14827 cannot be checked by ID.
 - 2026-12-07: cycle run and reported. H1 (MYC), H2 (CCNE1) and H3 (9p21 loss) inconclusive under the pre-registered 98.33% rule; 9p21 loss narrowly (lower end 0.98). Built-in CDK4 check passed. P58 wrong, P59 right. No deviations in the analysis.

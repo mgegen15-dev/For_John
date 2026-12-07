@@ -46,7 +46,7 @@
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#built-in-check">Built-In Check</a></li><li class="l1"><a href="#secondary-analyses-not-used-for-the-verdicts">Secondary Analyses (Not Used for the Verdicts)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
     <p class="crumb">Report · Updated December 7, 2026 · 12 min read</p>
-    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <p class="crumb reviewed">Last independently checked December 7, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>Engine Cycle 21: In 186 More Pet Dogs with Osteosarcoma, Do the Project&#x27;s Leads Go with Faster Relapse?</h1>
     <p><em>Run December 7, 2026. The twenty-first cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md"><code>research_notes/Engine/cycle-21-dog-replication/PREREGISTRATION.md</code></a>, committed at commit <code>81e6976</code> before any gene's expression was compared with any outcome. The two immune tests were not blind; see &quot;What was tested&quot;. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle21_dog_replication.py"><code>tools/engine_cycle21_dog_replication.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle21"><code>data/engine/cycle21/</code></a>. Research only; not about any dog's or patient's treatment.</em></p>
     <h2 id="summary">Summary</h2>
@@ -57,13 +57,13 @@
     <li><strong>DKK1 (lead 4): inconclusive,</strong> 1.10 (0.93–1.31). The upper end, 1.307, misses the refutation threshold of 1.3 by a hair. The planned adjusted model and the rank-based analysis both refuted it.</li>
     <li><strong>PTK2 (FAK; lead 4): refuted,</strong> 1.03 (0.88–1.21).</li>
     <li><strong>Macrophage score (CD163, CD14, CD68): supported.</strong> 0.81 (0.69–0.94): dogs whose tumours had more macrophage signal relapsed more slowly.</li>
-    <li><strong>T-cell score (CD3E, CD8A): supported,</strong> 0.83 (0.69–0.98).</li>
+    <li><strong>T-cell score (CD3E, CD8A): supported,</strong> 0.83 (0.69–0.98), but fragile: 0.88 (0.74–1.04) in the planned adjusted model, and it would not pass a correction for five tests (p = 0.03).</li>
     <li><strong>The built-in check was weak again.</strong> Elevated serum alkaline phosphatase leaned towards faster relapse, 1.30 (0.90–1.88), but its interval includes 1.</li>
     <li><strong>Predictions:</strong> P56 (inflammation score supported, 15%) was wrong. P57 (macrophage score supported, 45%) was right.</li>
     </ul>
     <p><strong>What it means for the leads.</strong></p>
     <ul>
-    <li><strong>Lead 1 is weakened.</strong> In a cohort with three times cycle 13's events, the tumour inflammation score and IL1B are ruled out as markers of faster relapse. This removes the only supporting signal the project had found in dog tumour data.</li>
+    <li><strong>Lead 1 is weakened.</strong> In a cohort with three times cycle 13's events, the tumour inflammation score and IL1B (per SD) are ruled out as markers of faster relapse. IL1B was undetected in 89 of 186 tumours; tumours with any IL1B detected leaned towards faster relapse (1.36, 95% CI 0.97–1.89), a secondary, uncorrected result. This removes the only supporting signal the project had found in dog tumour data.</li>
     <li>This was an indirect test. Tumour RNA before surgery does not measure inflammation in the body after surgery, so the idea of blocking IL-1 or IL-6 after amputation is not itself tested here.</li>
     <li><strong>For lead 4,</strong> neither FAK nor DKK1 tumour RNA marked the dogs that did worse, here or in cycle 13. Whether blocking either helps is a different question, not tested here.</li>
     <li><strong>The immune result is the clearest positive finding in the engine's dog data,</strong> with two caveats:
@@ -468,6 +468,7 @@
     </ul>
     <h2 id="change-log">Change Log</h2>
     <ul>
+    <li>2026-12-07: after an independent check, the IL1B sentence says &quot;per SD&quot; and gives the detected-versus-not lean, and the T-cell result is marked as fragile.</li>
     <li>2026-12-07: cycle run and reported. Under the pre-registered rules: H1 (inflammation) refuted, H2 (DKK1) inconclusive, H3 (PTK2) refuted, H4 (macrophage) supported and H5 (T-cell) supported. IL1B alone (secondary) refuted. The alkaline-phosphatase check leaned the expected way without reaching clarity. P56 wrong, P57 right. One unplanned adjusted model added and declared as a deviation; no verdict changed.</li>
     <li>2026-12-07: comparison note updated, because cycle 13's report has now corrected its H1 upper limit to 1.65; no result changed.</li>
     </ul>
