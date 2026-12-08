@@ -170,3 +170,6 @@
 - Blocked: cdn.clinicaltrials.gov (protocol PDFs), CT.gov history API (403). NCCN and ESMO full texts not read.
 - SARC024 and REGOBONE subgroup analyses not read (no full text retrieved).
 - Chinese registries/journals not searched.
+
+
+**Note, December 8, 2026 (second-model re-check).** The FGFR–ERK preprint (PMID 42856637) cited above as a pill-resistance mechanism studied escape from an MCL1 inhibitor, not from a VEGFR2-blocking pill, and pazopanib suppressed that escape. It does not support a pill-plus-FGFR-blocker rationale; the public report was corrected on December 8.
