@@ -1,0 +1,342 @@
+{
+ "A-AFFY-142.cdf.gz": {
+  "bytes": 55960700,
+  "sha256": "95dc279d527d1e6fefb2336044de13ba3654771b4dcb97781fe563b39cf40294"
+ },
+ "E-MTAB-3034.idf.txt": {
+  "bytes": 3209,
+  "sha256": "dab3084a43026297694774a06ba3262d33946ed6887f0506d51a29e925c697c7"
+ },
+ "E-MTAB-3034.sdrf.txt": {
+  "bytes": 17436,
+  "sha256": "476563e535f55fac1cfd540900816cd257bea2beee5c4e62578e08593f10ba20"
+ },
+ "GPL6801_positions.tsv.gz": {
+  "bytes": 17637020,
+  "sha256": "d252706c977781fb4423e611d4336268e9d099364f30f0df511b642bb6b21fae"
+ },
+ "GSE33153_authors_log2ratio_windows.tsv.gz": {
+  "bytes": 565314,
+  "sha256": "d3e0c9e9db9bfeea83539fedf75301036d3f0a539fbf872aa2f2bbab58e2dd67"
+ },
+ "GSE33153_series_matrix.txt.gz": {
+  "bytes": 12022894,
+  "sha256": "d15074ab1deb3fd73228420b8069ed28196a90a1b34547c265440d3b2246e2c0"
+ },
+ "GSM566679.CEL.gz": {
+  "bytes": 29618418,
+  "sha256": "f6cb8d7ba48350bb4738a54b3f4bef69e3f606487a5de1393ad23a0f5a8a4f15"
+ },
+ "GSM566716.CEL.gz": {
+  "bytes": 30099781,
+  "sha256": "718f86c0d3587a152b703b0dc0d1551649f8b47d23e005464d33044c0dd28440"
+ },
+ "GSM566745.CEL.gz": {
+  "bytes": 34964333,
+  "sha256": "1aa5d02c6137dfd26a2827c1e3c89bdf5cf4667b29d38955fa8470c76245bf0a"
+ },
+ "GSM820994.CEL.gz": {
+  "bytes": 33889297,
+  "sha256": "ef7a4e6acbc8c0573ac001a0a22a90c2dbf8b8772cad494f16027f95109993a5"
+ },
+ "GSM820995.CEL.gz": {
+  "bytes": 35521157,
+  "sha256": "e4eee4b6950a4b43e2e61b6740316796c3f312ac64dd3fb3ca799c1c1ddf0feb"
+ },
+ "GSM820996.CEL.gz": {
+  "bytes": 32936931,
+  "sha256": "41909aea2b7951ce9dd84cab71f99729a0943c34906d3cf0449df10bc88d6ebc"
+ },
+ "GSM820997.CEL.gz": {
+  "bytes": 31721680,
+  "sha256": "3842e5be5a18bfdd4a2f44508c74a0cd7d613092d57181989dcb57f33708d72d"
+ },
+ "GSM820998.CEL.gz": {
+  "bytes": 32168010,
+  "sha256": "940d6bd0f645906b6f7158fb0d6738e0d480adba672e778a2b9b48d40c545562"
+ },
+ "GSM820999.CEL.gz": {
+  "bytes": 32443873,
+  "sha256": "ca4c7ff2830b2adfe8899888fd3f3b4fd4afa7117bb0f0256c3a2f422e3236af"
+ },
+ "GSM821000.CEL.gz": {
+  "bytes": 35082202,
+  "sha256": "03eb17bd239c06ac97f80e83892e9febcfbb1c34156e9f76b5dce31336c7a60a"
+ },
+ "GSM821001.CEL.gz": {
+  "bytes": 33353272,
+  "sha256": "9c6894659e38d673089244e7bd97be31b44f4626cbf50c395af3f6ae64169842"
+ },
+ "GSM821002.CEL.gz": {
+  "bytes": 31820659,
+  "sha256": "0cb324858ce20b031d6d0efe08db4a90b5a320f1afffd313bed7babf2225d42d"
+ },
+ "GSM821003.CEL.gz": {
+  "bytes": 32387341,
+  "sha256": "bdd3d6f7028cc8c770d1fac965733847dfc05d60aa9330ef9c17dc99a929b809"
+ },
+ "GSM821004.CEL.gz": {
+  "bytes": 33467724,
+  "sha256": "8c3e0bff204cfa0ed9383a99239f2d8ebcc9944a5bd067a8ee50008d1f4ad21a"
+ },
+ "GSM821005.CEL.gz": {
+  "bytes": 32269204,
+  "sha256": "57175b7f7b27d82def7095e8c6245b9142460a282328bbeafd4f8ab0fc90f3ca"
+ },
+ "GSM821006.CEL.gz": {
+  "bytes": 31928500,
+  "sha256": "1f32fe3e41e26d4736ca1617995820770e2c16ea4b957f9866a7a67bb79e4ee7"
+ },
+ "GSM821007.CEL.gz": {
+  "bytes": 31893952,
+  "sha256": "35d73b149cfc8209b0ddd503c021be671350fc3b98e2c66a0a2705471fdf8ea7"
+ },
+ "GSM821008.CEL.gz": {
+  "bytes": 32316307,
+  "sha256": "42c42f9dde11aaea1d09f1847f6c75ea773e81c80ec6048d5ae3e14ac27e2db1"
+ },
+ "GSM821009.CEL.gz": {
+  "bytes": 32957095,
+  "sha256": "994027c84576729c05e4aa9bad05367ab9ef1579df04e075b7d3dec541746184"
+ },
+ "GSM821010.CEL.gz": {
+  "bytes": 33915952,
+  "sha256": "65d273cf5137e931b610f062ef8c17e20bc528d239cb141e2854d1631e88f35e"
+ },
+ "GSM821011.CEL.gz": {
+  "bytes": 32753194,
+  "sha256": "10ab467a13cdf0a110dd779c09625931f3932df97199e02c6d4371322d4a76bc"
+ },
+ "GSM821012.CEL.gz": {
+  "bytes": 32946870,
+  "sha256": "f3b4a4613c8c735456e02444d8f62925b4a5bce144f56179a21ad15099504619"
+ },
+ "GSM821013.CEL.gz": {
+  "bytes": 34640928,
+  "sha256": "ac85db84c84a0a50fd70e9f9c20704ac2591179a8e16c7b79c84beb44553f710"
+ },
+ "GSM821014.CEL.gz": {
+  "bytes": 34528672,
+  "sha256": "6be742e31bac1418549461380ba420c22eb52d41e9643c95eb564428a87531d9"
+ },
+ "GSM821015.CEL.gz": {
+  "bytes": 32995229,
+  "sha256": "f39e7e5d63b2a47e038170859df6b1c3b78dc3bfb028953448509c99fb8fa545"
+ },
+ "GSM821016.CEL.gz": {
+  "bytes": 31580649,
+  "sha256": "58d86be7ebea802a62f6e668b6c84f27d3a2ceab6169bbb7a5806f8b4ea1a343"
+ },
+ "GSM821017.CEL.gz": {
+  "bytes": 31310971,
+  "sha256": "caea06e7723473c48b2cc8608769e3a236047daffa9ed59213d2da3736d924b9"
+ },
+ "GSM821018.CEL.gz": {
+  "bytes": 31671304,
+  "sha256": "a7f85e8fcf7bd886895072d88514c147ff982a64fd86cc969aebda4d5e302ea4"
+ },
+ "GSM821019.CEL.gz": {
+  "bytes": 33821930,
+  "sha256": "a86a90bdb6921f27ace01ad80f8af14eeb903ff0a6ca2809c31b0ad0b5f65c91"
+ },
+ "GSM821020.CEL.gz": {
+  "bytes": 33137471,
+  "sha256": "d51fc864e4731099cdbf2f5c2ec593371ea80f98c411072069508501441070c6"
+ },
+ "GSM821021.CEL.gz": {
+  "bytes": 32201940,
+  "sha256": "7ee80f1e5b622da2d49105be4bd75b0edfc7d6b163b85f2e0a790b55f606071c"
+ },
+ "GSM821022.CEL.gz": {
+  "bytes": 32370140,
+  "sha256": "df9465193f465d0d66b50fe11e220f69ffc18846ea60809865791b460d15d1fd"
+ },
+ "GSM821023.CEL.gz": {
+  "bytes": 32140435,
+  "sha256": "c7d2c769a13e9131cb967812903ea0c207e66774d551eb2f50b16162ee32f839"
+ },
+ "GSM821024.CEL.gz": {
+  "bytes": 32746111,
+  "sha256": "e9790b76ad08cd61022cb2fe64a26b0cb30f96dde8d140997020203b8cfa1c9d"
+ },
+ "GSM821025.CEL.gz": {
+  "bytes": 33514532,
+  "sha256": "adc3cf001939f713a1f324fbde7208eadd6b646a5cf29474e937182787957deb"
+ },
+ "OS_005.CEL": {
+  "bytes": 69064586,
+  "sha256": "0296efefa6e38b3dacbbd78a8f4d8fce72d37c7974b96672f86435d7f9bd0182"
+ },
+ "OS_011.CEL": {
+  "bytes": 69055962,
+  "sha256": "53097f4ffec76d06552066d4c079fbf9a6d45d64d2f51cd2bbf9ec6de0dd9296"
+ },
+ "OS_016.CEL": {
+  "bytes": 69067237,
+  "sha256": "6b0b7bf94b80e3f434ba69c9015f3caee9b7ab08df6fdff78d546837bc16f9d5"
+ },
+ "OS_017.CEL": {
+  "bytes": 69064163,
+  "sha256": "f981be41a7b99d5696442c9826f13eaea3ffd2565a9fe075f4221e6b8c98a2a7"
+ },
+ "OS_021.CEL": {
+  "bytes": 69058706,
+  "sha256": "d9e5d97957a1c3c61b86e6aad3aae5f12023b75c9bd4e46d3637a849f797b0b0"
+ },
+ "OS_022.CEL": {
+  "bytes": 69044454,
+  "sha256": "ccc2827208a75d3d438fff9f8fe1ca1970e2d46eea725aa1d7fe0cb48063b49c"
+ },
+ "OS_026.CEL": {
+  "bytes": 69062954,
+  "sha256": "522ca6f8bfe8f50b01e0c91348af08f3727be56ee3c9060ba2aee57cefee63df"
+ },
+ "OS_028.CEL": {
+  "bytes": 69071829,
+  "sha256": "fa62a60396ea004b4389b78099e88745fe5e52db61e6b72a90338200861f54e8"
+ },
+ "OS_029.CEL": {
+  "bytes": 69057478,
+  "sha256": "a0a422cfb6aab94233696b7858a37944c4fb5dcca26f7ccf0efda6c8acc9e3d2"
+ },
+ "OS_034.CEL": {
+  "bytes": 69055596,
+  "sha256": "97134c8f2ca027466a7816b50e08c85ee7d2b6cbabeba95e9fc5f72213101344"
+ },
+ "OS_037.CEL": {
+  "bytes": 69069191,
+  "sha256": "32a41de070e7a248fec2fdd9c218759ca1e258f5dc71d58c55e23008771c8a40"
+ },
+ "OS_038.CEL": {
+  "bytes": 69081587,
+  "sha256": "5a6b70d2a4bf56ec5a3acc94b44b9f5d5265e5784b5a18be14c91d5452a4b0bb"
+ },
+ "OS_045.CEL": {
+  "bytes": 69069012,
+  "sha256": "1fa72b0e1c5bc679c437a1078a844264e84461674bc0e5d6202518252ba6385b"
+ },
+ "OS_046.CEL": {
+  "bytes": 69053738,
+  "sha256": "b57a7556c5487a72dfad76ae651539765ac847a5562f1e6aa0812f32b970912d"
+ },
+ "OS_049.CEL": {
+  "bytes": 69048880,
+  "sha256": "fe07f3c70442ad42706adf7a678def2177e08772fa4976264d689164d94673e9"
+ },
+ "OS_050.CEL": {
+  "bytes": 69068889,
+  "sha256": "13d8f485c8821f5983d93d0fb7a82c4e3b50a875509b31aaebc4d0e9229224b5"
+ },
+ "OS_053.CEL": {
+  "bytes": 69052440,
+  "sha256": "71019c0cafad776645c247b067eae75c2815df777e7e576ddeb42d92ca77cd46"
+ },
+ "OS_072.CEL": {
+  "bytes": 69064540,
+  "sha256": "609963c4de499912f74ea5bc43d0622573267f74f5e83650232023be4c709db5"
+ },
+ "OS_076.CEL": {
+  "bytes": 69047516,
+  "sha256": "b402558402e13e41104a183e74f129272a23883b0c015895b3ddf6d11ab3eec4"
+ },
+ "OS_080.CEL": {
+  "bytes": 69073717,
+  "sha256": "102e031b1c4fc57a421b030c7dc2cb57c5751ee21be6bd333fb19d071a4adc1c"
+ },
+ "OS_081.CEL": {
+  "bytes": 69075899,
+  "sha256": "836cfc960fac252ee93693afd111a3ca337a554ff339130ca6d3aed397601081"
+ },
+ "OS_083.CEL": {
+  "bytes": 69056410,
+  "sha256": "4ccc79db5ccaaf3b72749f7f8d4e55b365e678af7dc3b39302f6a7129159defa"
+ },
+ "OS_084.CEL": {
+  "bytes": 69050138,
+  "sha256": "113b144406610eb7775b2ed40769902f162a1fb585300c5926e319ed856073d0"
+ },
+ "OS_085.CEL": {
+  "bytes": 69080077,
+  "sha256": "253702e515b5bcf54c095d3f3e567280f52ef12057f3ae16d213863e0485082d"
+ },
+ "OS_086.CEL": {
+  "bytes": 69064192,
+  "sha256": "786d85dbea1a8692dd876565b252693e346ff389f573d20e5d497686a6495af8"
+ },
+ "OS_087.CEL": {
+  "bytes": 69051803,
+  "sha256": "f2337ba102d7ed047dc744ec624db4b22602b7a2a65362024a4ece95b2c324ba"
+ },
+ "OS_088.CEL": {
+  "bytes": 69053886,
+  "sha256": "1a88deac9b8ae28b7833d3b305bb6cdfa4c79edc11b47a24b91f452c24644233"
+ },
+ "OS_089.CEL": {
+  "bytes": 69057146,
+  "sha256": "96abfefff9cd67855b84772124868cab417ad32ec7f5bb95ba933acb90169b40"
+ },
+ "OS_098.CEL": {
+  "bytes": 69052500,
+  "sha256": "7719de8ee1b3663cb91b79c96823bc04f79cd245beb1b1be3cbb035c462ecc4f"
+ },
+ "OS_102.CEL": {
+  "bytes": 69056106,
+  "sha256": "9a594ec341cefb737c51ba04502776c7c080206743551d730838831e9ba0db56"
+ },
+ "OS_103.CEL": {
+  "bytes": 69055494,
+  "sha256": "15c1809e019ef2a8d95d9bcc06f437919ad07ff367b4ddff8057dcf6f96c22e4"
+ },
+ "OS_110.CEL": {
+  "bytes": 69063445,
+  "sha256": "54ad4fef8bdcac82dcc4b583778e5a968ad18663a5c4efb6175bd90844c39129"
+ },
+ "OS_113.CEL": {
+  "bytes": 69058820,
+  "sha256": "8777aa20bae01e4ee14a3850df84c7b2f78d5546f7d81f2093acec9482cc2d20"
+ },
+ "OS_115.CEL": {
+  "bytes": 69060393,
+  "sha256": "6b46fe4621a77ba96a6b38fa2ef825ff2adf95d2a05c35059423b40400191758"
+ },
+ "OS_118.CEL": {
+  "bytes": 69065233,
+  "sha256": "aadeb9c1a11349fba8363384545a19347783272356837d94b3b125088705f876"
+ },
+ "OS_120.CEL": {
+  "bytes": 69076461,
+  "sha256": "b58e69896cd6afe701ac15c136fb5982af77463065ac7d530780a827bd15605b"
+ },
+ "OS_124.CEL": {
+  "bytes": 69056613,
+  "sha256": "cd6bbbed58e3b19e9204bcf4baf0f63fa9b1e69511caa579b1bbd9835725f19a"
+ },
+ "OS_127.CEL": {
+  "bytes": 69049928,
+  "sha256": "6f8beb8e7dbb8784559c037da4578fa6ed9c4c6d2e6c90033a5f7e5a6cbd512a"
+ },
+ "OS_137.CEL": {
+  "bytes": 69068733,
+  "sha256": "cc6ad46c3803cd1c632bdcf989d893ab4d7546779c1515af4378ac50af862465"
+ },
+ "OS_148.CEL": {
+  "bytes": 69055530,
+  "sha256": "2ed057646bda1983654c4b28f38a3e66e601eba33cc3bd825c139bceb84e3b58"
+ },
+ "OS_151.CEL": {
+  "bytes": 69067331,
+  "sha256": "edfb296c424d81cf0f103ed1ae5a012bbfaac8a1e68cb43ec080c06b3ccc2a47"
+ },
+ "OS_156.CEL": {
+  "bytes": 69067287,
+  "sha256": "ce98f52567a5b5149292ecb7413f5283011a009080b3de9acc1c392714bbf6f4"
+ },
+ "OS_157.CEL": {
+  "bytes": 69056196,
+  "sha256": "ef1e971e136d97558aeae51ca74a827501d269189595133fae6bee5aa4eb6692"
+ },
+ "OS_160.CEL": {
+  "bytes": 69074721,
+  "sha256": "27f9f550f0a03e23435ad30314a34e3d6e7e3e186d9e866d629be8464b19b2b5"
+ }
+}
