@@ -15,7 +15,7 @@ Two gene changes found in relapsed osteosarcoma now have drugs in clinical trial
 | **MTAP loss** (part of a 9p21 deletion) | About 1 in 7 (an estimate; about 1 in 5 have the wider 9p21 deletion) | Mostly PRMT5 or MAT2A inhibitors | 25 recruiting or about to; 12 with a US site | **1**, in China only |
 | **CCNE1 amplification** | About 1 in 10 on tumour gene tests | Mostly PKMYT1, CDK2 or WEE1 drugs | 8 recruiting or about to; 5 with a US site | **1**: lunresertib, from age 12 |
 
-Frequencies (our calculation) from 341 patients in two clinical sequencing cohorts, plus 49 from a European relapse trial; trial counts (registry). In 30 patients tested twice, the result usually matched between the first tumour and a later sample, but few of them had either change (7 with the 9p21 deletion, 3 with CCNE1 amplification), so a test at diagnosis is a guide, not a guarantee. A trial may accept an earlier report or ask for a new test.
+Frequencies (our calculation) from 179 relapsed or metastatic patients: 130 in two clinical sequencing cohorts of 341 patients, plus 49 in a European relapse trial; trial counts (registry). In 30 patients tested twice, the result usually matched between the first tumour and a later sample, but few of them had either change (7 with the 9p21 deletion, 3 with CCNE1 amplification), so a test at diagnosis is a guide, not a guarantee. A trial may accept an earlier report or ask for a new test.
 
 ## What is open now
 
@@ -35,7 +35,7 @@ Frequencies (our calculation) from 341 patients in two clinical sequencing cohor
 - **Lunresertib**, above, from age 12 in five countries (registry).
 - **An investigator-led, single-centre US trial of navlimetostat** for malignant peripheral nerve sheath tumour, another sarcoma, takes patients with MTAP loss from age 12 (NCT07549022; registry).
 - **AstraZeneca's AZD3470 trial in lymphoma** admits patients from age 12 (at least 40 kg) in one Hodgkin lymphoma part (NCT06137144; registry).
-- **The opposite also happens:** one closed CDK2-inhibitor study had a group for "Other tumor indications excluding bone cancers" (NCT05238922), with no reason given (registry).
+- **The opposite also happens:** one CDK2-inhibitor study, now closed to new patients, has a group for "Other tumor indications excluding bone cancers" (NCT05238922), with no reason given (registry).
 
 ## What we are asking
 
@@ -46,12 +46,13 @@ Frequencies (our calculation) from 341 patients in two clinical sequencing cohor
 
 ## Limits
 
-These are registry records on one day; trials open and close, and "any solid tumour" can hide limits. Most of these trials also require disease that can be measured on scans, which rules out patients whose tumours have all been removed. No osteosarcoma result has been reported for any of these drugs that we found, and our laboratory-data checks (cycles 5 and 6) could not confirm in osteosarcoma cell lines the weaknesses the drugs aim at, because too few lines carry the changes. This brief argues for access to trials, not for any treatment. Corrections are welcome and will be published.
+These are registry records on one day; trials open and close, and "any solid tumour" can hide limits. Most of these trials also require disease that can be measured on scans, which rules out patients whose tumours have all been removed. No osteosarcoma result has been reported for any of these drugs that we found, and our laboratory-data checks could not confirm in osteosarcoma cell lines the weaknesses the drugs aim at: too few lines have lost MTAP (cycle 5), and the CCNE1 trend could be chance (cycle 6). A check with real drugs across many cancer types (cycle 10) was also inconclusive. This brief argues for access to trials, not for any treatment. Corrections are welcome and will be published.
 
 **Contact:** Michael Gegen, For John · https://mgegen15-dev.github.io/For_John/
 
 ## Change log
 
+- 2026-12-08: second-model re-check, research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md: the patient count under the table now gives the 179 relapsed or metastatic patients the frequencies rest on; the CDK2-inhibitor study is described as closed to new patients, not closed; the Limits now name the reason for each laboratory check and add cycle 10.
 - 2026-11-27: corrected after a second independent check: the CCNE1 trial count is 8, not 9 (one trial did not meet the rule), so the total is 33, not 34, and 5 have a US site; frequencies described as relapsed or metastatic on tumour gene tests; record dates for cycles 12 and 17 added.
 - 2026-11-26: corrected the osteosarcoma count (58 and 44) and the wording of the solid-tumour count after an independent check.
 - 2026-11-26: added the registry-wide count from engine cycle 12 and the before-and-after trend from engine cycle 17.

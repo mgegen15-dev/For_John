@@ -1,6 +1,6 @@
 # For John: one-page summary
 
-*November 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
+*Updated December 7, 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
 
 ## Why this exists
 
@@ -33,7 +33,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 4. **FAK and DKK1 are the best-supported untested drug targets.** *Lead.*
    - Blocking either reduced lung metastasis in small mouse studies.
    - Dog programmes for both are listed or planned; their results are not yet public. In two groups of pet dogs (59 and 186), neither gene's tumour RNA marked faster relapse (cycles 13 and 21); this does not test whether blocking either helps.
-   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, which slowed every mouse model tested, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
+   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, two of which slowed all six osteosarcoma mouse models tested but shrank none, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
    - [Brief](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) · [Approved drugs](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md)
 5. **One antibody-drug conjugate slowed relapsed osteosarcoma in a randomized trial, and LRRC15 is now confirmed as protein.** *Lead.*
    - A B7-H3 conjugate beat chemotherapy in a randomized phase 3 in relapse (5.5 against 1.4 months without progression), with heavier side effects. It was one open-label trial in China; whether it helps people live longer is not yet known.
