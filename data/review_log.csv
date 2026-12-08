@@ -3,7 +3,7 @@ AUDIT_GUIDE.md,cefb741097bd47ff60a8bf0de8ba07fd39f3b916,2026-12-07,"independent 
 FAMILIES.md,6871ddb11f81024293982f643c7e12333f2802c6,2026-12-02,"independent AI review (weekly audit 2026-11-30, passes L1-L2)",research_notes/Audit/audit_L_weekly_fixes_2026-12-02.md
 HOW_THIS_WAS_MADE.md,36f2a06274eb61a761c9913faacbbd70e335165c,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
 PREDICTIONS.md,ce0257312b6b15dd33f6e70fb836468d0d30b98a,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
-PROCESS.md,8d9c41179dfbd8a5461b487af8f5aaf19b19d0aa,2026-12-07,independent AI review on a second model (audit Q),research_notes/Audit/audit_Q_second_model_protocol_2026-12-07.md
+PROCESS.md,4f22d271781b93457b845a36ff352a155141cb47,2026-12-08,independent AI review on the second model (audit R),research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md
 README.md,ab0349343c441f64b5e0bb0b1614a6a5f96499c7,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
 REPORTS.md,86ae905c26e2ebef3e26820efbd26064f726869e,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
 RESEARCH_QUEUE.md,638f47c58bee2453183901e278d894e3421eec43,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
@@ -41,12 +41,12 @@ reports/Engine cycle 8 - a scan for drug weaknesses that go with osteosarcoma's 
 reports/Engine cycle 9 - weaknesses that go with the tumour-suppressor genes osteosarcoma loses.md,0769b106ad20bafc265c5fa1c28de511281b14dd,2026-11-28,"independent AI review (final verification, audit H)",research_notes/Audit/audit_H_final_verification_2026-11-28.md
 reports/Evidence risk flags for osteosarcoma genes.md,0047deacebaf22152aee5e6929aeea1e5b255937,2026-12-02,"independent AI review (weekly audit 2026-11-30, passes L1-L2)",research_notes/Audit/audit_L_weekly_fixes_2026-12-02.md
 reports/NIH funding for osteosarcoma.md,2e741ff668c9f5b1f8635aa2d51e7f9822739777,2026-12-02,"independent AI review (weekly audit 2026-11-30, passes L1-L2)",research_notes/Audit/audit_L_weekly_fixes_2026-12-02.md
-reports/New surface targets for osteosarcoma.md,39837f2b4e3a3f013edcb4039e859a4460a5bab1,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
+reports/New surface targets for osteosarcoma.md,85ce85aff97be9c4348fda184fb0417c30aa6b09,2026-12-08,independent AI review on the second model (audit R),research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md
 reports/Osteosarcoma clinical trials landscape.md,54bc113012f64724f29d575a16e8d97718e1c584,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
 reports/Osteosarcoma literature map.md,d1ead80a2e3696bc64553572c1a9d8c77e6f89f4,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
 reports/Osteosarcoma pooled control dataset.md,737731b010e683352fb8923119782422960ecf0a,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
 reports/Osteosarcoma research landscape and gaps.md,d4102014251287ada05993ba6aae461110ef4045,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
 reports/Ranked leads and research partners.md,95965bd1a431bba99fb2c732049f09f433135ee7,2026-12-07,"independent AI review (cycles 21-22, passes P1-P2)",research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md
-reports/Stopping lung metastasis in osteosarcoma.md,af5cd6aaaa1a4aae53d6c18cf4560ef725c1b3f3,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
+reports/Stopping lung metastasis in osteosarcoma.md,e35c254a59ef8a1f3423c41b199626e4585dd7e0,2026-12-08,independent AI review on the second model (audit R),research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md
 reports/Whats new in osteosarcoma research.md,3b7a0b68aeb5ac8ac1e4d080221bb6ae8d8b62d6,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md
 reports/Why kinase-inhibitor pills work in osteosarcoma.md,d433845f852dae3d8141cbc120ad0531045e7b1b,2026-12-02,"independent AI review (deep audit M, verification N)",research_notes/Audit/audit_N_final_verification_2026-12-02.md

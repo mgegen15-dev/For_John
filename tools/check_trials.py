@@ -2,13 +2,18 @@
 """Trial-status watch: catch public pages that describe a trial whose registry status has since changed.
 
 Every ClinicalTrials.gov ID (NCT########) named in a public file (the list in tools/check_site.py) is looked up
-live through the ClinicalTrials.gov API v2. Its overall status and last-update date are compared with the
-snapshot in data/trial_status_snapshot.csv, the statuses as of the last time a person or audit reviewed them.
+live through the ClinicalTrials.gov API v2. Its overall status is compared with the snapshot in
+data/trial_status_snapshot.csv, the statuses as of the last time the pages naming each trial were reviewed.
+Only the overall status is compared: changes to ages, sites or titles are not detected (the registry's
+last-update date is printed so a reviewer can see when a record last changed).
 
   python3 tools/check_trials.py            # report trials whose status changed since the snapshot, and the pages naming them
-  python3 tools/check_trials.py --update   # after the pages have been reviewed: record today's live statuses as the snapshot
+  python3 tools/check_trials.py --update   # ONLY after every CHANGED or NEW trial's pages have been reviewed and fixed:
+                                           # record today's live statuses as the new snapshot
 
-Exit code 1 when a status changed or a trial is not yet in the snapshot, so the weekly audit can flag it.
+Exit codes: 0 nothing to review; 1 a status changed, a trial is new to the snapshot, or a trial was not found
+(the weekly audit flags these); 2 the registry could not be reached or the arguments were wrong.
+Trial IDs inside docs/data/explorer.json are not scanned: the explorer shows no trial status.
 A change does not mean a page is wrong; it means the pages listed must be re-read for that trial.
 A status recorded in the snapshot is only a baseline: it says nothing about whether the pages were right on that day.
 """
@@ -34,7 +39,7 @@ API = "https://clinicaltrials.gov/api/v2/studies"
 def named_trials():
     ids = {}
     for f in cs.public_files():
-        for n in set(re.findall(r"NCT\d{8}", open(os.path.join(ROOT, f), encoding="utf-8").read())):
+        for n in set(re.findall(r"\bNCT\d{8}\b", open(os.path.join(ROOT, f), encoding="utf-8").read())):
             ids.setdefault(n, []).append(f)
     return ids
 
@@ -61,10 +66,18 @@ def live(ids):
 
 
 def main():
-    update = "--update" in sys.argv[1:]
+    args = sys.argv[1:]
+    if any(a != "--update" for a in args):
+        print(f"unknown argument(s): {[a for a in args if a != '--update']}", file=sys.stderr)
+        return 2
+    update = "--update" in args
     named = named_trials()
-    now = live(named)
-    snap = {r["nct"]: r for r in csv.DictReader(open(SNAPSHOT))} if os.path.exists(SNAPSHOT) else {}
+    try:
+        now = live(named)
+    except Exception as e:
+        print(f"registry not reachable: {e}", file=sys.stderr)
+        return 2
+    snap = {r["nct"]: r for r in csv.DictReader(open(SNAPSHOT, encoding="utf-8"))} if os.path.exists(SNAPSHOT) else {}
     changed, new, missing = [], [], [n for n in named if n not in now]
     for n in sorted(named):
         if n not in now:
@@ -81,8 +94,11 @@ def main():
     for n in missing:
         print(f"MISSING  {n}: not returned by the registry; named in: {'; '.join(sorted(named[n]))}")
     if update:
+        if missing:
+            print("not updating: some named trials were not found in the registry; fix those pages first", file=sys.stderr)
+            return 1
         today = datetime.date.today().isoformat()
-        with open(SNAPSHOT, "w", newline="") as f:
+        with open(SNAPSHOT, "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
             w.writerow(["nct", "status", "registry_last_update", "snapshot_date"])
             for n in sorted(now):

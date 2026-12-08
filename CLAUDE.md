@@ -30,3 +30,4 @@ For John is a public osteosarcoma research project and website (`docs/`, built b
 5. Rebuild (`python3 tools/build_site.py`, and `python3 tools/build_manifest.py` if data changed). Commit, then run `python3 tools/check_site.py`, which must pass all checks. Note that the gate re-runs the build, so it can rewrite `CORRECTIONS.md` and pages under `docs/`; commit those too.
 6. Merge to `main` and push. Confirm that the GitHub "Quality gate" run passes.
 7. Look at layout changes at both desktop (1440 px) and phone (390 px) widths before publishing.
+8. Trial statuses: `python3 tools/check_trials.py` lists trials named on public pages whose registry status changed since `data/trial_status_snapshot.csv`. Re-read and fix the pages for each CHANGED or NEW trial (checked on Fable), then run it with `--update` and commit the snapshot.
