@@ -2,6 +2,8 @@
 
 *December 8, 2026, branch `fable-recheck`. This was the first large check under PROCESS.md rule 2 as amended on December 7. Every review, verification and re-reading below ran on a different frontier AI model from the one that wrote the pages. The full audit records, the fixers' reports and the correction record are in `audit_S_records/`.*
 
+*Note added December 8, 2026 (audit U). The model that ran every check in this record was Claude Fable 5.2. Two statements here are not exact. "A different frontier AI model from the one that wrote the pages" is true of most of the text checked, which Claude Opus 5.5 had written, but not all: some had first been written by Claude Fable 5.2 in earlier sessions, for example the entries for engine cycles 2 to 8 in the predictions log and the research queue, and the engine cycle 6 report. And that text had been checked in November by Claude Opus 5.5, so it had not been checked "only by separate sessions of the same model". The dated account is in `PROCESS.md`, rule 2; the exceptions are listed in `audit_U_model_names_2026-12-08.md`.*
+
 ## 1. Re-check of the ten most-read pages
 
 These pages had been checked before December 7 only by separate sessions of the same model. Four second-model audits (f1 to f4) found about 50 problems and no error in any headline number. The main ones:

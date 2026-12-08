@@ -6,28 +6,37 @@ For John is a public osteosarcoma research project and website (`docs/`, built b
 
 - Never tell families anything wrong. A wrong claim is worse than none. When in doubt, say less.
 - No medical advice in family-facing text.
-- Public text says "frontier AI models". It never names a specific AI model or company, and never says the author is "not a scientist". (This file is tooling, not site text, so it names models below.)
+- Public text names the AI models (owner's decision, December 8, 2026; it replaces the earlier rule that public text never names a model or company). Working rules for doing that, from audit U:
+  - Name them where the text describes how the work was made and checked: `PROCESS.md`, `HOW_THIS_WAS_MADE.md`, `AUDIT_GUIDE.md`, the header line of `SUMMARY.md` and the home page's status line. Other pages keep the generic "frontier AI models" unless the owner asks for more, because a byline can be wrong for a single page.
+  - Use the official names exactly: Claude Opus 5.5, Claude Fable 5.2, Claude Opus 5, Claude Opus 4.8, Claude Haiku 5.5, all AI models made by Anthropic. Model IDs such as `claude-fable-5-2` belong in audit records, not in public text.
+  - Never write that only these models, or only one maker's models, did the work, and never present message counts as more than a rough guide.
+  - Never write or imply that a check was made by a different model from the author unless its audit record shows that, that an AI check is an expert review, or that one model is better than another.
+  - The evidence, and the wording it supports, are in `research_notes/Audit/audit_U_model_names_2026-12-08.md`.
+- Public text never says the author is "not a scientist".
 - Say "osteosarcoma took John", never "died".
 - Researcher names stay out of public reports.
 - Raw registry records with staff contact details, and per-patient tables, are not committed.
 - Quality over quantity. No redundant suggestions or busywork.
 - "Calendar" means the owner's Google Calendar.
 
-## Model protocol (standard; set by the owner, December 7, 2026)
+## Model protocol (standard; set by the owner, December 8, 2026; it replaces the protocol of December 7, 2026)
 
-- **The work** (writing, analysis, fixes) runs on the session's default model.
-- **Every independent check runs on Fable** (`model: "fable"` in the Agent tool). That covers verification passes, pre-publication reviews, deep audits and re-checks of fixes. The checker must be a different model from the one that did the work.
-- **Fable as consultant at decision points.** Before planning a new research-engine cycle, or making a major change to the site, ask a Fable agent to review the plan and say what it would do differently. Record its advice, and what was done about it, with the plan (for a cycle, in the pre-registration or a note beside it; for a site change, in its audit record in `research_notes/Audit/`).
-- **The weekly audit** (a scheduled task in the owner's account) runs on Fable.
-- **Fallback.** If the session's default model is Fable, do the work on another model so that checker and author differ. If that is not possible, do not publish; tell the owner.
+- **Which model.** Which model does which job is not fixed: work and checks may run on either Claude Opus 5.5 or Claude Fable 5.2. For now, everything (work and checks) runs on Claude Fable 5.2 (`model: "fable"` in the Agent tool). The rule that the checker must be a different model from the author is dropped, and so is the "do not publish" fallback that went with it.
+- **Every independent check runs in a separate session** that has none of the author's context: not its conversation, its reasoning or its scratch notes. Start it with a written brief that says what to check and where the sources are, not what the answer should be. It redoes the work from the sources: numbers from the data, claims from what they cite. That covers verification passes, pre-publication reviews, deep audits and re-checks of fixes.
+- **Every audit record names the models.** State the model that did the work and the model that did the check, by official name with the model ID in brackets, for example "Claude Fable 5.2 [claude-fable-5-2]". Take both from the session logs after the sessions end (the model recorded on each logged message; for a scheduled run, the run's session record), not from what was requested or from what a session says about itself: the service can switch models part-way, as it did in audit M. If a session ran on more than one model, say so. When an engine cycle is published, add it, with the model that planned, ran and wrote it up, to the cycle list in `HOW_THIS_WAS_MADE.md`.
+- **Consultant at decision points.** Before planning a new research-engine cycle, or making a major change to the site, ask a separate session that did not draft the plan to review it and say what it would do differently. Record its advice, what was done about it, and the model that gave it, with the plan (for a cycle, in the pre-registration or a note beside it; for a site change, in its audit record in `research_notes/Audit/`).
+- **The weekly audit** (a scheduled task in the owner's account) runs on Claude Fable 5.2.
+- **If any other model contributes** (as author, checker or consultant, including a model from another maker), say so in `HOW_THIS_WAS_MADE.md` from the date it first contributes, and re-read every public sentence that says which models, or whose models, did the work. This includes outside writing tools: do not pass public text through one unless the owner asks for it, and if one is used, record it in the audit record and in `HOW_THIS_WAS_MADE.md`.
+
+The owner decided the first two points, and had already set the consultant rule and the weekly audit. The rest (how a check is briefed, what a record names, what to do when another model contributes) are working rules written with audit U to carry his decisions out; his word replaces them.
 
 ## How changes are made
 
 1. Work on a branch, not on `main`.
 2. Engine cycles: commit the pre-registration and the predictions before the analysis is run. The gate checks this order.
-3. Check each changed public file independently, on Fable. Save the record in `research_notes/Audit/`, fix the findings, and re-check any fix that changes a number or a claim.
-4. Stamp the checked files: `python3 tools/check_site.py --record "<check>" <audit record> <file>...`
+3. Check each changed public file independently, in a separate session (see the model protocol). Save the record in `research_notes/Audit/`, naming the model that did the work and the model that did the check. Fix the findings, and re-check any fix that changes a number or a claim.
+4. Stamp the checked files: `python3 tools/check_site.py --record "<check>" <audit record> <file>...`. In `<check>`, name the checking model, for example `"independent AI review on Claude Fable 5.2 (audit U)"`. Do not write "second model": there is no second model now.
 5. Rebuild (`python3 tools/build_site.py`, and `python3 tools/build_manifest.py` if data changed). Commit, then run `python3 tools/check_site.py`, which must pass all checks. Note that the gate re-runs the build, so it can rewrite `CORRECTIONS.md` and pages under `docs/`; commit those too.
 6. Merge to `main` and push. Confirm that the GitHub "Quality gate" run passes.
 7. Look at layout changes at both desktop (1440 px) and phone (390 px) widths before publishing.
-8. Trial statuses: `python3 tools/check_trials.py` lists trials named on public pages whose registry status changed since `data/trial_status_snapshot.csv`. Re-read and fix the pages for each CHANGED or NEW trial (checked on Fable), then run it with `--update` and commit the snapshot.
+8. Trial statuses: `python3 tools/check_trials.py` lists trials named on public pages whose registry status changed since `data/trial_status_snapshot.csv`. Re-read and fix the pages for each CHANGED or NEW trial (checked in a separate session), then run it with `--update` and commit the snapshot.

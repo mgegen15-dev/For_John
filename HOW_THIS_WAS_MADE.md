@@ -8,6 +8,26 @@ For John was started in November 2026 by John Gegen's older brother, after osteo
 
 No scientist has reviewed this work yet. Getting that review is the project's next step.
 
+## Which AI models did the work and the checks
+
+So far (to December 8, 2026), the research, analysis, report writing and checking in this project were done mainly with two AI models made by Anthropic: Claude Opus 5.5 and Claude Fable 5.2. Each has done both work and checks. Most of the work so far was done by Claude Opus 5.5. Claude Fable 5.2 did a smaller share of the work and the most recent independent checks.
+
+By a rough count of the messages the models wrote, work and checks together, up to the last change published before this section was written (December 8, 2026), more than three quarters came from Claude Opus 5.5, and most of the rest from Claude Fable 5.2 and Claude Opus 5. Message counts are only a rough guide to who did how much. The count comes from the project's session logs, which are private; the count and its limits are set out in `research_notes/Audit/audit_U_model_names_2026-12-08.md`.
+
+**The work**
+
+- Claude Opus 5.5 planned, ran and wrote up research-engine cycles 1 and 9 to 24. For cycles 23 and 24, Claude Fable 5.2 gave second opinions on the plans before they were committed, and the plans were changed to follow them. Claude Fable 5.2 planned, ran and wrote up cycles 3 to 8. Cycle 2 was shared: Claude Opus 5.5 wrote its plan; Claude Fable 5.2 added the dataset choices and predictions before reading the expression data, then ran it and wrote it up.
+- Claude Opus 5, a different model from Claude Opus 5.5, did a smaller share. It was not chosen: the service switched to it automatically in some sessions. Its work included the first versions of the surface-targets and lung-metastasis reports, a redesign of the website on November 23, 2026, and part of the audit of older reports on December 2, 2026.
+- Two other models from the same maker made very small contributions: Claude Opus 4.8 wrote part of one early set of research notes, and Claude Haiku 5.5 was used once to look up a public contact address.
+
+**The checks**
+
+- Each check runs in a separate session that does not share the author's conversation. It is given a written brief and the repository, and checks numbers against the data and claims against their sources.
+- Until a rule change on December 7, 2026, most checks were made in separate sessions of the same model that did the work. That change required the checker to be a different model from the author; the requirement was dropped on December 8, 2026. Which model made the checks in each period, with the exceptions, is set out in [PROCESS.md](PROCESS.md), rule 2.
+- The first weekly audit (November 30, 2026) ran on Claude Opus 5.5. The second (December 7, 2026) ran on Claude Fable 5.2. Each ran as a scheduled session separate from the working session.
+- As of December 8, 2026, new work and its checks both run on Claude Fable 5.2, so new work is checked by the same model that did it, in a separate session. That was decided after engine cycles 23 and 24, which are also dated December 8, were published.
+- These checks were run by AI models, not by people.
+
 ## From what
 
 Everything comes from public sources:
@@ -31,7 +51,7 @@ Nothing here uses private patient data.
 1. **Primary sources first.** Numbers were taken from the original paper, registry record or database wherever possible, not from reviews or press coverage.
 2. **Separate audit passes.** Before release, every headline claim in every report was re-checked by a separate review pass that did not see the original reasoning. These passes were run by AI models, not by independent people. The eleven earlier reports were audited on November 14, 2026; the three newest (approved drugs, copy number, what's new) on November 20, 2026, when a repo-wide consistency check was also run and both sets of findings were applied (`research_notes/Audit/`). The research-engine reports (cycles 1 to 20), the teen-access brief and the public pages were re-checked by separate AI review passes on November 25 to 28, and their findings were applied (see each report's change log). The reviewers checked trial registries, PubMed and NIH records directly, and recomputed statistics from the data files. Of about 690 claims checked across the November 14 and 20 rounds, most were confirmed as written. The rest were wrong, overstated, out of date or unverifiable, and were corrected or labelled.
 
-   **These audits were run by frontier AI models working as independent reviewers, not by people.** They were rigorous and caught real errors, but they are not a substitute for review by independent scientists. No person outside the project has yet checked this work. A third-party audit is welcome: start with [AUDIT_GUIDE.md](AUDIT_GUIDE.md).
+   **These audits were run by frontier AI models working as independent reviewers, not by people.** The models are named above, in the section on which AI models did the work and the checks. The audits were rigorous and caught real errors, but they are not a substitute for review by independent scientists. No person outside the project has yet checked this work. A third-party audit is welcome: start with [AUDIT_GUIDE.md](AUDIT_GUIDE.md).
 3. **Corrections are shown, not hidden.** Each report ends with a change log listing what changed and why. Several early conclusions were overturned by later checking, and the reports say so.
 4. **Confidence labels.** Key numbers carry a label for where they came from:
    - **(registry):** posted on ClinicalTrials.gov.

@@ -69,6 +69,7 @@
 
 | Date | Record |
 |---|---|
+| December 8, 2026 | [Audit U: the AI models are named in public text, and the different-model rule is dropped, December 8, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_U_model_names_2026-12-08.md) |
 | December 8, 2026 | [Audit T: engine cycle 23 (9p21 loss and chemotherapy response, two European cohorts) and its integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_T_cycle_23_2026-12-08.md) |
 | December 8, 2026 | [Audit S: second-model re-check of the most-read pages, a trial reclassification, and engine cycle 24](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md) |
 | December 8, 2026 | [Audit R: the trial-status watch, December 8, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md) |

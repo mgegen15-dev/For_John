@@ -14,7 +14,7 @@ Checks (see PROCESS.md):
   4. score    the predictions scorecard adds up and matches the statuses in the table
   5. commits  every commit cited in reports, pre-registrations and public Markdown files exists
   6. order    every engine pre-registration was committed before its cycle's analysis script (data opened earlier cannot be detected)
-  7. wording  public files use none of the banned terms listed in BANNED
+  7. wording  public files use none of the banned terms listed in BANNED (AI model and company names are allowed)
 """
 import csv
 import glob
@@ -30,9 +30,9 @@ REVIEW_LOG = os.path.join(ROOT, "data", "review_log.csv")
 LEGACY_BEFORE = "2026-11-27"   # date-only review entries count as legacy only if dated before this day
 PUBLIC = (["reports/*.md", "briefs/*.md", "FAMILIES.md", "SUMMARY.md", "REPORTS.md", "README.md", "HOW_THIS_WAS_MADE.md",
            "AUDIT_GUIDE.md", "PREDICTIONS.md", "RESEARCH_QUEUE.md", "PROCESS.md", "docs/index.html", "docs/explorer.html"])
-BANNED = [(r"\bClaude\b", "names the AI model; say \"frontier AI models\""), (r"\bAnthropic\b", "names the AI company"), (r"\bFable\b", "names the AI model"),
-          (r"not a scientist", "owner's rule"), (r"\bAI tools\b", "say \"frontier AI models\""),
-          (r"\bAI research assistants\b", "say \"frontier AI models\"")]
+# AI model and company names are allowed in public text since December 8, 2026 (owner's decision; audit U). Official names only.
+BANNED = [(r"not a scientist", "owner's rule"), (r"\bAI tools\b", "say \"AI models\""),
+          (r"\bAI research assistants\b", "say \"AI models\"")]
 
 
 def git(*args):
