@@ -10,8 +10,8 @@ Engine cycle 22 found that, in 50 Japanese patients, tumours with more 9p21 loss
 - **9p21 loss: inconclusive.**
   - Odds ratio for poor response 1.54 per within-cohort standard deviation of loss (95% CI 0.89–2.68; p = 0.12).
   - It points the same way as cycle 22, more weakly. Cycle 22's 2.56 lies just inside this interval, and so does no effect.
-  - It is not refuted: the upper end, 2.68, is far above the 1.5 needed.
-  - **The two cohorts disagree.** Munich alone: 3.68 (1.07–12.60). Leiden alone: 0.90 (0.43–1.88), no sign of a link. The pooled lean rests on Munich.
+  - It is not refuted: a refutation needed the upper end to be below 1.5, and it is 2.68.
+  - **The two cohorts disagree.** Munich alone: 3.68 (1.07–12.60). Leiden alone: 0.90 (0.43–1.87), no sign of a link. The pooled lean rests on Munich.
 - **Outcome-free calibration: cycle 15's 9p21 RNA score tracks 9p21 copy number well** in the 29 Leiden patients with both (Spearman 0.68, 95% CI 0.38–0.85).
 - **Predictions:** P60 (9p21 loss supported, given 25%) was wrong. P61 (the RNA score tracks copy number well, given 30%) was right.
 
@@ -76,13 +76,15 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
 
 ![Poor response to chemotherapy before surgery: odds ratio per within-cohort standard deviation of 9p21 copy-number loss](../docs/figures/engine23_9p21_response.svg)
 
+In the figure, the cycle 22 row shows its 95% interval; cycle 22's own rule used a 98.33% interval (0.98–6.71), under which it was inconclusive. Munich's interval runs past the right edge of the axis, to 12.60.
+
 | Measure | Patients (poor) | Odds ratio per within-cohort SD | 95% CI | p | Verdict |
 |---|---|---|---|---|---|
 | **H1: 9p21 loss, two cohorts** | **66 (31)** | **1.54** | **0.89–2.68** | 0.12 | **Inconclusive** |
 | For comparison: cycle 22, 9p21 loss, Japan | 50 (21) | 2.56 | 1.16–5.63 | 0.020 | Inconclusive (98.33% rule) |
 
 - **Per halving of the 9p21 signal instead of per SD:** about 4.8 on Leiden's scale (95% CI 0.66–34.5) and 4.4 on Munich's (0.67–29.0). SNP 6.0 ratios are compressed, so a halving of the signal is a larger true change; this scale is not comparable with cycle 22's.
-- **Not refuted:** the upper end, 2.68, is above 1.5, and so is the upper end without the flat arrays (2.56).
+- **Not refuted:** the upper end, 2.68, is above 1.5, and so is the upper end without the flat arrays (2.55).
 
 ## Secondary analyses (not used for the verdict)
 
@@ -90,10 +92,10 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
 |---|---|---|---|---|
 | 1 | MYC copy number, per within-cohort SD | 66 (31) | 1.16 (0.71–1.92) | 0.55 |
 | 3 | 9p21 loss without the 11 Leiden patients also in GSE21257 (cycle 15) | 55 (26) | 1.44 (0.81–2.57) | 0.22 |
-| 4 | Leiden alone | 30 (13) | 0.90 (0.43–1.88) | 0.77 |
+| 4 | Leiden alone | 30 (13) | 0.90 (0.43–1.87) | 0.77 |
 | 4 | Munich alone | 36 (18) | 3.68 (1.07–12.60) | 0.038 |
 | 4 | The two pooled by inverse variance (cycle 15's method) | 66 (31) | 1.30 (0.69–2.45) | 0.42 |
-| 5 | Without the 5 flat arrays | 61 (31) | 1.45 (0.82–2.56) | 0.20 |
+| 5 | Without the 5 flat arrays | 61 (31) | 1.45 (0.82–2.55) | 0.20 |
 | 5 | Without the 1 noisy array | 65 (30) | 1.54 (0.89–2.67) | 0.13 |
 | 6 | Rank-based normal scores | 66 (31) | 1.43 (0.86–2.39) | 0.17 |
 | 7 | 9p21 region without the ±100 kb flanks | 66 (31) | 1.52 (0.88–2.64) | 0.13 |
@@ -106,8 +108,8 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
 - **The cohorts differ (analysis 4).** I² was 73% (Cochran's Q 3.71, p = 0.054); the random-effects pooled estimate was 1.66 (0.42–6.54). With two cohorts this cannot be resolved. Leiden is the cohort whose processing could be checked against the authors' values.
 - **The lean holds across measures but stays inconclusive.** Every 9p21 variant (analyses 3 and 5–8) gave 1.26–1.55, all with intervals including 1. The focal measure was weakest.
 - **Meta-analysis with cycle 22 (analysis 2, descriptive).** 9p21 loss: 1.82 (1.16–2.86), I² 5%. MYC: 1.17 (0.81–1.71). This is not an independent test: cycle 22's result is what prompted this cycle, and one SD is not the same step on the two array types.
-- **Binary calls (analysis 9).** With cycle 22's cut-offs, almost no tumour was called. 9p21 relative loss: 0 of 30 Leiden patients and 2 of 36 Munich patients, both poor responders (Fisher's p = 0.49). MYC amplification: 1 poor and 1 good responder. SNP 6.0 ratios are compressed and diluted by normal cells, so these cut-offs under-call here.
-- **Frequencies (analysis 10, all 76 arrays).** 9p21 relative loss: 0 of 32 in Leiden (0–11%) and 2 of 44 in Munich (5%, 1–15%), against 22% in cycle 22. CDKN2A relative loss: 0 of 32 and 3 of 44, against 48% in TARGET-OS. MYC amplification: 0 of 32 and 2 of 44, against 32% in TARGET-OS. These reflect the array's compressed ratios, not true rarity.
+- **Binary calls (analysis 9).** With cycle 22's cut-offs, almost no tumour was called. 9p21 relative loss: 0 of 30 Leiden patients and 2 of 36 Munich patients, both poor responders (Fisher's p = 0.49). MYC amplification: 1 poor and 1 good responder. For the same reasons as in analysis 10, these cut-offs most likely under-call here (our inference).
+- **Frequencies (analysis 10, all 76 arrays).** 9p21 relative loss: 0 of 32 in Leiden (0–11%) and 2 of 44 in Munich (5%, 1–15%), against 22% in cycle 22. CDKN2A relative loss: 0 of 32 and 3 of 44, against 48% in TARGET-OS. MYC amplification: 0 of 32 and 2 of 44, against 32% in TARGET-OS. These low shares most likely reflect how the values were made, not true rarity (our inference): ratios are compressed on this array, diluted by normal cells, and measured against a tumour-median reference, which the plan said would under-call common losses.
 - **Flat arrays and response (analysis 11).** All 5 flat Munich arrays with a response came from good responders (0 of 5 poor, against 18 of 31; Fisher's p = 0.046). This was an uncorrected check for bias, not a test. Leaving them out changed the estimate little (analysis 5).
 - **Noise floor (analysis 12).** Across the 7 flat Munich arrays, the 9p21 value varied with an SD of 0.05 log2 units, against 0.29 across the other Munich arrays (focal measure: 0.07 against 0.37). So most of the measure's spread is likely copy-number change rather than noise (our inference). Leiden had only one flat array.
 - **An unplanned check.** Defining flat arrays against the normal controls instead (see Deviations) marks 8 patients' arrays flat instead of 5. Leaving those out gave 1.48 (0.82–2.66).
@@ -122,7 +124,7 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
   - Of the three cohorts tested so far, two lean towards a poorer response with more loss (Japan 2.56 per SD, in cycle 22; Munich 3.68, a secondary analysis here) and one does not (Leiden 0.90). Neither pre-set test passed its rule.
   - The descriptive pool with cycle 22 (1.82) should not be read as confirmation, for the reasons given above.
   - As cycle 22 said, 9p21 loss is also the marker that MTAP-selected drug trials use. A link with poor response to standard chemotherapy, if it held, would not show that those drugs help.
-- **For cycle 15:** its 9p21 RNA score tracked 9p21 copy number well in Leiden (0.68). Its inconclusive RNA result (1.29 per SD) was therefore a reasonable, if indirect, test of the same idea.
+- **For cycle 15:** in Leiden, on the RNA platform of one of cycle 15's three cohorts, its 9p21 RNA score tracked 9p21 copy number well (0.68). In that cohort its RNA result was therefore a reasonable, if indirect, test of the same idea. The RNA measures of cycle 15's other two cohorts were not checked, so this does not cover its pooled result (1.29 per SD) as a whole.
 - **MYC copy number** was again inconclusive (1.16), as in cycle 22.
 - **For families:** nothing here changes care. Response to chemotherapy is measured on the removed tumour and used by care teams; no gene test replaces it. A poor response is a sign of risk; it does not mean a different treatment would help.
 
@@ -131,7 +133,7 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
 - 66 patients, 31 poor responders, in two cohorts that disagree. Moderate effects can be missed, as the plan's power estimate said.
 - Copy number relative to the tumour's typical level, from a pipeline written here rather than the standard tools. There is no tumour-cell content or absolute copy-number estimate, and SNP 6.0 ratios are compressed, so true changes are understated.
 - The pipeline was checked against the authors' values in Leiden only. Munich has no such check; its arrays were checked only for noise and the behaviour of X and Y.
-- Eight arrays were flat, most likely from biopsies with few tumour cells (our inference). In Munich they all came from good responders, which could bias the comparison either way.
+- Eight arrays were flat, most likely from biopsies with few tumour cells (our inference). In Munich, the 5 with a response all came from good responders, which could bias the comparison either way.
 - 11 of the 30 Leiden patients with a response were in GSE21257, so their 9p21 RNA was already seen against response in cycle 15. Leaving them out gave a similar estimate (1.44).
 - The Munich paper's abstract names CDKN2A as possibly prognostic in this cohort (paper, abstract only), so 9p21 was not an unexamined gene there, though neither abstract reports copy number against chemotherapy response. The full texts were not read.
 - The model has a term for cohort only. Age, sex, site and treatment details were not adjusted for.
@@ -145,14 +147,15 @@ So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these t
 
 None that affects the verdict. Details the plan left open, and two descriptive additions, are recorded in the plan's Deviations section:
 - **Noise (DLRS)** was computed in genome order within each chromosome, as the thresholds file says. The feasibility figures had been computed in array order, so the values here are lower (0.18–0.40). Both rules (failure above 0.80; noisy above 1.5 times the cohort median) were applied unchanged.
-- **Flat arrays.** The plan's per-cohort reference was used, under a rule fixed in the script before any array was processed: keep it unless it misclassified one of the five arrays whose status the feasibility run had fixed. It did not. Against a tumour-median reference, a nearly normal array shows the mirror image of its cohort's common changes, so flat arrays read 0.07–0.08 rather than 0.03–0.04. The version against the normal controls is reported as an unplanned check.
+- **Flat arrays.** The plan's per-cohort reference was used, under a rule written into the script before processing finished and without reference to response: keep it unless it misclassified one of the five arrays whose status the feasibility run had fixed. It did not. Against a tumour-median reference, a nearly normal array shows the mirror image of its cohort's common changes, so flat arrays read 0.07–0.08 rather than 0.03–0.04, close to the 0.08 cut-off. The version against the normal controls is reported as an unplanned check. The verdict does not depend on this choice.
 - **Calibration probes** for GSE33382 were chosen by cycle 1's rule over the 84 tumour biopsies; they are the same probes cycle 15 used.
 - **Cochran's Q** is reported beside the planned I².
 
 ## Re-running
 
 - `python3 tools/engine_cycle23_9p21_response.py fetch` downloads the small files (annotations, the SNP 6.0 library file, marker positions and the Leiden authors' values in the check windows; about 90 MB) into `data/engine/cycle23/raw/` (not in git), and checks each against its SHA-256 in `tools/engine_cycle23_manifest.json`.
-- `python3 tools/engine_cycle23_9p21_response.py` then downloads the 79 raw array files (4.2 GB) one by one to `/dev/shm/c23` (a RAM disk; `--dest` to change), checks each, reduces it to its marker signal and deletes it. It runs the analysis and deletes the signal files at the end. It takes about an hour, almost all of it downloading the Munich files.
+- The outcome-free calibration also needs three of cycle 1's downloads in `data/engine/cycle01/raw/` (`GSE33382_series_matrix.txt.gz`, `GSE21257_series_matrix.txt.gz`, `GPL10295.platform.txt`, from NCBI GEO; checksums in `data/raw_checksums.txt`), and cycle 22's committed `summary.json`. Without them the script stops after processing the arrays; with `--keep-signal` a second run resumes from the kept signal files.
+- `python3 tools/engine_cycle23_9p21_response.py` then downloads the 79 raw array files (4.2 GB) one by one to `/dev/shm/c23` (a RAM disk; `--dest` to change), checks each, reduces it to its marker signal and deletes it. It runs the analysis and deletes the signal files at the end. It takes between about 15 minutes and an hour, depending on the connection; almost all of it is downloading the Munich files.
 - Outputs: `data/engine/cycle23/results.csv`, `data/engine/cycle23/summary.json` and `docs/figures/engine23_9p21_response.svg`. They hold aggregate results only; no per-patient copy-number table is kept.
 - The planning scripts (`power_sim.py`, `annotations_count.py`) are next to the plan.
 

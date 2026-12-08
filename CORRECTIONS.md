@@ -56,12 +56,12 @@
 |---|---|---|
 | [Predictions log](PREDICTIONS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
 | [How work is checked before it is published](PROCESS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
+| [How this was made](HOW_THIS_WAS_MADE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
 | [Home page](index.html) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John: one-page summary](SUMMARY.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
 | [For John](README.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
 | [Auditor's guide](AUDIT_GUIDE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
 | [All Reports](REPORTS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
-| [How this was made](HOW_THIS_WAS_MADE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
 | [For Families](FAMILIES.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
 | [Evidence Explorer](explorer.html) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/explorer.html) |
 
@@ -69,6 +69,7 @@
 
 | Date | Record |
 |---|---|
+| December 8, 2026 | [Audit T: engine cycle 23 (9p21 loss and chemotherapy response, two European cohorts) and its integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_T_cycle_23_2026-12-08.md) |
 | December 8, 2026 | [Audit S: second-model re-check of the most-read pages, a trial reclassification, and engine cycle 24](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md) |
 | December 8, 2026 | [Audit R: the trial-status watch, December 8, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md) |
 | December 7, 2026 | [Weekly independent audit, 2026-12-07](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_weekly_2026-12-07.md) |
