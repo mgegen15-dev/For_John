@@ -1,0 +1,198 @@
+{
+ "files": {
+  "GCF_000001405.40_GRCh38.p14_feature_table.txt.gz": {
+   "bytes": 9140749,
+   "kind": "annotation",
+   "sha256": "1c14867d14db0737c6632033f03fea5508ad30a7a04f68b27534414b565fcad5",
+   "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_feature_table.txt.gz"
+  },
+  "GSE152048.samples.txt": {
+   "bytes": 198263,
+   "kind": "record",
+   "sha256": "4106ab38698cdc492f2d577df6bb0925cd29b7a13399c90c86b92266bac1f163",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152048&targ=gsm&form=text&view=brief"
+  },
+  "GSE152048.series.txt": {
+   "bytes": 5193,
+   "kind": "record",
+   "sha256": "c01c6eb762da913a4b283eb91cbdea20803e28552d5b4a21f49eb50dee7e5a72",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152048&targ=self&form=text&view=brief"
+  },
+  "GSE152048_BC10.matrix.tar.gz": {
+   "bytes": 93776655,
+   "kind": "counts",
+   "sha256": "eac900f32cb65407616fd415bbfced2a897f9a59c65fcf48311cd59f30312d05",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC10.matrix.tar.gz"
+  },
+  "GSE152048_BC11.matrix.tar.gz": {
+   "bytes": 75687859,
+   "kind": "counts",
+   "sha256": "94b1b98dfda1bbb75e9fbed473c1bff4f9d55200f6d9fb6d9dd394a4d45146bf",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC11.matrix.tar.gz"
+  },
+  "GSE152048_BC16.matrix.tar.gz": {
+   "bytes": 107892354,
+   "kind": "counts",
+   "sha256": "171d18a3725d5502412f7d0f4a28dc08422a0b1221fe0e53de06c12ca9412083",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC16.matrix.tar.gz"
+  },
+  "GSE152048_BC17.matrix.tar.gz": {
+   "bytes": 69081107,
+   "kind": "counts",
+   "sha256": "2d4c80a0ca46bffcf5e148bb4c890c33318f75007e399e2e4c53cef571fb32c2",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC17.matrix.tar.gz"
+  },
+  "GSE152048_BC2.matrix.tar.gz": {
+   "bytes": 18177094,
+   "kind": "counts",
+   "sha256": "fe778f88dfef6a3096d1b4aaf84ccb270df22d8d3960aab7ad3653c45c903cec",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC2.matrix.tar.gz"
+  },
+  "GSE152048_BC20.matrix.tar.gz": {
+   "bytes": 119715978,
+   "kind": "counts",
+   "sha256": "bafa2e092d0b6cdd2629d312448514db593933350a710372aadaf9f5f5fa2f9d",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC20.matrix.tar.gz"
+  },
+  "GSE152048_BC21.matrix.tar.gz": {
+   "bytes": 57184668,
+   "kind": "counts",
+   "sha256": "57988c14e3b5f09fe2432ee625b0c035287e0fcc5f0a75f17f2b308f64141342",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC21.matrix.tar.gz"
+  },
+  "GSE152048_BC22.matrix.tar.gz": {
+   "bytes": 87584197,
+   "kind": "counts",
+   "sha256": "33a88efe7a745d70748035d585977ec47c6f94c6a15fc507259b58fd1c822eb4",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC22.matrix.tar.gz"
+  },
+  "GSE152048_BC3.matrix.tar.gz": {
+   "bytes": 24911340,
+   "kind": "counts",
+   "sha256": "790b09cec46db937f9cc92655da00a560f056c51cb1246d4039851c43d60d064",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC3.matrix.tar.gz"
+  },
+  "GSE152048_BC5.matrix.tar.gz": {
+   "bytes": 126814334,
+   "kind": "counts",
+   "sha256": "6fabfe9f5d47854a0048f579e3904227ed999a450615165be7c9e76ebbb3a99c",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC5.matrix.tar.gz"
+  },
+  "GSE152048_BC6.matrix.tar.gz": {
+   "bytes": 145295252,
+   "kind": "counts",
+   "sha256": "7832e3cafbf2a04592794fe6853192f441d1c1e6541aba6f8999718ffe3b003d",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152048/suppl/GSE152048_BC6.matrix.tar.gz"
+  },
+  "GSE162454.filelist.txt": {
+   "bytes": 1312,
+   "kind": "record",
+   "sha256": "262954c61cd27299cdd07c62b02f9b19d2eb5121a8af876420d6dce77b4d1878",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE162nnn/GSE162454/suppl/filelist.txt"
+  },
+  "GSE162454.samples.txt": {
+   "bytes": 23193,
+   "kind": "record",
+   "sha256": "6ba74bdd3f07996ccd5f4c0fa18575357d2378f11d9df0a1c376dd5b83a423af",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162454&targ=gsm&form=text&view=brief"
+  },
+  "GSE162454.series.txt": {
+   "bytes": 2333,
+   "kind": "record",
+   "sha256": "ccf5212fd2179f8b30280b0784f99d97d94f8fb1c4f58e50bd523fd5b82a97f6",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162454&targ=self&form=text&view=brief"
+  },
+  "GSE162454_RAW.tar": {
+   "bytes": 501923840,
+   "kind": "counts",
+   "sha256": "5a817a0b09b3ed14cd9680e11681b35cb643cf5e334f2cd080ab5d005b47e694",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE162nnn/GSE162454/suppl/GSE162454_RAW.tar"
+  },
+  "GSE270231.filelist.txt": {
+   "bytes": 621,
+   "kind": "record",
+   "sha256": "75548276a65fb156cfa60429edb978bdd7a02828a8cae7d022ee77c883c93dc6",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270231/suppl/filelist.txt"
+  },
+  "GSE270231.samples.txt": {
+   "bytes": 17042,
+   "kind": "record",
+   "sha256": "198c988a44c4277625e8e3bf24fd9e01891b520c01263fb9dcc8dc775e5621fe",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270231&targ=gsm&form=text&view=brief"
+  },
+  "GSE270231.series.txt": {
+   "bytes": 4632,
+   "kind": "record",
+   "sha256": "e66c9a69a5161ec12ed66eb1e90e9e09b27b8b97c7e02d1c40438948a052a0f8",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270231&targ=self&form=text&view=brief"
+  },
+  "GSE270231_RAW.tar": {
+   "bytes": 526858240,
+   "kind": "counts",
+   "sha256": "ae827a59e742c1b9e4da163a0ac7dbbe0e44cefe7e4bbda6512a0a515a845c96",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270231/suppl/GSE270231_RAW.tar"
+  },
+  "GSE299023.filelist.txt": {
+   "bytes": 1465,
+   "kind": "record",
+   "sha256": "316b6913cb3be9b4f13f5c4b69788529e9fe425eb6c2f533f85210d4eca3f863",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE299nnn/GSE299023/suppl/filelist.txt"
+  },
+  "GSE299023.samples.txt": {
+   "bytes": 39911,
+   "kind": "record",
+   "sha256": "c64415482df9fff9246b614e2dc7f27c1e54ee2bee6ae2cdc49b9357723f6c65",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299023&targ=gsm&form=text&view=brief"
+  },
+  "GSE299023.series.txt": {
+   "bytes": 4047,
+   "kind": "record",
+   "sha256": "2520bdbbaf5149f2748c5cd1198d03e87c3718dfb24d418a74204bfdad434d93",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299023&targ=self&form=text&view=brief"
+  },
+  "GSE299023_RAW.tar": {
+   "bytes": 256389120,
+   "kind": "counts",
+   "sha256": "843dbe77aa094ef2c6d329b3f081526dc3cffde9c20eef681042ccbdd390dfe6",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE299nnn/GSE299023/suppl/GSE299023_RAW.tar"
+  },
+  "GSE318840.filelist.txt": {
+   "bytes": 2384,
+   "kind": "record",
+   "sha256": "4ec3575371c5a6ed94ff7e690d66b4f1ff7712e07b217c8808162c8b52c25f33",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE318nnn/GSE318840/suppl/filelist.txt"
+  },
+  "GSE318840.samples.txt": {
+   "bytes": 43142,
+   "kind": "record",
+   "sha256": "8fa8932dc427344dcf49b311186da7d3f7e22182808f421ada35cb449ddaa500",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318840&targ=gsm&form=text&view=brief"
+  },
+  "GSE318840.series.txt": {
+   "bytes": 3084,
+   "kind": "record",
+   "sha256": "89bef25ecf7b3456f71cc4834a12b8a3d62cc567316af9f70c4d03eacdddc04d",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318840&targ=self&form=text&view=brief"
+  },
+  "GSE318840_RAW.tar": {
+   "bytes": 292976640,
+   "kind": "counts",
+   "sha256": "97fbcc99181c168f17a10f47c1490485bc59e0a806f95e000712c8dc0d9d3632",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE318nnn/GSE318840/suppl/GSE318840_RAW.tar"
+  },
+  "gencode.v32.annotation.gtf.gz": {
+   "bytes": 43097815,
+   "kind": "annotation",
+   "sha256": "da9dc827e9a111c9bde60c55f55b7d37ffebc4649fc01f0745a670240e939ed4",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_32/gencode.v32.annotation.gtf.gz"
+  },
+  "gene_positions_gencode_v32.tsv": {
+   "bytes": 3884452,
+   "genes": 60527,
+   "kind": "annotation",
+   "sha256": "87c3b2cbc42aa7a466488e52032c2c7607f9a3ff6cb78e3b4cf1b6d6cc4e4bd1",
+   "url": "derived from gencode.v32.annotation.gtf.gz by this script"
+  }
+ },
+ "note": "Sizes and sha256 recorded when the plan was written (2026-12-08)."
+}
