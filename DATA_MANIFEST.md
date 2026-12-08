@@ -34,7 +34,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/osteosarcoma_trials.csv` | 758 | 489 | 2026-11-14 | `9211e126d7639ce788846226754b1efe2083dd68a28f155b5358297c2b2790ff` |
 | `data/osteosarcoma_trials_flags.csv` | 168 | 34 | 2026-11-14 | `d3c5fb8cf09d19e7b4a2061a74dd0522e41563cc0eff3ce59cef4c2b4bebf90b` |
 | `data/osteosarcoma_trials_publications.csv` | 387 | 88 | 2026-11-14 | `12890fc385cb3b8f682a81df1d465bc70a45450bbb4776c8b682625a3a539205` |
-| `data/review_log.csv` | 51 | 11 | 2026-11-28 | `3b9ee65e2808fe93dc0b9b093f6c3a7ed5db48ef1ac02fb81b4468003033b8dd` |
+| `data/review_log.csv` | 52 | 11 | 2026-11-28 | `9d8eeb8bbf71d0e87fe90013eafafd0212e41df749b32f0e9207c58f318cf989` |
 | `data/trial_status_snapshot.csv` | 148 | 6 | 2026-12-08 | `8cda960d78206ef27c4e7d1270a1689178052dfb720a1fc402c3071e7fc57d0f` |
 | `data/literature/osteosarcoma_retracted_pmids.txt` | 418 | 3 | 2026-11-14 | `62bddf36921d30de8c1be3c69fd14ef10352a2819a17cc4026ef057c260ee2ec` |
 | `data/literature/osteosarcoma_reviews_pmids.txt` | 3533 | 30 | 2026-11-14 | `155b2b30719c789a8718476cccc456c6cf94b4a382feaa6511c54a149595adaf` |
@@ -106,6 +106,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle21/summary.json` |  | 19 | 2026-12-07 | `a40502010fe2b1f212ee64e5f9356d262a5c91191e4d5964674c8aa58d65711f` |
 | `data/engine/cycle12/hand_check_sample.csv` | 30 | 7 | 2026-11-26 | `7e50860f7e0cacea48efd03b3fbf3b86081cb315538890cfa072c160d9554f13` |
 | `data/engine/cycle12/hand_classification.csv` | 72 | 3 | 2026-11-26 | `8ee67628dc841fab8ab4dc6d8567fcf489f745fff7569ffeff36d3acd3f81aa0` |
+| `data/engine/cycle12/second_reading_2026-12-08.csv` | 72 | 10 | 2026-12-08 | `6ef57fb1df1f29d38a0b171a584dc75a8a9ab0443272a14b81f4c001b14f1a15` |
 | `data/engine/cycle12/set_a.csv` | 72 | 23 | 2026-11-26 | `e34cd2ee14d82263dc976dda1689654e12cfcbed34052ce89e33c3313765f271` |
 | `data/engine/cycle12/set_b.csv` | 1434 | 390 | 2026-11-26 | `b5521bb06b2477661a72565612769d4bab0f74b14cfc1563db764b0b213bc9e5` |
 | `data/engine/cycle12/summary.json` |  | 1 | 2026-11-26 | `ccfc1d89958b2997e5f2384f192cafc3f8320228e73d02ba5a36a7de510cc252` |
