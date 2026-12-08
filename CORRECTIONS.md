@@ -10,12 +10,14 @@
 | [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Research brief: new targeted-drug trials mostly leave out teenagers with osteosarcoma](briefs/Brief%20-%20trial%20access%20for%20teenagers%20with%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 8, 2026 | 5 |
-| [Research Queue](RESEARCH_QUEUE.md) | December 8, 2026 | 22 |
+| [Research Queue](RESEARCH_QUEUE.md) | December 8, 2026 | 23 |
 | [Osteosarcoma research landscape and gaps](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md) | December 8, 2026 | 7 |
 | [Osteosarcoma clinical trials: what 40 years of registrations show](reports/Osteosarcoma%20clinical%20trials%20landscape.md) | December 8, 2026 | 4 |
 | [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 8, 2026 | 11 |
 | [Engine cycle 6: do osteosarcoma cells with more CCNE1 depend more on PKMYT1?](reports/Engine%20cycle%206%20-%20do%20osteosarcoma%20cells%20with%20more%20CCNE1%20depend%20on%20PKMYT1.md) | December 8, 2026 | 5 |
+| [Engine cycle 26: in cancer cells grown in a dish (mostly not osteosarcoma), are lines with an amplified and switched-on PDGFRA or KIT gene more sensitive to compounds that block those proteins, and is their RNAi score for PDGFRA lower?](reports/Engine%20cycle%2026%20-%20in%20cancer%20cells%20in%20a%20dish%20are%20lines%20with%20PDGFRA%20or%20KIT%20gain%20more%20sensitive%20to%20compounds%20that%20block%20them.md) | December 8, 2026 | 4 |
+| [Engine cycle 25: in osteosarcoma tumours profiled one cell at a time, is the RNA for the project's drug targets found mainly in the malignant cells or in the normal cells around them?](reports/Engine%20cycle%2025%20-%20in%20single%20tumour%20cells%20is%20the%20RNA%20for%20the%20drug%20targets%20in%20the%20tumour%20cells%20or%20the%20cells%20around%20them.md) | December 8, 2026 | 5 |
 | [Engine cycle 24: in new patients, do tumours with more MYC RNA respond worse to chemotherapy before surgery?](reports/Engine%20cycle%2024%20-%20in%20new%20patients%20does%20more%20MYC%20RNA%20go%20with%20poor%20chemotherapy%20response.md) | December 8, 2026 | 2 |
 | [Engine cycle 23: in pre-chemotherapy biopsies from two European cohorts, processed together, does 9p21 (CDKN2A/MTAP) copy-number loss go with a poor response to chemotherapy before surgery?](reports/Engine%20cycle%2023%20-%20in%20two%20European%20cohorts%20does%209p21%20loss%20go%20with%20poor%20chemotherapy%20response.md) | December 8, 2026 | 2 |
 | [Engine cycle 1: does RAMP1 predict relapse?](reports/Engine%20cycle%201%20-%20does%20RAMP1%20predict%20relapse.md) | December 8, 2026 | 3 |

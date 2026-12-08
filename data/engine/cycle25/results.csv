@@ -1,0 +1,135 @@
+analysis,gene,comparison,patient_set,measurable_patients,pooled_log2_ratio,lo,hi,interval,fold,fold_lo,fold_hi,between_patient_sd,share_positive,L_min,L_max,above_floor_malignant,above_floor_other,above_floor_both,above_floor_neither,cls
+primary (H1/H2),LRRC15,malignant vs stromal fibroblasts,primary set,10,-1.064,-2.621,0.493,97.5%,0.48,0.16,1.41,1.168,0.3,-3.44,2.09,0.9,0.8,0.8,0.1,undetermined
+primary (H1/H2),CD276,malignant vs stromal fibroblasts,primary set,10,-0.56,-1.552,0.432,97.5%,0.68,0.34,1.35,1.149,0.3,-2.76,1.03,0.9,0.9,0.8,0.0,undetermined
+secondary 1 (descriptive),LRRC15,malignant vs stromal fibroblasts,primary set,10,-1.064,-2.376,0.247,95%,0.48,0.19,1.19,1.168,0.3,-3.44,2.09,0.9,0.8,0.8,0.1,undetermined
+secondary 2 (descriptive),LRRC15,malignant vs mural,primary set,10,1.923,-0.472,4.318,95%,3.79,0.72,19.95,3.239,0.9,-3.37,5.15,0.9,0.1,0.1,0.1,
+secondary 2 (descriptive),LRRC15,malignant vs endothelial,primary set,20,3.48,2.403,4.556,95%,11.16,5.29,23.52,1.882,1.0,0.6,8.21,0.95,0.05,0.05,0.05,
+secondary 2 (descriptive),LRRC15,malignant vs myeloid,primary set,21,3.916,2.759,5.072,95%,15.09,6.77,33.64,2.024,1.0,0.36,9.4,0.952,0.095,0.095,0.048,
+secondary 2 (descriptive),LRRC15,malignant vs osteoclast,primary set,16,4.526,2.84,6.211,95%,23.03,7.16,74.1,2.468,0.938,-0.9,11.18,1.0,0.188,0.188,0.0,
+secondary 2 (descriptive),LRRC15,malignant vs lymphoid,primary set,13,3.712,2.196,5.228,95%,13.1,4.58,37.47,2.049,1.0,0.23,7.51,0.923,0.077,0.077,0.077,
+secondary 1 (descriptive),CD276,malignant vs stromal fibroblasts,primary set,10,-0.56,-1.396,0.276,95%,0.68,0.38,1.21,1.149,0.3,-2.76,1.03,0.9,0.9,0.8,0.0,undetermined
+secondary 2 (descriptive),CD276,malignant vs mural,primary set,11,-1.302,-1.965,-0.64,95%,0.41,0.26,0.64,0.958,0.091,-2.8,0.21,0.818,0.636,0.455,0.0,
+secondary 2 (descriptive),CD276,malignant vs endothelial,primary set,21,-0.957,-1.507,-0.407,95%,0.52,0.35,0.75,1.183,0.238,-3.09,0.83,0.905,0.905,0.81,0.0,
+secondary 2 (descriptive),CD276,malignant vs myeloid,primary set,22,0.346,-0.124,0.816,95%,1.27,0.92,1.76,1.028,0.682,-2.23,2.4,0.909,0.864,0.773,0.0,
+secondary 2 (descriptive),CD276,malignant vs osteoclast,primary set,17,-0.152,-0.667,0.364,95%,0.9,0.63,1.29,0.987,0.471,-1.71,1.73,0.941,0.941,0.882,0.0,
+secondary 2 (descriptive),CD276,malignant vs lymphoid,primary set,13,3.108,1.889,4.327,95%,8.62,3.7,20.07,1.883,1.0,0.25,6.14,0.846,0.308,0.231,0.077,
+secondary 1 (descriptive),GPNMB,malignant vs stromal fibroblasts,primary set,10,-1.075,-2.086,-0.064,95%,0.47,0.24,0.96,0.923,0.3,-2.67,1.56,0.5,0.7,0.4,0.2,undetermined
+secondary 2 (descriptive),GPNMB,malignant vs mural,primary set,11,0.254,-1.153,1.66,95%,1.19,0.45,3.16,2.04,0.545,-2.73,2.73,0.545,0.0,0.0,0.455,
+secondary 2 (descriptive),GPNMB,malignant vs endothelial,primary set,21,2.257,1.483,3.032,95%,4.78,2.8,8.18,1.575,0.952,-0.61,4.72,0.667,0.048,0.048,0.333,
+secondary 2 (descriptive),GPNMB,malignant vs myeloid,primary set,22,-2.961,-3.978,-1.944,95%,0.13,0.06,0.26,2.287,0.0,-8.31,-0.27,0.636,1.0,0.636,0.0,
+secondary 2 (descriptive),GPNMB,malignant vs osteoclast,primary set,17,-1.678,-2.426,-0.93,95%,0.31,0.19,0.53,1.278,0.059,-4.46,0.44,0.647,1.0,0.647,0.0,
+secondary 2 (descriptive),GPNMB,malignant vs lymphoid,primary set,13,2.192,0.59,3.795,95%,4.57,1.5,13.88,2.619,0.923,-2.34,4.55,0.615,0.154,0.154,0.385,
+secondary 1 (descriptive),PTK7,malignant vs stromal fibroblasts,primary set,10,0.032,-0.614,0.678,95%,1.02,0.65,1.6,0.874,0.4,-1.02,1.67,1.0,0.7,0.7,0.0,undetermined
+secondary 2 (descriptive),PTK7,malignant vs mural,primary set,11,0.026,-0.511,0.564,95%,1.02,0.7,1.48,0.703,0.545,-1.42,0.96,1.0,0.545,0.545,0.0,
+secondary 2 (descriptive),PTK7,malignant vs endothelial,primary set,21,0.689,0.118,1.259,95%,1.61,1.09,2.39,1.09,0.714,-1.83,2.75,1.0,0.714,0.714,0.0,
+secondary 2 (descriptive),PTK7,malignant vs myeloid,primary set,22,3.989,3.197,4.782,95%,15.88,9.17,27.5,1.561,1.0,1.62,7.03,1.0,0.136,0.136,0.0,
+secondary 2 (descriptive),PTK7,malignant vs osteoclast,primary set,17,4.305,3.502,5.108,95%,19.76,11.33,34.49,1.476,1.0,1.76,6.82,1.0,0.353,0.353,0.0,
+secondary 2 (descriptive),PTK7,malignant vs lymphoid,primary set,13,3.81,2.831,4.789,95%,14.03,7.12,27.65,1.476,1.0,0.94,5.99,1.0,0.308,0.308,0.0,
+secondary 1 (descriptive),KDR,malignant vs stromal fibroblasts,primary set,7,-0.601,-2.405,1.204,95%,0.66,0.19,2.3,1.338,0.429,-3.33,2.0,0.0,0.0,0.0,1.0,not measurable
+secondary 2 (descriptive),KDR,malignant vs mural,primary set,8,-2.349,-4.516,-0.183,95%,0.2,0.04,0.88,1.731,0.25,-7.78,1.64,0.0,0.125,0.0,0.875,
+secondary 2 (descriptive),KDR,malignant vs endothelial,primary set,21,-8.428,-9.13,-7.726,95%,0.0,0.0,0.0,1.291,0.0,-11.63,-5.59,0.048,1.0,0.048,0.0,
+secondary 2 (descriptive),KDR,malignant vs myeloid,primary set,15,-1.044,-1.629,-0.46,95%,0.48,0.32,0.73,0.643,0.2,-2.53,1.63,0.067,0.467,0.067,0.533,
+secondary 2 (descriptive),KDR,malignant vs osteoclast,primary set,12,-0.233,-1.452,0.986,95%,0.85,0.37,1.98,1.413,0.417,-3.38,3.24,0.083,0.333,0.0,0.583,
+secondary 2 (descriptive),KDR,malignant vs lymphoid,primary set,8,-1.109,-2.757,0.539,95%,0.46,0.15,1.45,1.531,0.375,-3.62,1.71,0.0,0.25,0.0,0.75,
+secondary 1 (descriptive),PDGFRA,malignant vs stromal fibroblasts,primary set,10,-1.659,-3.225,-0.093,95%,0.32,0.11,0.94,1.94,0.2,-4.85,2.03,0.8,0.9,0.7,0.0,mainly stromal fibroblasts
+secondary 2 (descriptive),PDGFRA,malignant vs mural,primary set,11,1.006,-0.49,2.503,95%,2.01,0.71,5.67,1.82,0.636,-1.84,4.47,0.909,0.364,0.364,0.091,
+secondary 2 (descriptive),PDGFRA,malignant vs endothelial,primary set,21,3.266,2.284,4.248,95%,9.62,4.87,19.0,1.76,0.905,-0.17,7.6,0.905,0.143,0.143,0.095,
+secondary 2 (descriptive),PDGFRA,malignant vs myeloid,primary set,22,4.027,2.938,5.115,95%,16.3,7.66,34.65,1.883,1.0,0.3,9.22,0.909,0.091,0.045,0.045,
+secondary 2 (descriptive),PDGFRA,malignant vs osteoclast,primary set,17,4.164,2.942,5.386,95%,17.93,7.69,41.82,2.018,0.941,-2.67,7.76,0.941,0.529,0.471,0.0,
+secondary 2 (descriptive),PDGFRA,malignant vs lymphoid,primary set,13,4.34,2.52,6.161,95%,20.26,5.74,71.54,2.556,0.923,-0.06,9.35,0.846,0.0,0.0,0.154,
+secondary 1 (descriptive),PDGFRB,malignant vs stromal fibroblasts,primary set,10,-2.742,-4.567,-0.917,95%,0.15,0.04,0.53,2.04,0.0,-7.69,-0.05,0.4,1.0,0.4,0.0,mainly stromal fibroblasts
+secondary 2 (descriptive),PDGFRB,malignant vs mural,primary set,11,-4.38,-5.475,-3.285,95%,0.05,0.02,0.1,1.606,0.0,-6.42,-2.22,0.364,1.0,0.364,0.0,
+secondary 2 (descriptive),PDGFRB,malignant vs endothelial,primary set,21,0.914,-0.372,2.199,95%,1.88,0.77,4.59,2.391,0.81,-6.35,7.81,0.667,0.381,0.286,0.238,
+secondary 2 (descriptive),PDGFRB,malignant vs myeloid,primary set,21,2.59,1.338,3.842,95%,6.02,2.53,14.34,2.21,0.762,-2.11,7.1,0.619,0.286,0.143,0.238,
+secondary 2 (descriptive),PDGFRB,malignant vs osteoclast,primary set,15,4.638,2.945,6.331,95%,24.9,7.7,80.51,2.388,0.933,-2.58,9.21,0.733,0.133,0.133,0.267,
+secondary 2 (descriptive),PDGFRB,malignant vs lymphoid,primary set,13,2.512,0.158,4.865,95%,5.7,1.12,29.15,3.816,0.692,-3.02,8.22,0.692,0.462,0.308,0.154,
+secondary 1 (descriptive),KIT,malignant vs stromal fibroblasts,primary set,5,0.524,-1.994,3.042,95%,1.44,0.25,8.24,1.399,0.6,-1.13,4.74,0.6,0.2,0.0,0.2,not measurable
+secondary 2 (descriptive),KIT,malignant vs mural,primary set,6,-0.732,-2.302,0.837,95%,0.6,0.2,1.79,0.925,0.5,-2.65,1.11,0.833,0.167,0.167,0.167,
+secondary 2 (descriptive),KIT,malignant vs endothelial,primary set,17,-4.231,-5.138,-3.324,95%,0.05,0.03,0.1,1.3,0.0,-8.71,-1.83,0.471,1.0,0.471,0.0,
+secondary 2 (descriptive),KIT,malignant vs myeloid,primary set,10,-0.428,-2.47,1.614,95%,0.74,0.18,3.06,2.52,0.5,-6.94,3.07,0.7,0.6,0.4,0.1,
+secondary 2 (descriptive),KIT,malignant vs osteoclast,primary set,7,1.949,-0.281,4.178,95%,3.86,0.82,18.1,1.587,0.714,-2.05,5.03,0.857,0.143,0.143,0.143,
+secondary 2 (descriptive),KIT,malignant vs lymphoid,primary set,9,-2.627,-4.903,-0.351,95%,0.16,0.03,0.78,2.352,0.333,-8.86,0.85,0.556,0.667,0.333,0.111,
+secondary 1 (descriptive),VEGFA,malignant vs stromal fibroblasts,primary set,10,0.478,-0.414,1.369,95%,1.39,0.75,2.58,1.192,0.7,-2.23,2.51,0.9,0.6,0.5,0.0,undetermined
+secondary 2 (descriptive),VEGFA,malignant vs mural,primary set,11,0.994,0.027,1.961,95%,1.99,1.02,3.89,1.405,0.818,-0.59,2.82,0.909,0.091,0.091,0.091,
+secondary 2 (descriptive),VEGFA,malignant vs endothelial,primary set,21,3.006,2.289,3.724,95%,8.03,4.89,13.21,1.342,1.0,0.7,6.12,0.952,0.048,0.048,0.048,
+secondary 2 (descriptive),VEGFA,malignant vs myeloid,primary set,22,-0.023,-0.699,0.653,95%,0.98,0.62,1.57,1.255,0.455,-2.55,2.93,0.955,0.909,0.864,0.0,
+secondary 2 (descriptive),VEGFA,malignant vs osteoclast,primary set,17,0.696,0.142,1.251,95%,1.62,1.1,2.38,1.054,0.647,-1.1,2.56,0.941,0.941,0.882,0.0,
+secondary 2 (descriptive),VEGFA,malignant vs lymphoid,primary set,13,3.017,2.075,3.958,95%,8.09,4.21,15.54,1.419,1.0,1.21,5.82,1.0,0.308,0.308,0.0,
+secondary 1 (descriptive),MET,malignant vs stromal fibroblasts,primary set,8,1.709,-0.225,3.643,95%,3.27,0.86,12.49,2.126,0.875,-0.84,3.84,0.875,0.125,0.125,0.125,undetermined
+secondary 2 (descriptive),MET,malignant vs mural,primary set,9,1.199,-0.596,2.995,95%,2.3,0.66,7.97,2.013,0.667,-1.08,3.98,0.778,0.111,0.111,0.222,
+secondary 2 (descriptive),MET,malignant vs endothelial,primary set,19,-3.0,-4.066,-1.934,95%,0.13,0.06,0.26,1.903,0.053,-7.02,0.87,0.579,0.947,0.526,0.0,
+secondary 2 (descriptive),MET,malignant vs myeloid,primary set,16,2.258,1.445,3.071,95%,4.78,2.72,8.4,1.168,0.875,-0.69,5.67,0.75,0.438,0.312,0.125,
+secondary 2 (descriptive),MET,malignant vs osteoclast,primary set,16,-0.661,-1.817,0.494,95%,0.63,0.28,1.41,1.946,0.438,-4.24,2.97,0.562,0.875,0.438,0.0,
+secondary 2 (descriptive),MET,malignant vs lymphoid,primary set,11,2.335,0.885,3.784,95%,5.04,1.85,13.78,1.588,0.727,-0.55,5.98,0.727,0.091,0.091,0.273,
+secondary 1 (descriptive),CXCR4,malignant vs stromal fibroblasts,primary set,9,-0.209,-0.918,0.5,95%,0.87,0.53,1.41,0.659,0.111,-0.87,2.16,0.111,0.0,0.0,0.889,not above background in malignant cells or fibroblasts
+secondary 2 (descriptive),CXCR4,malignant vs mural,primary set,10,-1.318,-2.138,-0.499,95%,0.4,0.23,0.71,1.031,0.1,-2.96,0.73,0.1,0.1,0.0,0.8,
+secondary 2 (descriptive),CXCR4,malignant vs endothelial,primary set,20,-4.323,-5.137,-3.508,95%,0.05,0.03,0.09,1.631,0.0,-6.61,-1.09,0.0,0.85,0.0,0.15,
+secondary 2 (descriptive),CXCR4,malignant vs myeloid,primary set,22,-5.134,-5.644,-4.624,95%,0.03,0.02,0.04,1.021,0.0,-8.8,-2.92,0.045,1.0,0.045,0.0,
+secondary 2 (descriptive),CXCR4,malignant vs osteoclast,primary set,17,-2.052,-2.629,-1.475,95%,0.24,0.16,0.36,0.895,0.0,-4.91,-0.64,0.0,0.941,0.0,0.059,
+secondary 2 (descriptive),CXCR4,malignant vs lymphoid,primary set,13,-7.038,-7.821,-6.256,95%,0.01,0.0,0.01,1.158,0.0,-9.34,-4.74,0.0,1.0,0.0,0.0,
+secondary 1 (descriptive),IL1A,malignant vs stromal fibroblasts,primary set,4,-1.104,-4.184,1.977,95%,0.47,0.06,3.94,0.999,0.25,-3.05,2.43,0.0,0.0,0.0,1.0,not measurable
+secondary 2 (descriptive),IL1A,malignant vs mural,primary set,4,-0.834,-4.712,3.043,95%,0.56,0.04,8.24,1.692,0.25,-3.83,2.81,0.0,0.0,0.0,1.0,
+secondary 2 (descriptive),IL1A,malignant vs endothelial,primary set,6,0.562,-0.906,2.03,95%,1.48,0.53,4.08,0.0,0.833,-1.58,4.2,0.0,0.0,0.0,1.0,
+secondary 2 (descriptive),IL1A,malignant vs myeloid,primary set,14,-5.789,-6.679,-4.899,95%,0.02,0.01,0.03,1.083,0.0,-7.94,-2.78,0.0,1.0,0.0,0.0,
+secondary 2 (descriptive),IL1A,malignant vs osteoclast,primary set,8,-1.113,-2.288,0.061,95%,0.46,0.2,1.04,0.945,0.125,-3.88,0.86,0.0,0.75,0.0,0.25,
+secondary 2 (descriptive),IL1A,malignant vs lymphoid,primary set,6,-0.355,-1.118,0.407,95%,0.78,0.46,1.33,0.0,0.167,-3.01,0.58,0.0,0.167,0.0,0.833,
+secondary 1 (descriptive),IL1B,malignant vs stromal fibroblasts,primary set,8,-0.978,-2.423,0.467,95%,0.51,0.19,1.38,1.405,0.25,-3.69,1.14,0.125,0.125,0.0,0.75,not above background in malignant cells or fibroblasts
+secondary 2 (descriptive),IL1B,malignant vs mural,primary set,9,-0.663,-1.231,-0.095,95%,0.63,0.43,0.94,0.109,0.222,-2.43,1.93,0.0,0.0,0.0,1.0,
+secondary 2 (descriptive),IL1B,malignant vs endothelial,primary set,16,-0.271,-1.15,0.609,95%,0.83,0.45,1.52,1.3,0.438,-3.62,2.46,0.062,0.0,0.0,0.938,
+secondary 2 (descriptive),IL1B,malignant vs myeloid,primary set,22,-6.703,-7.323,-6.083,95%,0.01,0.01,0.01,1.15,0.0,-8.69,-2.77,0.045,1.0,0.045,0.0,
+secondary 2 (descriptive),IL1B,malignant vs osteoclast,primary set,15,-1.11,-2.269,0.049,95%,0.46,0.21,1.03,1.586,0.333,-6.44,1.94,0.0,0.667,0.0,0.333,
+secondary 2 (descriptive),IL1B,malignant vs lymphoid,primary set,12,-0.987,-1.792,-0.181,95%,0.5,0.29,0.88,0.908,0.167,-3.68,0.6,0.083,0.333,0.0,0.583,
+secondary 1 (descriptive),IL6,malignant vs stromal fibroblasts,primary set,10,-4.515,-6.23,-2.799,95%,0.04,0.01,0.14,1.795,0.0,-7.8,-1.18,0.2,0.8,0.2,0.2,mainly stromal fibroblasts
+secondary 2 (descriptive),IL6,malignant vs mural,primary set,8,-3.903,-6.086,-1.721,95%,0.07,0.01,0.3,2.104,0.125,-6.19,0.86,0.25,0.75,0.125,0.125,
+secondary 2 (descriptive),IL6,malignant vs endothelial,primary set,15,-3.253,-4.584,-1.921,95%,0.1,0.04,0.26,2.002,0.133,-7.62,1.95,0.267,0.667,0.2,0.267,
+secondary 2 (descriptive),IL6,malignant vs myeloid,primary set,16,-3.752,-4.959,-2.545,95%,0.07,0.03,0.17,2.086,0.062,-6.77,0.98,0.25,0.938,0.188,0.0,
+secondary 2 (descriptive),IL6,malignant vs osteoclast,primary set,9,0.517,-0.909,1.944,95%,1.43,0.53,3.85,1.404,0.556,-1.89,2.9,0.333,0.444,0.111,0.333,
+secondary 2 (descriptive),IL6,malignant vs lymphoid,primary set,11,-1.952,-3.489,-0.415,95%,0.26,0.09,0.75,1.811,0.182,-6.28,2.24,0.273,0.455,0.182,0.455,
+secondary 1 (descriptive),CXCL8,malignant vs stromal fibroblasts,primary set,8,-0.398,-1.395,0.598,95%,0.76,0.38,1.51,0.794,0.375,-1.6,4.84,0.125,0.0,0.0,0.875,not above background in malignant cells or fibroblasts
+secondary 2 (descriptive),CXCL8,malignant vs mural,primary set,9,-0.171,-1.141,0.8,95%,0.89,0.45,1.74,0.905,0.444,-2.68,2.15,0.111,0.0,0.0,0.889,
+secondary 2 (descriptive),CXCL8,malignant vs endothelial,primary set,17,-0.374,-1.005,0.257,95%,0.77,0.5,1.2,0.945,0.235,-2.58,3.25,0.118,0.176,0.0,0.706,
+secondary 2 (descriptive),CXCL8,malignant vs myeloid,primary set,22,-5.73,-6.466,-4.995,95%,0.02,0.01,0.03,1.069,0.0,-10.44,-1.29,0.091,1.0,0.091,0.0,
+secondary 2 (descriptive),CXCL8,malignant vs osteoclast,primary set,16,-1.6,-2.829,-0.37,95%,0.33,0.14,0.77,1.621,0.188,-7.42,2.58,0.062,0.875,0.062,0.125,
+secondary 2 (descriptive),CXCL8,malignant vs lymphoid,primary set,12,-0.477,-1.466,0.513,95%,0.72,0.36,1.43,1.087,0.5,-3.67,1.27,0.167,0.5,0.083,0.417,
+secondary 1 (descriptive),DKK1,malignant vs stromal fibroblasts,primary set,9,3.175,1.557,4.792,95%,9.03,2.94,27.7,1.9,1.0,0.67,5.72,1.0,0.222,0.222,0.0,mainly tumour cells
+secondary 2 (descriptive),DKK1,malignant vs mural,primary set,9,2.283,0.539,4.028,95%,4.87,1.45,16.32,1.964,0.889,-1.35,6.19,1.0,0.0,0.0,0.0,
+secondary 2 (descriptive),DKK1,malignant vs endothelial,primary set,17,3.189,2.339,4.039,95%,9.12,5.06,16.44,0.909,0.941,-1.31,6.2,1.0,0.059,0.059,0.0,
+secondary 2 (descriptive),DKK1,malignant vs myeloid,primary set,18,4.505,3.438,5.573,95%,22.71,10.83,47.59,1.166,0.944,-0.61,9.68,1.0,0.0,0.0,0.0,
+secondary 2 (descriptive),DKK1,malignant vs osteoclast,primary set,15,5.019,3.766,6.271,95%,32.42,13.6,77.24,1.066,0.933,-0.43,9.12,1.0,0.067,0.067,0.0,
+secondary 2 (descriptive),DKK1,malignant vs lymphoid,primary set,12,3.637,2.639,4.635,95%,12.44,6.23,24.85,1.111,1.0,2.07,7.9,1.0,0.0,0.0,0.0,
+secondary 1 (descriptive),PTK2,malignant vs stromal fibroblasts,primary set,10,0.482,0.068,0.896,95%,1.4,1.05,1.86,0.39,0.9,-0.45,2.53,1.0,0.7,0.7,0.0,undetermined
+secondary 2 (descriptive),PTK2,malignant vs mural,primary set,11,-1.028,-1.6,-0.456,95%,0.49,0.33,0.73,0.825,0.182,-1.91,0.29,1.0,0.818,0.818,0.0,
+secondary 2 (descriptive),PTK2,malignant vs endothelial,primary set,21,-1.299,-1.591,-1.007,95%,0.41,0.33,0.5,0.523,0.048,-2.56,1.92,1.0,0.952,0.952,0.0,
+secondary 2 (descriptive),PTK2,malignant vs myeloid,primary set,22,1.778,1.455,2.102,95%,3.43,2.74,4.29,0.655,1.0,0.75,3.46,1.0,0.773,0.773,0.0,
+secondary 2 (descriptive),PTK2,malignant vs osteoclast,primary set,17,3.341,2.911,3.771,95%,10.13,7.52,13.66,0.694,1.0,1.54,4.7,1.0,0.471,0.471,0.0,
+secondary 2 (descriptive),PTK2,malignant vs lymphoid,primary set,13,2.748,1.695,3.802,95%,6.72,3.24,13.95,1.496,1.0,0.08,6.02,1.0,0.615,0.615,0.0,
+secondary 9 (sensitivity),LRRC15,never-used patients only,,5,-1.762,-3.97,0.447,97.5%,0.29,0.06,1.36,1.051,0.2,-3.44,0.39,1.0,1.0,1.0,0.0,
+secondary 9 (sensitivity),LRRC15,"all lesions, lung metastases included",,13,-0.36,-1.901,1.181,97.5%,0.78,0.27,2.27,1.466,0.462,-3.44,3.46,0.923,0.615,0.615,0.077,undetermined
+secondary 9 (sensitivity),LRRC15,primary tumours only,,8,-0.959,-2.742,0.824,97.5%,0.51,0.15,1.77,1.063,0.25,-2.56,2.09,0.875,0.75,0.75,0.125,undetermined
+secondary 9 (sensitivity),LRRC15,method A calls alone,,10,-1.03,-2.557,0.498,97.5%,0.49,0.17,1.41,1.214,0.3,-3.4,2.0,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),LRRC15,method B calls alone,,11,-1.116,-2.572,0.34,97.5%,0.46,0.17,1.27,1.246,0.273,-3.45,2.13,1.0,0.818,0.818,0.0,undetermined
+secondary 9 (sensitivity),LRRC15,fibroblasts and mural cells pooled,,14,-0.353,-1.957,1.251,97.5%,0.78,0.26,2.38,1.513,0.429,-3.44,4.24,0.929,0.571,0.571,0.071,undetermined
+secondary 9 (sensitivity),LRRC15,fibroblasts with muscle-class cells added back,,10,-1.053,-2.591,0.484,97.5%,0.48,0.17,1.4,1.201,0.3,-3.38,2.09,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),LRRC15,ambient-corrected L,,10,-1.305,-3.288,0.677,97.5%,0.4,0.1,1.6,1.364,0.3,-3.95,5.36,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),LRRC15,leaving out GSE152048,,6,-1.381,-3.691,0.93,97.5%,0.38,0.08,1.91,1.221,0.167,-3.44,1.86,0.833,0.833,0.833,0.167,
+secondary 9 (sensitivity),LRRC15,leaving out GSE162454,,7,-0.626,-3.015,1.763,97.5%,0.65,0.12,3.39,1.759,0.429,-3.44,2.09,0.857,0.714,0.714,0.143,
+secondary 9 (sensitivity),LRRC15,leaving out GSE299023,,10,-1.064,-2.621,0.493,97.5%,0.48,0.16,1.41,1.168,0.3,-3.44,2.09,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),LRRC15,leaving out GSE318840,,7,-1.216,-3.005,0.574,97.5%,0.43,0.12,1.49,0.913,0.286,-2.56,2.09,1.0,0.857,0.857,0.0,
+secondary 9 (sensitivity),LRRC15,leaving out patients with fewer than two reference classes,,9,-1.244,-2.95,0.461,97.5%,0.42,0.13,1.38,1.076,0.222,-3.44,2.09,0.889,0.778,0.778,0.111,undetermined
+secondary 9 (sensitivity),LRRC15,without the 10-read minimum,,10,-1.064,-2.621,0.493,97.5%,0.48,0.16,1.41,1.168,0.3,-3.44,2.09,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),LRRC15,L re-centred on the patient's median over the 11 C5 genes,,10,-1.319,-3.078,0.441,97.5%,0.4,0.12,1.36,1.398,0.3,-3.76,2.1,0.9,0.8,0.8,0.1,undetermined
+secondary 9 (sensitivity),CD276,never-used patients only,,5,-0.721,-3.012,1.569,97.5%,0.61,0.12,2.97,1.461,0.4,-2.76,0.23,1.0,1.0,1.0,0.0,
+secondary 9 (sensitivity),CD276,"all lesions, lung metastases included",,13,-0.377,-1.202,0.447,97.5%,0.77,0.43,1.36,1.137,0.385,-2.76,1.69,0.923,0.846,0.769,0.0,undetermined
+secondary 9 (sensitivity),CD276,primary tumours only,,8,-0.377,-1.146,0.391,97.5%,0.77,0.45,1.31,0.708,0.25,-1.26,1.03,0.875,0.875,0.75,0.0,undetermined
+secondary 9 (sensitivity),CD276,method A calls alone,,10,-0.547,-1.515,0.42,97.5%,0.68,0.35,1.34,1.12,0.3,-2.69,1.02,0.9,0.9,0.8,0.0,undetermined
+secondary 9 (sensitivity),CD276,method B calls alone,,11,-0.739,-1.682,0.205,97.5%,0.6,0.31,1.15,1.167,0.273,-2.76,0.94,1.0,0.909,0.909,0.0,undetermined
+secondary 9 (sensitivity),CD276,fibroblasts and mural cells pooled,,14,-0.947,-1.716,-0.178,97.5%,0.52,0.3,0.88,1.122,0.214,-2.78,0.33,0.857,0.857,0.714,0.0,undetermined
+secondary 9 (sensitivity),CD276,fibroblasts with muscle-class cells added back,,10,-0.545,-1.501,0.412,97.5%,0.69,0.35,1.33,1.105,0.4,-2.76,1.03,0.9,0.9,0.8,0.0,undetermined
+secondary 9 (sensitivity),CD276,ambient-corrected L,,10,-0.652,-2.0,0.697,97.5%,0.64,0.25,1.62,1.162,0.2,-2.85,6.41,0.9,0.9,0.8,0.0,undetermined
+secondary 9 (sensitivity),CD276,leaving out GSE152048,,6,-0.336,-1.108,0.436,97.5%,0.79,0.46,1.35,0.579,0.333,-1.03,0.23,0.833,1.0,0.833,0.0,
+secondary 9 (sensitivity),CD276,leaving out GSE162454,,7,-0.664,-2.038,0.71,97.5%,0.63,0.24,1.64,1.199,0.286,-2.76,1.03,0.857,0.857,0.714,0.0,
+secondary 9 (sensitivity),CD276,leaving out GSE299023,,10,-0.56,-1.552,0.432,97.5%,0.68,0.34,1.35,1.149,0.3,-2.76,1.03,0.9,0.9,0.8,0.0,undetermined
+secondary 9 (sensitivity),CD276,leaving out GSE318840,,7,-0.651,-2.062,0.76,97.5%,0.64,0.24,1.69,1.236,0.286,-2.76,1.03,1.0,0.857,0.857,0.0,
+secondary 9 (sensitivity),CD276,leaving out patients with fewer than two reference classes,,9,-0.318,-0.997,0.36,97.5%,0.8,0.5,1.28,0.707,0.333,-1.26,1.03,0.889,0.889,0.778,0.0,both
+secondary 9 (sensitivity),CD276,without the 10-read minimum,,10,-0.56,-1.552,0.432,97.5%,0.68,0.34,1.35,1.149,0.3,-2.76,1.03,0.9,0.9,0.8,0.0,undetermined
+secondary 9 (sensitivity),CD276,L re-centred on the patient's median over the 11 C5 genes,,10,-0.838,-1.687,0.011,97.5%,0.56,0.31,1.01,0.892,0.1,-2.43,1.04,0.9,0.9,0.8,0.0,undetermined

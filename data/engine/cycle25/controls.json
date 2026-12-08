@@ -1,0 +1,316 @@
+{
+ "pin": {
+  "pin_sha256": "209e5219013b64ae2f52ec9aca2278e056f33de160fae8ffe45b371250653f3e",
+  "expected": "209e5219013b64ae2f52ec9aca2278e056f33de160fae8ffe45b371250653f3e",
+  "reproduced": true,
+  "seconds": 508
+ },
+ "order_note": "Written before any panel gene was read by cell type.",
+ "C1": {
+  "libraries": 38,
+  "passing": 31,
+  "not_passing_by_reason": {
+   "held-out share above 10%": 1,
+   "fewer than 500 cells pass quality control": 2,
+   "fewer than 200 baseline reference cells, or fewer than 50 query cells": 4
+  },
+  "agreement_passing": {
+   "n": 31,
+   "median": 0.9991,
+   "min": 0.8816,
+   "max": 1.0
+  },
+  "heldout_called_malignant_passing": {
+   "n": 31,
+   "median": 0.0046,
+   "min": 0.0,
+   "max": 0.0679
+  }
+ },
+ "C2": {
+  "median_heldout_called_malignant": 0.0046,
+  "limit": 0.02,
+  "passes": true
+ },
+ "C3": {
+  "libraries": 30,
+  "G_positive": 27,
+  "G": {
+   "n": 30,
+   "median": 0.134,
+   "min": -0.028,
+   "max": 0.285
+  },
+  "passes": true,
+  "G_fibroblast": {
+   "n": 14,
+   "median": -0.017,
+   "min": -0.039,
+   "max": 0.031
+  }
+ },
+ "C3b": {
+  "libraries_primary_set": 10,
+  "b_at_most_0_25": 10,
+  "b_primary_set": {
+   "n": 10,
+   "median": -0.03,
+   "min": -0.095,
+   "max": 0.113
+  },
+  "b_lung": {
+   "n": 3,
+   "median": -0.03,
+   "min": -0.115,
+   "max": 0.102
+  },
+  "passes": true
+ },
+ "C4": {
+  "PTPRC": {
+   "evaluable": 22,
+   "holds": 22,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 22,
+    "median": 0.023,
+    "min": 0.0,
+    "max": 0.0933
+   },
+   "passes": true,
+   "lung": {
+    "n": 6,
+    "median": 0.02,
+    "min": 0.0,
+    "max": 0.0896
+   }
+  },
+  "PTPRC_fibroblast": {
+   "evaluable": 12,
+   "above_0_10": 0,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 12,
+    "median": 0.0212,
+    "min": 0.0094,
+    "max": 0.0524
+   }
+  },
+  "PTPRC_mural": {
+   "evaluable": 14,
+   "above_0_10": 0,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 14,
+    "median": 0.0312,
+    "min": 0.0,
+    "max": 0.0906
+   }
+  },
+  "PECAM1": {
+   "evaluable": 21,
+   "holds": 21,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 21,
+    "median": 0.006,
+    "min": 0.0,
+    "max": 0.0455
+   },
+   "passes": true,
+   "lung": {
+    "n": 7,
+    "median": 0.0117,
+    "min": 0.0021,
+    "max": 0.0311
+   }
+  },
+  "PECAM1_fibroblast": {
+   "evaluable": 12,
+   "above_0_10": 1,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 12,
+    "median": 0.0114,
+    "min": 0.0031,
+    "max": 0.1563
+   }
+  },
+  "PECAM1_mural": {
+   "evaluable": 13,
+   "above_0_10": 0,
+   "above_0_25": 0,
+   "ratio": {
+    "n": 13,
+    "median": 0.016,
+    "min": 0.0022,
+    "max": 0.0395
+   }
+  },
+  "passes": true,
+  "excluded_all_analyses": {
+   "primary_set": 0,
+   "lung": 0
+  },
+  "excluded_from_fibroblast_analyses": 0,
+  "excluded_from_mural_analyses": 0,
+  "col1a1_immune_over_malignant": {
+   "n": 28,
+   "median": 0.0792,
+   "min": 0.0017,
+   "max": 0.8182
+  }
+ },
+ "C6": {
+  "patients": 10,
+  "evaluable": 10,
+  "holds": 10,
+  "passes": true,
+  "genes": {
+   "n": 10,
+   "median": 9757.0,
+   "min": 1965.0,
+   "max": 13102.0
+  },
+  "p1": {
+   "n": 10,
+   "median": -3.93,
+   "min": -5.47,
+   "max": -2.51
+  },
+  "p50": {
+   "n": 10,
+   "median": 0.2,
+   "min": -0.13,
+   "max": 0.44
+  },
+  "p99": {
+   "n": 10,
+   "median": 4.6,
+   "min": 2.75,
+   "max": 5.45
+  }
+ },
+ "C5": {
+  "genes": {
+   "C1orf43": {
+    "k": 10,
+    "mean": 1.291,
+    "lo": 0.743,
+    "hi": 1.8389
+   },
+   "CHMP2A": {
+    "k": 10,
+    "mean": -0.4116,
+    "lo": -0.9448,
+    "hi": 0.1216
+   },
+   "EMC7": {
+    "k": 10,
+    "mean": -0.2997,
+    "lo": -0.8778,
+    "hi": 0.2784
+   },
+   "GPI": {
+    "k": 10,
+    "mean": -0.3077,
+    "lo": -1.3288,
+    "hi": 0.7134
+   },
+   "PSMB2": {
+    "k": 10,
+    "mean": 0.8589,
+    "lo": 0.4164,
+    "hi": 1.3015
+   },
+   "PSMB4": {
+    "k": 10,
+    "mean": 1.152,
+    "lo": 0.6614,
+    "hi": 1.6426
+   },
+   "RAB7A": {
+    "k": 10,
+    "mean": -0.0105,
+    "lo": -0.6267,
+    "hi": 0.6057
+   },
+   "REEP5": {
+    "k": 10,
+    "mean": -0.2273,
+    "lo": -0.8835,
+    "hi": 0.4289
+   },
+   "SNRPD3": {
+    "k": 8,
+    "mean": 0.7134,
+    "lo": 0.1351,
+    "hi": 1.2918
+   },
+   "VCP": {
+    "k": 10,
+    "mean": -0.2361,
+    "lo": -0.8941,
+    "hi": 0.4219
+   },
+   "VPS29": {
+    "k": 10,
+    "mean": -0.0157,
+    "lo": -0.6457,
+    "hi": 0.6143
+   }
+  },
+  "within_1": 9,
+  "median": -0.0157,
+  "passes": true
+ },
+ "C7": {
+  "k": 10,
+  "mean": 1.0077,
+  "lo": -0.9398,
+  "hi": 2.9553,
+  "tau": 2.1425,
+  "share_positive": 0.8,
+  "floor_malignant": 0.9,
+  "floor_fibroblast": 0.6,
+  "cls": "undetermined",
+  "passes": false
+ },
+ "patients": {
+  "total": 36,
+  "with_passing_library": 30,
+  "primary_set": 27,
+  "primary_set_passing_qc": 22,
+  "primary_set_with_both_compartments": 10,
+  "lung_with_both_compartments": 3,
+  "both_by_cohort": {
+   "GSE152048": 4,
+   "GSE162454": 3,
+   "GSE318840": 3
+  },
+  "both_by_lesion": {
+   "primary": 8,
+   "recurrence": 2
+  },
+  "both_by_chemo": {
+   "in the record, timing not stated": 1,
+   "no": 4,
+   "yes": 5
+  },
+  "both_never_used": 5,
+  "qc_by_chemo": {
+   "in the record, timing not stated": 1,
+   "no": 12,
+   "yes": 9
+  }
+ },
+ "uninformative": {
+  "declared": false,
+  "reasons": []
+ },
+ "caps": {
+  "C5_failed_caps_H1_H2": false,
+  "C6_failed_no_both": false,
+  "C7_failed_both_is_inconclusive": true
+ }
+}

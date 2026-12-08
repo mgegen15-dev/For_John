@@ -1,0 +1,169 @@
+{
+ "preregistration": "research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md",
+ "preregistration_commit": "4167efc",
+ "numpy": "2.5.3",
+ "pandas": "2.3.3",
+ "scipy": "1.18.1",
+ "exposed_all_depmap": {
+  "PDGFRA": 24,
+  "KIT": 17,
+  "either": 29,
+  "amplified_regardless_of_rna": 36,
+  "known_lesion_lines": 31
+ },
+ "filter_pass_counts": {
+  "HTS002": 898,
+  "MTS010": 140
+ },
+ "set_S_by_rule": [
+  "cp-673451",
+  "crenolanib",
+  "gtp-14564",
+  "imatinib",
+  "pexidartinib",
+  "quizartinib"
+ ],
+ "gate": {
+  "G1": false,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "passes": true
+ },
+ "verdict_panel": {
+  "lines": 473,
+  "units": 466,
+  "exposed": 9,
+  "lineages": 22
+ },
+ "detection_rates_prism": {
+  "G1": 0.093,
+  "G2": 0.305,
+  "G3": 0.624,
+  "G4": 0.998,
+  "median": 0.4645
+ },
+ "rnai_gate": {
+  "ERBB2": true,
+  "MET": true,
+  "EGFR": true,
+  "MDM2": true,
+  "passes": true
+ },
+ "h2_panel": {
+  "lines": 641,
+  "units": 628,
+  "exposed": 9
+ },
+ "detection_rates_rnai": {
+  "ERBB2": 0.999,
+  "MET": 0.513,
+  "EGFR": 0.477,
+  "MDM2": 0.552,
+  "median": 0.5325
+ },
+ "rule_built_sets": {
+  "MET": [
+   "alectinib",
+   "cabozantinib",
+   "crizotinib",
+   "foretinib",
+   "inc-280",
+   "ly2801653",
+   "mgcd-265",
+   "pf-04217903",
+   "pha-665752",
+   "tivantinib"
+  ],
+  "ERBB2": [
+   "aee788",
+   "afatinib",
+   "arry-334543",
+   "av-412",
+   "azd8931",
+   "bibx-1382",
+   "bms-690514",
+   "canertinib",
+   "cp-724714",
+   "dacomitinib",
+   "ferb-033",
+   "gw-583340",
+   "lapatinib",
+   "mubritinib",
+   "neratinib",
+   "pd-168393",
+   "tak-285",
+   "wz-4002"
+  ],
+  "BRAF": [
+   "az-628",
+   "cep-32496",
+   "dabrafenib",
+   "gdc-0879",
+   "lgx818",
+   "plx-4720",
+   "raf265",
+   "sb-590885",
+   "tak-632",
+   "vemurafenib"
+  ]
+ },
+ "like_for_like": {
+  "same-level G1": {
+   "exposed": 14,
+   "rate": 0.0
+  },
+  "same-level G2": {
+   "exposed": 8,
+   "read_once": true
+  },
+  "same-level RNAi ERBB2": {
+   "exposed": 8,
+   "read_once": true
+  },
+  "same-level RNAi MET": {
+   "exposed": 17,
+   "rate": 0.003
+  },
+  "same-level RNAi EGFR": {
+   "exposed": 37,
+   "rate": 0.219
+  },
+  "same-level RNAi MDM2": {
+   "exposed": 10,
+   "rate": 1.0
+  },
+  "rule-built MET": {
+   "exposed": 20,
+   "units": 470,
+   "compounds": 10,
+   "rate": 0.281,
+   "full_detected": true
+  },
+  "rule-built ERBB2": {
+   "exposed": 21,
+   "units": 468,
+   "compounds": 18,
+   "rate": 0.418,
+   "full_detected": true
+  },
+  "rule-built BRAF": {
+   "exposed": 41,
+   "units": 461,
+   "compounds": 10,
+   "rate": 0.983,
+   "full_detected": true
+  }
+ },
+ "like_for_like_warnings": {
+  "H1": true,
+  "H2": true,
+  "rnai_cut_down": 3
+ },
+ "uninformative": {
+  "H1_assay_failed": false,
+  "H2_assay_failed": false,
+  "H1_detection_median_below_50": true,
+  "H2_detection_median_below_50": false
+ }
+}

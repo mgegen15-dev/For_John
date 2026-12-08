@@ -1,0 +1,1066 @@
+{
+ "preregistration": "research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md",
+ "preregistration_commit": "4167efc",
+ "numpy": "2.5.3",
+ "pandas": "2.3.3",
+ "scipy": "1.18.1",
+ "exposed_all_depmap": {
+  "PDGFRA": 24,
+  "KIT": 17,
+  "either": 29,
+  "amplified_regardless_of_rna": 36,
+  "known_lesion_lines": 31
+ },
+ "filter_pass_counts": {
+  "HTS002": 898,
+  "MTS010": 140
+ },
+ "set_S_by_rule": [
+  "cp-673451",
+  "crenolanib",
+  "gtp-14564",
+  "imatinib",
+  "pexidartinib",
+  "quizartinib"
+ ],
+ "gate": {
+  "G1": false,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "passes": true
+ },
+ "verdict_panel": {
+  "lines": 473,
+  "units": 466,
+  "exposed": 9,
+  "lineages": 22
+ },
+ "detection_rates_prism": {
+  "G1": 0.093,
+  "G2": 0.305,
+  "G3": 0.624,
+  "G4": 0.998,
+  "median": 0.4645
+ },
+ "rnai_gate": {
+  "ERBB2": true,
+  "MET": true,
+  "EGFR": true,
+  "MDM2": true,
+  "passes": true
+ },
+ "h2_panel": {
+  "lines": 641,
+  "units": 628,
+  "exposed": 9
+ },
+ "detection_rates_rnai": {
+  "ERBB2": 0.999,
+  "MET": 0.513,
+  "EGFR": 0.477,
+  "MDM2": 0.552,
+  "median": 0.5325
+ },
+ "rule_built_sets": {
+  "MET": [
+   "alectinib",
+   "cabozantinib",
+   "crizotinib",
+   "foretinib",
+   "inc-280",
+   "ly2801653",
+   "mgcd-265",
+   "pf-04217903",
+   "pha-665752",
+   "tivantinib"
+  ],
+  "ERBB2": [
+   "aee788",
+   "afatinib",
+   "arry-334543",
+   "av-412",
+   "azd8931",
+   "bibx-1382",
+   "bms-690514",
+   "canertinib",
+   "cp-724714",
+   "dacomitinib",
+   "ferb-033",
+   "gw-583340",
+   "lapatinib",
+   "mubritinib",
+   "neratinib",
+   "pd-168393",
+   "tak-285",
+   "wz-4002"
+  ],
+  "BRAF": [
+   "az-628",
+   "cep-32496",
+   "dabrafenib",
+   "gdc-0879",
+   "lgx818",
+   "plx-4720",
+   "raf265",
+   "sb-590885",
+   "tak-632",
+   "vemurafenib"
+  ]
+ },
+ "like_for_like": {
+  "same-level G1": {
+   "exposed": 14,
+   "rate": 0.0
+  },
+  "same-level G2": {
+   "exposed": 8,
+   "read_once": true
+  },
+  "same-level RNAi ERBB2": {
+   "exposed": 8,
+   "read_once": true
+  },
+  "same-level RNAi MET": {
+   "exposed": 17,
+   "rate": 0.003
+  },
+  "same-level RNAi EGFR": {
+   "exposed": 37,
+   "rate": 0.219
+  },
+  "same-level RNAi MDM2": {
+   "exposed": 10,
+   "rate": 1.0
+  },
+  "rule-built MET": {
+   "exposed": 20,
+   "units": 470,
+   "compounds": 10,
+   "rate": 0.281,
+   "full_detected": true
+  },
+  "rule-built ERBB2": {
+   "exposed": 21,
+   "units": 468,
+   "compounds": 18,
+   "rate": 0.418,
+   "full_detected": true
+  },
+  "rule-built BRAF": {
+   "exposed": 41,
+   "units": 461,
+   "compounds": 10,
+   "rate": 0.983,
+   "full_detected": true
+  }
+ },
+ "like_for_like_warnings": {
+  "H1": true,
+  "H2": true,
+  "rnai_cut_down": 3
+ },
+ "uninformative": {
+  "H1_assay_failed": false,
+  "H2_assay_failed": false,
+  "H1_detection_median_below_50": true,
+  "H2_detection_median_below_50": false
+ },
+ "random_pool": 871,
+ "H1": {
+  "verdict": "Supported",
+  "d": -1.4734532711688968,
+  "lo": -2.13087681380186,
+  "hi": -0.8160297285359338,
+  "p": 1.3291910910850794e-05,
+  "units": 466,
+  "exposed": 9,
+  "cond_a": true,
+  "random_composites_at_or_below": 0,
+  "random_d_percentiles": {
+   "5": -0.8076693477232946,
+   "25": -0.5251304445428391,
+   "50": -0.32551058653063747,
+   "75": -0.1456714022138761,
+   "95": 0.13760509523790876
+  },
+  "cond_b": true,
+  "cond_c": true,
+  "loo_worst_d": -1.2347426278250515,
+  "loo_worst_hi80": -0.776523835055131,
+  "reasons": [],
+  "with_MG63": {
+   "d": -1.680565249331381,
+   "lo": -2.2994498407007726,
+   "hi": -1.0616806579619893,
+   "units": 467,
+   "exposed": 10
+  },
+  "underpowered": true
+ },
+ "negative_amplicons_detected": {
+  "CCNE1": false,
+  "KLF5": false,
+  "NKX2-1": false
+ },
+ "set_S_single": {
+  "imatinib": {
+   "d": -0.7348602597097608,
+   "lo": -1.4442301707702225,
+   "hi": -0.025490348649299128,
+   "percentile": 7.6923076923076925,
+   "exposed": 8,
+   "units": 444
+  },
+  "crenolanib": {
+   "d": -1.0979011027681729,
+   "lo": -1.7619111259242273,
+   "hi": -0.4338910796121187,
+   "percentile": 1.6722408026755853,
+   "exposed": 9,
+   "units": 457
+  },
+  "cp-673451": {
+   "d": -0.9001725796180857,
+   "lo": -1.6069266074206916,
+   "hi": -0.19341855181548004,
+   "percentile": 3.901895206243032,
+   "exposed": 8,
+   "units": 434
+  },
+  "quizartinib": {
+   "d": -1.0596124979314314,
+   "lo": -1.763316831556104,
+   "hi": -0.35590816430675887,
+   "percentile": 1.7837235228539576,
+   "exposed": 8,
+   "units": 444
+  },
+  "gtp-14564": {
+   "d": -0.49357395216814637,
+   "lo": -1.2043474225666446,
+   "hi": 0.21719951823035197,
+   "percentile": 22.965440356744704,
+   "exposed": 8,
+   "units": 424
+  },
+  "pexidartinib": {
+   "d": -1.4943563300655718,
+   "lo": -2.3022634059902995,
+   "hi": -0.6864492541408443,
+   "percentile": 0.0,
+   "exposed": 6,
+   "units": 334
+  }
+ },
+ "H1_robustness": {
+  "raw AUC z-scores (cycle 10's scale)": {
+   "d": -1.493249869818131,
+   "lo": -2.1502838412319254,
+   "hi": -0.8362158984043361,
+   "units": 466,
+   "exposed": 9
+  },
+  "with MG-63": {
+   "d": -1.680565249331381,
+   "lo": -2.2994498407007726,
+   "hi": -1.0616806579619893,
+   "units": 467,
+   "exposed": 10
+  },
+  "without NCI-H1703": {
+   "d": -1.2471011683593158,
+   "lo": -1.9485692317031484,
+   "hi": -0.5456331050154831,
+   "units": 465,
+   "exposed": 8
+  },
+  "only units with PDGFRA or KIT switched on": {
+   "d": -1.3926598859278045,
+   "lo": -2.0578854440374172,
+   "hi": -0.7274343278181914,
+   "units": 171,
+   "exposed": 9
+  },
+  "RNA of at least 3": {
+   "d": -1.3958512242111225,
+   "lo": -2.0956533794832723,
+   "hi": -0.6960490689389722,
+   "units": 466,
+   "exposed": 8
+  },
+  "copy number of at least 1.5": {
+   "d": -0.8865559172666065,
+   "lo": -1.4081764941844679,
+   "hi": -0.36493534034874525,
+   "units": 466,
+   "exposed": 15
+  },
+  "amplified regardless of RNA": {
+   "d": -1.2620023748372207,
+   "lo": -1.8616294958604223,
+   "hi": -0.662375253814019,
+   "units": 469,
+   "exposed": 11
+  },
+  "PDGFRA copy number continuous, per doubling": {
+   "d": -0.4882219230310868,
+   "lo": -0.9073452418142286,
+   "hi": -0.06909860424794502,
+   "units": 93
+  },
+  "target-matched (PDGFRA-exposed; imatinib, crenolanib, CP-673451, quizartinib)": {
+   "d": -1.4299371907257072,
+   "lo": -2.1776405309185742,
+   "hi": -0.6822338505328404,
+   "units": 467,
+   "exposed": 7
+  },
+  "three tightly measured drugs (imatinib, crenolanib, pexidartinib)": {
+   "d": -1.4246454473364762,
+   "lo": -2.0833403276433637,
+   "hi": -0.7659505670295885,
+   "units": 455,
+   "exposed": 9
+  },
+  "no lineage adjustment": {
+   "d": -1.5293022315753837,
+   "lo": -2.176598841591626,
+   "hi": -0.8820056215591413,
+   "units": 466,
+   "exposed": 9
+  },
+  "adjusted for cancer type instead of lineage": {
+   "d": -1.4676538546568396,
+   "lo": -2.130445861243754,
+   "hi": -0.8048618480699253,
+   "units": 466,
+   "exposed": 9
+  },
+  "lung lines left out": {
+   "d": -1.4083163941086436,
+   "lo": -2.299366232234954,
+   "hi": -0.5172665559823331,
+   "units": 374,
+   "exposed": 5
+  },
+  "brain lines left out": {
+   "d": -1.8698389947962009,
+   "lo": -2.6082908727594054,
+   "hi": -1.1313871168329963,
+   "units": 432,
+   "exposed": 7
+  },
+  "permutation p (within lineage, 10,000)": {
+   "two_sided": 9.999000099990002e-05,
+   "one_sided_more_sensitive": 9.999000099990002e-05
+  }
+ },
+ "low_dose_doses": {
+  "imatinib": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00061,
+    0.00244,
+    0.00977,
+    0.03906,
+    0.15625,
+    0.625
+   ]
+  },
+  "crenolanib": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00063,
+    0.00252,
+    0.01006,
+    0.04025,
+    0.16099,
+    0.64394
+   ]
+  },
+  "cp-673451": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00061,
+    0.00244,
+    0.00977,
+    0.03906,
+    0.15625,
+    0.625
+   ]
+  },
+  "quizartinib": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00061,
+    0.00244,
+    0.00977,
+    0.03906,
+    0.15625,
+    0.625
+   ]
+  },
+  "gtp-14564": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00061,
+    0.00244,
+    0.00977,
+    0.03906,
+    0.15625,
+    0.625
+   ]
+  },
+  "pexidartinib": {
+   "ids": 1,
+   "doses": 8,
+   "low6": [
+    0.00061,
+    0.00244,
+    0.00977,
+    0.0391,
+    0.15625,
+    0.62499
+   ]
+  }
+ },
+ "gdsc_exposed_lines": [
+  "Becker",
+  "HuH-7",
+  "HuO9",
+  "MG-63",
+  "NCI-H1693",
+  "NCI-H1703",
+  "NCI-H2085",
+  "NCI-H661",
+  "RO82-W-1",
+  "SBC-5",
+  "SW 1783",
+  "U-251 MG"
+ ],
+ "gdsc_only_exposed_lines": [
+  "HuO9",
+  "NCI-H2085",
+  "RO82-W-1",
+  "SW 1783"
+ ],
+ "secondaries": {
+  "1 set M (osteosarcoma-trial pills)": {
+   "d": -1.5417881261274091,
+   "lo": -2.1981832099885046,
+   "hi": -0.8853930422663134,
+   "p": 4.811401641121125e-06,
+   "p_holm": 2.8868409846726753e-05,
+   "units": 662,
+   "exposed": 9,
+   "significant_after_correction": true
+  },
+  "2 specificity contrast (set S minus fruquintinib)": {
+   "d": -0.629392837512294,
+   "lo": -1.3960080204244993,
+   "hi": 0.1372223453999115,
+   "p": 0.10720393516081003,
+   "p_holm": 0.21440787032162006,
+   "units": 309,
+   "exposed": 7,
+   "significant_after_correction": false
+  },
+  "3 PDGFRA-exposed only": {
+   "d": -1.5852520928628417,
+   "lo": -2.3301626244723335,
+   "hi": -0.8403415612533501,
+   "p": 3.477757772314085e-05,
+   "p_holm": 0.00017388788861570425,
+   "units": 466,
+   "exposed": 7,
+   "significant_after_correction": true
+  },
+  "4 low dose (1 uM and below)": {
+   "d": -1.1712672453179003,
+   "lo": -1.8339692532730623,
+   "hi": -0.508565237362738,
+   "p": 0.0005641225592090632,
+   "p_holm": 0.0022564902368362528,
+   "units": 466,
+   "exposed": 9,
+   "significant_after_correction": true
+  },
+  "5 second laboratory (GDSC set S)": {
+   "d": -0.31422346205397156,
+   "lo": -0.9246295408793246,
+   "hi": 0.2961826167713815,
+   "p": 0.31246244411640356,
+   "p_holm": 0.31246244411640356,
+   "units": 663,
+   "exposed": 11,
+   "significant_after_correction": false
+  },
+  "6 both laboratories, one value per line": {
+   "d": -0.8447416956632225,
+   "lo": -1.399207835124642,
+   "hi": -0.29027555620180306,
+   "p": 0.0028722621334299073,
+   "p_holm": 0.008616786400289723,
+   "units": 791,
+   "exposed": 13,
+   "significant_after_correction": true
+  }
+ },
+ "fruquintinib": {
+  "d": -0.5747695560481766,
+  "lo": -1.3419636027069883,
+  "hi": 0.1924244906106351,
+  "detected": false,
+  "units": 309,
+  "exposed": 7
+ },
+ "set_S_on_specificity_panel": {
+  "d": -1.4189294134891954,
+  "lo": -2.171171898072273,
+  "hi": -0.6666869289061177
+ },
+ "tivozanib": {
+  "d": -0.6026609317395141,
+  "lo": -1.272827101554239,
+  "hi": 0.06750523807521078,
+  "units": 439,
+  "exposed": 9
+ },
+ "with_MG63_secondaries": {
+  "set M": [
+   -1.5126270983080388,
+   -2.134812935041025,
+   -0.8904412615750527,
+   663,
+   10
+  ],
+  "contrast": [
+   -0.7801093793214372,
+   -1.4986220856988932,
+   -0.06159667294398116,
+   310,
+   8
+  ],
+  "GDSC": [
+   -0.1445276954551059,
+   -0.732272304388009,
+   0.4432169134777973,
+   664,
+   12
+  ],
+  "both labs": [
+   -0.8514577776105241,
+   -1.3877670855730253,
+   -0.31514846964802284,
+   792,
+   14
+  ]
+ },
+ "set_M_single": {
+  "cabozantinib": {
+   "d": -1.3184297487054293,
+   "lo": -2.068412914277949,
+   "hi": -0.5684465831329095,
+   "percentile": 0.33444816053511706
+  },
+  "regorafenib": {
+   "d": -1.323364476534482,
+   "lo": -2.0246664265955334,
+   "hi": -0.6220625264734306,
+   "percentile": 0.2229654403567447
+  },
+  "apatinib": {
+   "d": -0.9801188267793003,
+   "lo": -1.6857608617168034,
+   "hi": -0.27447679184179724,
+   "percentile": 2.898550724637681
+  },
+  "sorafenib": {
+   "d": -1.115648576938744,
+   "lo": -1.8198602701222826,
+   "hi": -0.41143688375520554,
+   "percentile": 0.7194244604316548
+  },
+  "lenvatinib": {
+   "d": -0.7202787733635472,
+   "lo": -1.3864866714238322,
+   "hi": -0.05407087530326206,
+   "percentile": 6.474820143884892
+  },
+  "pazopanib": {
+   "d": -1.0473057410441202,
+   "lo": -1.710812473350121,
+   "hi": -0.3837990087381195,
+   "percentile": 2.158273381294964
+  },
+  "sunitinib": {
+   "d": -0.4258666600362838,
+   "lo": -1.1354646323538455,
+   "hi": 0.28373131228127774,
+   "percentile": 16.546762589928058
+  },
+  "anlotinib": {
+   "d": -0.3419697565550723,
+   "lo": -1.048834388139669,
+   "hi": 0.3648948750295243,
+   "percentile": 20.14388489208633
+  }
+ },
+ "in_pathway_controls": [
+  {
+   "line": "SKNO-1",
+   "lesion": "KIT p.N822K",
+   "drug": "pexidartinib (PRISM MTS010)",
+   "rank": [
+    85,
+    525
+   ]
+  },
+  {
+   "line": "Kasumi-1",
+   "lesion": "KIT p.N822K",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    210,
+    402
+   ]
+  },
+  {
+   "line": "Kasumi-1",
+   "lesion": "KIT p.N822K",
+   "drug": "masitinib (GDSC)",
+   "rank": [
+    3,
+    911
+   ]
+  },
+  {
+   "line": "Kasumi-1",
+   "lesion": "KIT p.N822K",
+   "drug": "amuvatinib (GDSC)",
+   "rank": [
+    40,
+    904
+   ]
+  },
+  {
+   "line": "EOL-1",
+   "lesion": "FIP1L1::PDGFRA",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    84,
+    402
+   ]
+  },
+  {
+   "line": "EOL-1",
+   "lesion": "FIP1L1::PDGFRA",
+   "drug": "masitinib (GDSC)",
+   "rank": [
+    2,
+    911
+   ]
+  },
+  {
+   "line": "EOL-1",
+   "lesion": "FIP1L1::PDGFRA",
+   "drug": "amuvatinib (GDSC)",
+   "rank": [
+    36,
+    904
+   ]
+  },
+  {
+   "line": "SUP-B15",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    9,
+    402
+   ]
+  },
+  {
+   "line": "MEG-01",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    5,
+    402
+   ]
+  },
+  {
+   "line": "KU812",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    178,
+    402
+   ]
+  },
+  {
+   "line": "EM-2",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    3,
+    402
+   ]
+  },
+  {
+   "line": "LAMA-84",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    2,
+    402
+   ]
+  },
+  {
+   "line": "JURL-MK1",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    11,
+    402
+   ]
+  },
+  {
+   "line": "BV-173",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    7,
+    402
+   ]
+  },
+  {
+   "line": "K-562",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    10,
+    402
+   ]
+  },
+  {
+   "line": "KCL-22",
+   "lesion": "BCR::ABL1",
+   "drug": "imatinib (GDSC)",
+   "rank": [
+    6,
+    402
+   ]
+  }
+ ],
+ "in_pathway_not_matched": {
+  "pairs": [
+   "BCR::ABL1 lines with pexidartinib",
+   "EOL-1 with pexidartinib",
+   "BCR::ABL1 lines with masitinib",
+   "BCR::ABL1 lines with amuvatinib"
+  ],
+  "note": "Not matched: no response expected, not failures. Lines with KIT p.D816V or p.D816N, which resist imatinib-type compounds, are in none of the screens (as the plan states)."
+ },
+ "h2_gene_pool": 6138,
+ "H2": {
+  "verdict": "Supported",
+  "d": -1.6214370471120434,
+  "lo": -2.2787287814048915,
+  "hi": -0.9641453128191952,
+  "p": 1.6151590522252702e-06,
+  "raw_difference": -0.2449998394732425,
+  "units": 628,
+  "exposed": 9,
+  "cond_a": true,
+  "share_other_genes_at_or_below": 0.00016294606485253382,
+  "other_genes": 6137,
+  "cond_b": true,
+  "cond_c": true,
+  "loo_worst_d": -0.8583576971811688,
+  "loo_worst_hi80": -0.39649956027040284,
+  "reasons": [],
+  "exposed_at_or_below_-0.5": 2,
+  "others_at_or_below_-0.5": 1,
+  "underpowered": true,
+  "exposed_median_score": -0.0627095886269,
+  "others_median_score": 0.00167722829126
+ },
+ "H2_robustness": {
+  "without NCI-H1703": {
+   "d": -1.3790244011737045,
+   "lo": -2.081885992874119,
+   "hi": -0.6761628094732902,
+   "units": 627,
+   "exposed": 8
+  },
+  "only units with PDGFRA switched on": {
+   "d": -0.7737316596803427,
+   "lo": -1.492569157100268,
+   "hi": -0.05489416226041762,
+   "units": 136,
+   "exposed": 9
+  },
+  "rank-based normal scores": {
+   "d": -0.8472406005079256,
+   "lo": -1.513782085593942,
+   "hi": -0.1806991154219095,
+   "units": 628,
+   "exposed": 9
+  }
+ },
+ "neighbour_genes": {
+  "CHIC2": {
+   "detected": false,
+   "d": 0.396228559531579,
+   "lo": -0.31543327599864684,
+   "hi": 1.1078903950618049,
+   "units": 531,
+   "exposed": 8
+  },
+  "GSX2": {
+   "detected": true,
+   "d": -0.9742710363655379,
+   "lo": -1.6396950846527691,
+   "hi": -0.3088469880783068,
+   "units": 627,
+   "exposed": 9
+  },
+  "LNX1": {
+   "detected": false,
+   "d": 0.09652531716292444,
+   "lo": -0.8115096182542675,
+   "hi": 1.0045602525801163,
+   "units": 485,
+   "exposed": 5
+  }
+ },
+ "GSX2_rna": {
+  "all_lines": 1668,
+  "all_lines_share_at_least_1": 0.02158273381294964,
+  "h2_exposed_lines": 9,
+  "h2_exposed_lines_at_least_1": 2
+ },
+ "rnai_reagent_check_KIT": {
+  "Kasumi-1": {
+   "KIT_score": -1.3919262456,
+   "rank": 56,
+   "of": 13380
+  },
+  "SKNO-1": {
+   "KIT_score": -0.139671647955,
+   "rank": 4061,
+   "of": 11136
+  }
+ },
+ "KIT_exposed_counts": {
+  "drug_panel": 4,
+  "rnai_KIT": 5
+ },
+ "growth_factor_rna_exposed": {
+  "PDGFA": {
+   "exposed_lines": 27,
+   "median": 3.075532631167357,
+   "min": 0.0840642647884745,
+   "max": 6.762083003567673,
+   "share_at_least_1": 0.8148148148148148,
+   "all_lines_median": 2.8865498175565065
+  },
+  "PDGFB": {
+   "exposed_lines": 27,
+   "median": 0.6415460290875237,
+   "min": 0.0,
+   "max": 6.23342794374847,
+   "share_at_least_1": 0.37037037037037035,
+   "all_lines_median": 1.3476405975724304
+  },
+  "PDGFC": {
+   "exposed_lines": 27,
+   "median": 4.522306892871389,
+   "min": 1.2141248053528475,
+   "max": 8.006971184364042,
+   "share_at_least_1": 1.0,
+   "all_lines_median": 3.0798024842449667
+  },
+  "PDGFD": {
+   "exposed_lines": 27,
+   "median": 1.2750070474998698,
+   "min": 0.01435529297707,
+   "max": 5.751142324726947,
+   "share_at_least_1": 0.5555555555555556,
+   "all_lines_median": 0.4854268271702416
+  },
+  "KITLG": {
+   "exposed_lines": 27,
+   "median": 2.9240998856407416,
+   "min": 0.0976107966264223,
+   "max": 5.869871406177713,
+   "share_at_least_1": 0.9629629629629629,
+   "all_lines_median": 2.5273200652691727
+  }
+ },
+ "sanger_crispr": {
+  "sanger_screened_lines_with_exposure": 256,
+  "Becker": {
+   "PDGFRA": {
+    "rank": 1950,
+    "of": 17647,
+    "fold_change": -0.488592180485317
+   },
+   "KIT": {
+    "rank": 5818,
+    "of": 17647,
+    "fold_change": -0.0614904656546179
+   },
+   "CHIC2": {
+    "rank": 2990,
+    "of": 17647,
+    "fold_change": -0.284749509301044
+   },
+   "GSX2": {
+    "rank": 5736,
+    "of": 17647,
+    "fold_change": -0.0658250865161942
+   },
+   "LNX1": {
+    "rank": 15681,
+    "of": 17647,
+    "fold_change": 0.358346040745087
+   }
+  },
+  "U-251 MG": {
+   "PDGFRA": {
+    "rank": 2195,
+    "of": 17647,
+    "fold_change": -0.403847661784708
+   },
+   "KIT": {
+    "rank": 8723,
+    "of": 17647,
+    "fold_change": 0.0595228840341896
+   },
+   "CHIC2": {
+    "rank": 10342,
+    "of": 17647,
+    "fold_change": 0.116066377383815
+   },
+   "GSX2": {
+    "rank": 6408,
+    "of": 17647,
+    "fold_change": -0.0303784871760189
+   },
+   "LNX1": {
+    "rank": 7137,
+    "of": 17647,
+    "fold_change": -0.00114013747480585
+   }
+  }
+ },
+ "depmap_crispr": {
+  "PDGFRA": {
+   "d": -1.2824305041148483,
+   "lo": -1.812742769711042,
+   "hi": -0.7521182385186544,
+   "raw_difference": -0.24305228220081807,
+   "units": 1046,
+   "exposed": 14
+  },
+  "KIT": {
+   "d": 0.5220897274956842,
+   "lo": -0.013102904297682159,
+   "hi": 1.0572823592890503,
+   "raw_difference": 0.05453071951056063,
+   "units": 1046,
+   "exposed": 14
+  },
+  "CHIC2": {
+   "d": 0.4160189448558072,
+   "lo": -0.11952589860959696,
+   "hi": 0.9515637883212114,
+   "raw_difference": 0.054043741332998364,
+   "units": 1046,
+   "exposed": 14
+  },
+  "GSX2": {
+   "d": -0.6189568448336392,
+   "lo": -1.1537579725178255,
+   "hi": -0.08415571714945307,
+   "raw_difference": -0.07434882152617699,
+   "units": 1046,
+   "exposed": 14
+  },
+  "LNX1": {
+   "d": -0.27753357215217017,
+   "lo": -0.8134181640845397,
+   "hi": 0.2583510197801994,
+   "raw_difference": -0.032540303109129094,
+   "units": 1046,
+   "exposed": 14
+  }
+ },
+ "cycle08_KIT_amp_PDGFRA_dep": [
+  {
+   "altered_gene": "KIT",
+   "kind": "amplification",
+   "anchor": "KIT",
+   "dependency": "PDGFRA",
+   "effect": -0.23818,
+   "se": 0.04346,
+   "p": 0.0,
+   "q": 6e-05,
+   "block": "KDR/KIT/PDGFRA gain",
+   "label": "self",
+   "rnai_effect": -0.08764,
+   "rnai_lo": -0.1761,
+   "rnai_hi": 0.00081,
+   "rnai_altered": 12,
+   "replicated": "no",
+   "os_altered_lines": 3,
+   "os_other_lines": 14,
+   "os_difference": 0.07311,
+   "sarcoma_altered_lines": 5,
+   "sarcoma_other_lines": 86,
+   "sarcoma_difference": -0.00159,
+   "known_pair": null,
+   "drug": "nintedanib",
+   "drug_phase": 4.0,
+   "patient_rate": 0.06599,
+   "patient_source": "MSK-IMPACT",
+   "lines_altered": 19,
+   "mean_score_altered": -0.51672,
+   "mean_score_other": -0.25458
+  }
+ ],
+ "ccne1_adavosertib_gdsc2": {
+  "d": -0.35906754698458093,
+  "lo": -0.7528212084089313,
+  "hi": 0.034686114439769475,
+  "lines": 956,
+  "amplified": 27
+ },
+ "osteosarcoma_lines": {
+  "n": 28,
+  "meeting_definition": [
+   "HuO9",
+   "MG-63",
+   "OS252",
+   "OS384"
+  ]
+ },
+ "deviations_found_by_script": [],
+ "gdsc_lines_mapped": {
+  "GDSC1": [
+   970,
+   968
+  ],
+  "GDSC2": [
+   969,
+   967
+  ]
+ }
+}

@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine Cycle 25: In Osteosarcoma Tumours Profiled One Cell at a Time, Is the RNA for the Project&#x27;s Drug Targets Found Mainly in the Malignant Cells or in the Normal Cells Around Them? · For John</title>
+<meta name="description" content="Run December 8, 2026. The twenty-fifth cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-25-single-cell-target-location/PREREGISTRATION.md, committed at commit…">
+<link rel="canonical" href="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-25-in-single-tumour-cells-is-the-rna-for-the-drug-targets-in-the-tumour-cells-or-the-cells-around-them.html">
+<meta name="theme-color" content="#14264a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="For John">
+<meta property="og:title" content="Engine Cycle 25: In Osteosarcoma Tumours Profiled One Cell at a Time, Is the RNA for the Project&#x27;s Drug Targets Found Mainly in the Malignant Cells or in the Normal Cells Around Them? · For John">
+<meta property="og:description" content="Run December 8, 2026. The twenty-fifth cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-25-single-cell-target-location/PREREGISTRATION.md, committed at commit…">
+<meta property="og:url" content="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-25-in-single-tumour-cells-is-the-rna-for-the-drug-targets-in-the-tumour-cells-or-the-cells-around-them.html">
+<meta property="og:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../doc.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="wordmark" href="../index.html">For John</a>
+    <nav aria-label="Site">
+      <a href="../families.html">For Families</a>
+      <a href="../index.html#findings">Findings</a>
+      <a href="../research-queue.html">Research Engine</a>
+      <a href="../reports.html">All Reports</a>
+      <a href="../how-this-was-made.html">Methods</a>
+    </nav>
+    <a class="btn btn-gold" href="../audit-guide.html">Review This Work</a>
+  </div>
+</header>
+
+<div class="doclayout">
+  <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#assay-controls-evaluated-first-before-any-panel-gene-was-read">Assay Controls (Evaluated First, Before Any Panel Gene Was Read)</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#secondary-analyses-not-used-for-the-verdict">Secondary Analyses (Not Used for the Verdict)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
+  <main id="main" class="doc">
+    <p class="crumb">Report · Updated December 8, 2026 · 22 min read</p>
+    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <h1>Engine Cycle 25: In Osteosarcoma Tumours Profiled One Cell at a Time, Is the RNA for the Project&#x27;s Drug Targets Found Mainly in the Malignant Cells or in the Normal Cells Around Them?</h1>
+    <p><em>Run December 8, 2026. The twenty-fifth cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-25-single-cell-target-location/PREREGISTRATION.md"><code>research_notes/Engine/cycle-25-single-cell-target-location/PREREGISTRATION.md</code></a>, committed at commit <code>4167efc</code> before any panel gene was read by cell type, with the second-model consultation in <code>consultation.md</code>, the public planning notes and the cell-calling code (<code>pipeline/</code>) beside it. Script: <code>tools/engine_cycle25_single_cell_targets.py</code>. Results: <code>data/engine/cycle25/</code>. Research only; not about any patient's treatment.</em></p>
+    <h2 id="summary">Summary</h2>
+    <p>Several of the project's leads rest on RNA measured in whole pieces of tumour, which mix tumour cells with fibroblasts, blood-vessel cells and immune cells. This cycle re-analysed public single-cell RNA data that other laboratories produced (36 patients, 38 samples, five GEO series) to ask which cells carry the RNA for the project's target genes. Tumour cells were told apart from normal cells by the copy-number changes they carry, inferred from their RNA. The main comparison is between the malignant cells of each patient and the same sample's non-malignant connective-tissue cells (fibroblasts and similar cells). Only 10 patients (primary tumours and recurrences) had enough of both.</p>
+    <ul>
+    <li><strong>Assay controls (evaluated first, as the plan orders, before any panel gene was read):</strong> the cycle is <strong>not uninformative</strong>. Controls C2, C3, C3b and C4 passed, and 22 patients passed quality control (8 needed). The negative control C5 passed. The dynamic-range control C6 passed. <strong>The positive control C7 failed</strong>: the dividing-cell genes MKI67 and TOP2A, expected higher in malignant cells, gave 2.01-fold (97.5% interval 0.52–7.76) and did not reach the class &quot;mainly tumour cells&quot;. So the comparison did not show that it can detect a known difference, and a class &quot;both&quot; for a primary gene would have counted as &quot;Inconclusive&quot;.</li>
+    <li><strong>H1, LRRC15 (lead 5): Inconclusive.</strong> Class &quot;undetermined&quot;. In 10 patients, the pooled ratio of LRRC15's share of RNA in malignant cells to its share in the connective-tissue cells was 0.48-fold (97.5% interval 0.16–1.41). It leaned towards the connective-tissue cells (lower in malignant cells in 7 of 10 patients), but the interval includes equal levels. LRRC15 RNA was above the background level in malignant cells in 9 of 10 patients and in the connective-tissue cells in 8 of 10. Across all 22 patients with malignant cells, the compartment with the highest LRRC15 level was the malignant cells in 14 of 22, but in the 10 patients who had connective-tissue cells it was those cells in 7 (the other 12 had none that could be measured). Against immune and blood-vessel cells, LRRC15 was 11- to 23-fold higher in malignant cells (descriptive).</li>
+    <li><strong>H2, CD276 (B7-H3): Inconclusive.</strong> Class &quot;undetermined&quot;. 0.68-fold (97.5% interval 0.34–1.35) in 10 patients, above background in both compartments in 8 of 10. The compartment with the highest CD276 level was most often the blood-vessel cells (13 of 22 patients).</li>
+    <li><strong>Lead 2 (KDR, the VEGFR2 gene), pre-set reading:</strong> VEGFR2 (KDR) RNA was found in blood-vessel cells and was not above background in malignant cells (21 patients; malignant cells against blood-vessel cells 0.003-fold, 95% interval 0.002–0.005).</li>
+    <li><strong>Predictions:</strong> P64 (LRRC15 &quot;Supported&quot;, given 25%) and P65 (CD276 &quot;Supported&quot;, given 15%) were both wrong.</li>
+    </ul>
+    <p><strong>How to read the labels.</strong> Every number here is <strong>(our calculation)</strong> from open data unless marked otherwise. All of it is RNA from dissociated cells, not protein, and not tissue staining.</p>
+    <h2 id="what-was-tested">What Was Tested</h2>
+    <ul>
+    <li><strong>Data.</strong> Five public GEO series of osteosarcoma single-cell RNA (raw counts per gene and cell): GSE152048 (11 patients), GSE162454 (6), GSE299023 (6), GSE318840 (8) and GSE270231 (5 patients with lung metastases). 307,520 cells in the files; 234,253 passed quality control. 31 of 38 libraries passed the library gate.</li>
+    <li><strong>Patients.</strong> The primary set is the 27 patients whose sample was a primary tumour or a recurrence. 22 of them had a passing library with at least 50 malignant cells. 10 had at least 50 malignant cells and at least 50 non-malignant connective-tissue cells (8 primary tumours and 2 recurrences, from three of the cohorts: 4, 3 and 3 patients). Lung metastases (9 patients) are described only.</li>
+    <li><strong>Chemotherapy, from each cohort's own record.</strong> Of the 10 patients in the main comparison, 6 have chemotherapy on record: for 5 the record says it came before the sample, and for 1, a recurrence, the record lists chemotherapy without dates. 4 had none. Of the 22 patients with malignant cells, 9 had it before the sample, 1 without dates, 12 none. Patients without recoverable connective-tissue cells could not be measured.</li>
+    <li><strong>Malignant cells.</strong> Called from inferred copy number by two methods: one written for this cycle, and one built on the public package infercnvpy. The two methods are not independent: they share one decision rule and differ in how the copy-number profile is built. A cell is malignant only if both say so. The call is calibrated on immune and blood-vessel cells; its error rate on normal connective-tissue cells cannot be measured in these data, and control C3b is the nearest check. Copy-number inference from RNA cannot see small amplifications, so no link between amplification and expression is drawn.</li>
+    <li><strong>The comparator.</strong> Non-malignant cells in clusters that make collagen and are not immune, blood-vessel, lung-lining, mural (pericyte and smooth-muscle) or muscle cells. It holds fibroblasts and any other normal connective-tissue cell, such as bone-lining or stem-cell-like stromal cells, from the tumour and from normal tissue removed with it. Fibroblasts that sat in clusters with tumour cells were left out, so the fibroblasts that most resemble tumour cells are under-represented; this could make a fibroblast gene look more tumour-specific than it is.</li>
+    <li><strong>Measure.</strong> For each patient and gene, L = log2 of the gene's share of all reads in the malignant cells over its share in the connective-tissue cells (0.5 added to each count). L compares shares of a cell's RNA, not amounts per cell. Patients were pooled with a random-effects model (Hartung–Knapp interval). Two primary genes, so 97.5% intervals; the other 15 genes are descriptive, with 95% intervals.</li>
+    <li><strong>Background.</strong> RNA from burst cells ends up in every droplet. A gene counts as &quot;above background&quot; in a compartment only if its reads exceed twice the level expected from that RNA, estimated from genes the compartment should not make (PTPRC and PECAM1 for tumour and connective-tissue cells), and the excess is unlikely by chance.</li>
+    <li><strong>Verdict rule, fixed in advance.</strong> &quot;Mainly tumour cells&quot;: at least 8 measurable patients, a pooled estimate of 2-fold or more, the whole 97.5% interval above 1-fold, higher in malignant cells in at least three-quarters of patients, and above background in malignant cells in at least three-quarters. &quot;Mainly stromal fibroblasts&quot; is the mirror image. &quot;Both&quot;: the whole interval between 0.5- and 2-fold, above background in both in three-quarters of patients, and control C6 passed. Anything else is &quot;undetermined&quot;. H1 and H2 are &quot;Supported&quot; only for &quot;mainly tumour cells&quot; with C5 passed, &quot;Refuted&quot; for &quot;mainly stromal fibroblasts&quot; or for &quot;both&quot; with C7 passed, and &quot;Inconclusive&quot; otherwise.</li>
+    <li><strong>Power, stated in the plan (best case):</strong> with 10 patients and a true 2-fold difference, &quot;mainly tumour cells&quot; was expected about half the time if patients were alike (between-patient SD 0.75) and about one time in four if they varied widely (SD 1.5). &quot;Undetermined&quot; was the most likely single result unless the true difference was about 3-fold or more (except with no true difference and patients alike, when &quot;both&quot; was most likely). The full power table is in the plan. The observed between-patient SD was 1.17 for LRRC15 and 1.15 for CD276.</li>
+    </ul>
+    <h2 id="assay-controls-evaluated-first-before-any-panel-gene-was-read">Assay Controls (Evaluated First, Before Any Panel Gene Was Read)</h2>
+    <p>The script wrote the controls to <code>data/engine/cycle25/controls.json</code> and recorded its checksum in the plan's Deviations section before it read any panel gene. The controls stage reads no panel gene, and the panel stage will not run without that file. Controls C1, C2, C3 and C3b had already been seen to pass when the plan was written, and their limits were set while those numbers were in view; this run checks that they reproduce. Only C4, C5, C6 and C7 were checks whose result was not known.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Control</th>
+    <th>What it checks</th>
+    <th>Result</th>
+    <th>Rule</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Pin</td>
+    <td>The cell calls reproduce the planning run exactly</td>
+    <td>Identical (SHA-256 of the pin file matched)</td>
+    <td>Must match, or be listed as a deviation</td>
+    </tr>
+    <tr>
+    <td>C1</td>
+    <td>Library gate</td>
+    <td>31 of 38 libraries pass (2 too few cells, 4 too few reference cells, 1 lung library with 18.5% of held-out reference cells called malignant)</td>
+    <td>Per library</td>
+    </tr>
+    <tr>
+    <td>C2</td>
+    <td>Specificity: held-out immune and blood-vessel cells called malignant</td>
+    <td>Median 0.46% across 31 libraries (highest 6.8%)</td>
+    <td><strong>Passed</strong> (below 2%)</td>
+    </tr>
+    <tr>
+    <td>C3</td>
+    <td>Malignant cells carry gains of 1q, 6p, 8q and losses of 6q, 10q, 13q</td>
+    <td>G &gt; 0 in 27 of 30 libraries (median +0.13); connective-tissue cells −0.04 to +0.03</td>
+    <td><strong>Passed</strong> (two-thirds)</td>
+    </tr>
+    <tr>
+    <td>C3b</td>
+    <td>The connective-tissue compartment does not carry the tumour's copy-number profile</td>
+    <td>Slope b ≤ 0.25 in 10 of 10 primary-set libraries (−0.09 to +0.11); lung −0.12 to +0.10</td>
+    <td><strong>Passed</strong> (80%)</td>
+    </tr>
+    <tr>
+    <td>C4</td>
+    <td>Immune and blood-vessel marker RNA is low in malignant cells</td>
+    <td>PTPRC ratio ≤ 0.10 in 22 of 22 patients (median 0.02); PECAM1 in 21 of 21 (median 0.006). No patient excluded</td>
+    <td><strong>Passed</strong> (75%)</td>
+    </tr>
+    <tr>
+    <td>C5</td>
+    <td>Negative control: 11 housekeeping genes</td>
+    <td>Pooled ratio within 0.5- to 2-fold for 9 of 11; median log2 ratio −0.02</td>
+    <td><strong>Passed</strong></td>
+    </tr>
+    <tr>
+    <td>C6</td>
+    <td>Dynamic range: the measure can reach 4-fold both ways</td>
+    <td>Held in all 10 patients (1st percentile of L: median −3.9; 99th: median +4.6)</td>
+    <td><strong>Passed</strong></td>
+    </tr>
+    <tr>
+    <td>C7</td>
+    <td>Positive control: MKI67 + TOP2A higher in malignant cells</td>
+    <td>2.01-fold (97.5% interval 0.52–7.76), 10 patients</td>
+    <td><strong>Failed</strong> (class &quot;undetermined&quot;)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>Uninformative rule:</strong> not triggered. C2, C3, C3b and C4 passed, and 22 primary-set patients passed quality control.</li>
+    <li><strong>C5 detail.</strong> The two genes outside ±1 were C1orf43 (+1.29) and PSMB4 (+1.15). Both lie on chromosome arm 1q, which is commonly gained in osteosarcoma; the plan said gene dosage alone would put them above 0.</li>
+    <li><strong>C7 failing</strong> means the comparison did not show here that it can detect a difference known in advance. It did not change either verdict, because neither primary gene was classed &quot;both&quot;. It does mean that a result of &quot;similar levels in both&quot; could not have been read as a refutation.</li>
+    <li><strong>Passing the other controls does not show that the test had power.</strong> See the power statement above.</li>
+    </ul>
+    <h2 id="results">Results</h2>
+    <p><img src="../figures/engine25_target_location.svg" alt="Malignant cells against the same sample's non-malignant connective-tissue cells: pooled ratio of each gene's share of RNA reads, fold, log scale" /></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Gene</th>
+    <th>Measurable patients</th>
+    <th>Pooled ratio, malignant over connective-tissue cells</th>
+    <th>Interval</th>
+    <th>Lower in malignant cells</th>
+    <th>Above background: malignant / connective-tissue</th>
+    <th>Class</th>
+    <th>Verdict</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><strong>H1: LRRC15</strong></td>
+    <td class="num">10</td>
+    <td><strong>0.48-fold</strong></td>
+    <td>0.16–1.41 (97.5%)</td>
+    <td>7 of 10</td>
+    <td>9 / 8 of 10</td>
+    <td>undetermined</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td><strong>H2: CD276</strong></td>
+    <td class="num">10</td>
+    <td><strong>0.68-fold</strong></td>
+    <td>0.34–1.35 (97.5%)</td>
+    <td>7 of 10</td>
+    <td>9 / 9 of 10</td>
+    <td>undetermined</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td>Control C7: MKI67 + TOP2A</td>
+    <td class="num">10</td>
+    <td>2.01-fold</td>
+    <td>0.52–7.76 (97.5%)</td>
+    <td>2 of 10</td>
+    <td>9 / 6 of 10</td>
+    <td>undetermined</td>
+    <td>(control failed)</td>
+    </tr>
+    <tr>
+    <td>Control C5: median of 11 housekeeping genes</td>
+    <td>8–10</td>
+    <td>log2 −0.02</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td>(control passed)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>Why &quot;undetermined&quot;.</strong> For both genes the interval includes equal levels, so neither &quot;mainly&quot; class is reached. Neither is &quot;both&quot;, because the interval runs below 0.5-fold.</li>
+    <li><strong>Between-patient spread.</strong> L ranged from −3.44 to +2.09 for LRRC15 and from −2.76 to +1.03 for CD276 (between-patient SD 1.17 and 1.15).</li>
+    <li><strong>Among all genes.</strong> In the same 10 patients, LRRC15's pooled ratio sat at the 11th percentile of the 11,883 genes measurable in at least 8 of them, and CD276's at the 22nd (secondary analysis 10, counting-noise intervals). The median gene was at +0.05 (log2).</li>
+    <li><strong>Reads per cell.</strong> Tumour cells gave more reads per cell than the connective-tissue cells (median 1.7 times as many; range 0.98 to 3.56 across the 10 patients), and cells with few reads were more often left uncalled. The mean number of LRRC15 reads per cell was 0.04 to 1.00 in malignant cells and 0.03 to 2.30 in the connective-tissue cells; for CD276, 0.12 to 2.16 and 0.09 to 3.32. A cell with no read of a gene is not a negative cell.</li>
+    </ul>
+    <h2 id="secondary-analyses-not-used-for-the-verdict">Secondary Analyses (Not Used for the Verdict)</h2>
+    <p><strong>All 17 genes, malignant cells against the connective-tissue cells (descriptive, 95% intervals; these genes carry no verdict).</strong> &quot;Not measurable&quot;: fewer than 8 measurable patients. &quot;Not above background&quot;: the gene was above background in neither compartment in at least three-quarters of patients.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Gene (lead)</th>
+    <th>Patients</th>
+    <th>Ratio (95% interval)</th>
+    <th>Descriptive class</th>
+    <th>Compartment with the highest level, most patients (of patients counted)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>LRRC15 (5)</td>
+    <td class="num">10</td>
+    <td>0.48 (0.19–1.19)</td>
+    <td>undetermined</td>
+    <td>malignant cells (14 of 22); connective-tissue cells 7 (of the 10 with such cells)</td>
+    </tr>
+    <tr>
+    <td>CD276</td>
+    <td class="num">10</td>
+    <td>0.68 (0.38–1.21)</td>
+    <td>undetermined</td>
+    <td>blood-vessel cells (13 of 22)</td>
+    </tr>
+    <tr>
+    <td>GPNMB</td>
+    <td class="num">10</td>
+    <td>0.47 (0.24–0.96)</td>
+    <td>undetermined (lower in malignant cells in 7 of 10 patients, and above background in the connective-tissue cells in 7 of 10; three-quarters needed)</td>
+    <td>myeloid cells (20 of 22)</td>
+    </tr>
+    <tr>
+    <td>PTK7 (6)</td>
+    <td class="num">10</td>
+    <td>1.02 (0.65–1.60)</td>
+    <td>undetermined (interval within 0.5- to 2-fold, but above background in both compartments in only 7 of 10 patients; three-quarters needed)</td>
+    <td>malignant cells (10 of 22); connective-tissue cells 6 (of the 10 with such cells)</td>
+    </tr>
+    <tr>
+    <td>KDR (2)</td>
+    <td class="num">7</td>
+    <td>0.66 (0.19–2.30)</td>
+    <td>not measurable</td>
+    <td>blood-vessel cells (21 of 22)</td>
+    </tr>
+    <tr>
+    <td>PDGFRA (2)</td>
+    <td class="num">10</td>
+    <td>0.32 (0.11–0.94)</td>
+    <td>mainly stromal fibroblasts</td>
+    <td>malignant cells (11 of 22); connective-tissue cells 8 (of the 10 with such cells)</td>
+    </tr>
+    <tr>
+    <td>PDGFRB (2)</td>
+    <td class="num">10</td>
+    <td>0.15 (0.04–0.53)</td>
+    <td>mainly stromal fibroblasts</td>
+    <td>mural cells (11 of 22)</td>
+    </tr>
+    <tr>
+    <td>KIT (2)</td>
+    <td class="num">5</td>
+    <td>1.44 (0.25–8.24)</td>
+    <td>not measurable</td>
+    <td>blood-vessel cells (15 of 20)</td>
+    </tr>
+    <tr>
+    <td>VEGFA (2)</td>
+    <td class="num">10</td>
+    <td>1.39 (0.75–2.58)</td>
+    <td>undetermined</td>
+    <td>myeloid cells (12 of 22); malignant cells 8</td>
+    </tr>
+    <tr>
+    <td>MET (2)</td>
+    <td class="num">8</td>
+    <td>3.27 (0.86–12.49)</td>
+    <td>undetermined</td>
+    <td>blood-vessel cells (18 of 21)</td>
+    </tr>
+    <tr>
+    <td>CXCR4 (14)</td>
+    <td class="num">9</td>
+    <td>0.87 (0.53–1.41)</td>
+    <td>not above background</td>
+    <td>lymphoid cells (13 of 22); myeloid 8</td>
+    </tr>
+    <tr>
+    <td>IL1A (1)</td>
+    <td class="num">4</td>
+    <td>0.47 (0.06–3.94)</td>
+    <td>not measurable</td>
+    <td>myeloid cells (14 of 14)</td>
+    </tr>
+    <tr>
+    <td>IL1B (1)</td>
+    <td class="num">8</td>
+    <td>0.51 (0.19–1.38)</td>
+    <td>not above background</td>
+    <td>myeloid cells (22 of 22)</td>
+    </tr>
+    <tr>
+    <td>IL6 (1)</td>
+    <td class="num">10</td>
+    <td>0.04 (0.01–0.14)</td>
+    <td>mainly stromal fibroblasts</td>
+    <td>spread: myeloid 6, connective-tissue 5, blood-vessel 4 (of 19)</td>
+    </tr>
+    <tr>
+    <td>CXCL8 (9)</td>
+    <td class="num">8</td>
+    <td>0.76 (0.38–1.51)</td>
+    <td>not above background</td>
+    <td>myeloid cells (20 of 22)</td>
+    </tr>
+    <tr>
+    <td>DKK1 (4)</td>
+    <td class="num">9</td>
+    <td>9.03 (2.94–27.7)</td>
+    <td>mainly tumour cells</td>
+    <td>malignant cells (19 of 21)</td>
+    </tr>
+    <tr>
+    <td>PTK2 (4)</td>
+    <td class="num">10</td>
+    <td>1.40 (1.05–1.86)</td>
+    <td>undetermined (interval within 0.5- to 2-fold, but above background in both compartments in only 7 of 10 patients; three-quarters needed)</td>
+    <td>blood-vessel cells (14 of 22)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><img src="../figures/engine25_compartments.svg" alt="Malignant cells against each other cell compartment: pooled log2 ratio of each gene's share of RNA reads" /></p>
+    <ul>
+    <li><strong>Malignant cells against the other compartments (secondary analysis 2; descriptive, 95% intervals; 6 to 22 patients for the immune and blood-vessel compartments, 4 to 11 for mural cells).</strong>
+    <ul>
+    <li><strong>LRRC15</strong> was higher in malignant cells than in blood-vessel cells (11-fold, 5.3–23.5), myeloid cells (15-fold), osteoclasts (23-fold) and lymphoid cells (13-fold). Against mural cells: 3.8-fold (0.72–19.9).</li>
+    <li><strong>CD276</strong> was lower in malignant cells than in blood-vessel cells (0.52-fold, 0.35–0.75) and mural cells (0.41-fold, 0.26–0.64), similar to myeloid cells and osteoclasts, and higher than in lymphoid cells (8.6-fold).</li>
+    <li><strong>PTK7</strong> was 14- to 20-fold higher in malignant cells than in immune cells, similar to mural cells (1.02-fold) and 1.6-fold higher than in blood-vessel cells (1.09–2.39).</li>
+    <li><strong>GPNMB</strong> was lower in malignant cells than in myeloid cells (0.13-fold) and osteoclasts (0.31-fold).</li>
+    <li><strong>KDR (lead 2), pre-set reading:</strong> VEGFR2 (KDR) RNA was found in blood-vessel cells and was not above background in malignant cells. In 21 patients the ratio, malignant over blood-vessel cells, was 0.003-fold (0.002–0.005); KDR was above background in blood-vessel cells in all 21 and in malignant cells in 1. This is how engine cycle 26, which uses cell-line screens without blood vessels, is to be read.</li>
+    <li><strong>CXCR4 (lead 14)</strong> was lower in malignant cells than in lymphoid cells (0.008-fold), myeloid cells (0.03-fold) and blood-vessel cells (0.05-fold), and was above background in malignant cells in no more than 1 patient in any comparison.</li>
+    <li><strong>IL1B, CXCL8 and IL1A (leads 1 and 9)</strong> were lower in malignant cells than in myeloid cells (0.01-, 0.02- and 0.02-fold) and were rarely above background in malignant cells. <strong>IL6</strong> was lower in malignant cells than in the connective-tissue, mural, blood-vessel and myeloid cells.</li>
+    <li><strong>DKK1 (lead 4)</strong> was higher in malignant cells than in every other compartment (4.9- to 32-fold). Its descriptive class against the connective-tissue cells was &quot;mainly tumour cells&quot;, and malignant cells had the highest level in 19 of 21 patients. This is a descriptive gene: the result is reported, not tested.</li>
+    </ul>
+    </li>
+    <li><strong>Share of all reads by compartment (secondary analysis 4).</strong> In the 22 patients with malignant cells, a median of 70% of LRRC15 reads and 34% of CD276 reads came from malignant cells; in the 10 with connective-tissue cells, 22% and 8% came from those cells. These shares depend on which cells survive dissociation: tumour cells embedded in bone matrix are under-recovered and immune cells over-recovered.</li>
+    <li><strong>Per cell (secondary analyses 5 and 6).</strong> Thinned to 1,000 reads per cell, a median of 2.7% of malignant cells had any LRRC15 read (0% to 35%), against 0.3% expected from background, and 7.1% had a CD276 read (0.7% to 13.6%), against 0.9%. The share of malignant cells with no read did not exceed the share expected under uniform expression by more than 20 points in any patient for either gene. Few reads per cell make these shares low; they are not the share of cells that make the gene.</li>
+    <li><strong>By group (secondary analysis 8; each group gives the number of patients and the range only; groups of fewer than 3 patients give the number only).</strong> LRRC15, L by group: primary tumours 8 patients, −2.56 to +2.09; lung metastases: 3 patients, +0.90 to +3.46 (descriptive only, with lung fibroblasts as comparator); no chemotherapy 4 patients, −2.56 to −0.82 (all below 0); chemotherapy before the sample 6 patients, −2.42 to +2.09. The groups by chemotherapy and by cohort include the 3 patients with lung metastases; the chemotherapy-before-sample group is 5 patients of the main comparison and 1 lung metastasis. CD276 showed no clear pattern by group. These groups are small and overlap with cohort; no test was planned.</li>
+    <li><strong>Sensitivity analyses (secondary analysis 9; 97.5% intervals; none changes a verdict).</strong></li>
+    </ul>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Analysis</th>
+    <th>LRRC15: patients, ratio (interval)</th>
+    <th>CD276: patients, ratio (interval)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Main analysis</td>
+    <td>10, 0.48 (0.16–1.41)</td>
+    <td>10, 0.68 (0.34–1.35)</td>
+    </tr>
+    <tr>
+    <td>Never-used patients only</td>
+    <td>5, 0.29 (0.06–1.36)</td>
+    <td>5, 0.61 (0.12–2.97)</td>
+    </tr>
+    <tr>
+    <td>All lesions, lung metastases included</td>
+    <td>13, 0.78 (0.27–2.27)</td>
+    <td>13, 0.77 (0.43–1.36)</td>
+    </tr>
+    <tr>
+    <td>Primary tumours only</td>
+    <td>8, 0.51 (0.15–1.77)</td>
+    <td>8, 0.77 (0.45–1.31)</td>
+    </tr>
+    <tr>
+    <td>Method A calls alone</td>
+    <td>10, 0.49 (0.17–1.41)</td>
+    <td>10, 0.68 (0.35–1.34)</td>
+    </tr>
+    <tr>
+    <td>Method B calls alone</td>
+    <td>11, 0.46 (0.17–1.27)</td>
+    <td>11, 0.60 (0.31–1.15)</td>
+    </tr>
+    <tr>
+    <td>Connective-tissue and mural cells pooled</td>
+    <td>14, 0.78 (0.26–2.38)</td>
+    <td>14, 0.52 (0.30–0.88)</td>
+    </tr>
+    <tr>
+    <td>Muscle-class cells added back</td>
+    <td>10, 0.48 (0.17–1.40)</td>
+    <td>10, 0.69 (0.35–1.33)</td>
+    </tr>
+    <tr>
+    <td>Background-corrected</td>
+    <td>10, 0.40 (0.10–1.60)</td>
+    <td>10, 0.64 (0.25–1.62)</td>
+    </tr>
+    <tr>
+    <td>Leaving out GSE152048</td>
+    <td>6, 0.38 (0.08–1.91)</td>
+    <td>6, 0.79 (0.46–1.35)</td>
+    </tr>
+    <tr>
+    <td>Leaving out GSE162454</td>
+    <td>7, 0.65 (0.12–3.39)</td>
+    <td>7, 0.63 (0.24–1.64)</td>
+    </tr>
+    <tr>
+    <td>Leaving out GSE318840</td>
+    <td>7, 0.43 (0.12–1.49)</td>
+    <td>7, 0.64 (0.24–1.69)</td>
+    </tr>
+    <tr>
+    <td>Leaving out the patient with one reference class</td>
+    <td>9, 0.42 (0.13–1.38)</td>
+    <td>9, 0.80 (0.50–1.28)</td>
+    </tr>
+    <tr>
+    <td>Without the 10-read minimum</td>
+    <td>10, 0.48 (0.16–1.41)</td>
+    <td>10, 0.68 (0.34–1.35)</td>
+    </tr>
+    <tr>
+    <td>Re-centred on the 11 housekeeping genes</td>
+    <td>10, 0.40 (0.12–1.36)</td>
+    <td>10, 0.56 (0.31–1.01)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li>Leaving out GSE299023 changes nothing (it has no patient with connective-tissue cells).</li>
+    <li>With one patient left out (the one with a single reference class), CD276 would be classed &quot;both&quot; (0.80-fold, 0.50–1.28, 9 patients). This is a sensitivity analysis and changes no verdict; with control C7 failed, &quot;both&quot; would in any case count as &quot;Inconclusive&quot;. Mixing of the two compartments pulls the ratio towards 1-fold, which favours &quot;both&quot;.</li>
+    <li>Unweighted checks: LRRC15 mean L −0.99 (t-test p = 0.13), CD276 −0.55 (p = 0.13); 3 of 10 patients above 0 for each (sign test p = 0.34).</li>
+    <li><strong>Cells (secondary analysis 11).</strong> In the 31 passing libraries: 59,337 malignant cells, 5,679 non-malignant connective-tissue cells, 3,670 mural, 9,034 blood-vessel, 50,040 myeloid, 14,629 osteoclast and 20,652 lymphoid cells; 40,417 ambiguous and 6,545 unassigned cells were in no compartment. In the 10 patients of the main comparison: 97 to 6,785 malignant cells and 126 to 1,089 connective-tissue cells each. Per passing library (31 libraries; median, then range): 6,815 cells passed quality control (1,699 to 19,149); malignant cells 1,389 (14 to 6,785); myeloid 1,075 (0 to 6,433); lymphoid 252 (0 to 4,167); osteoclasts 250 (0 to 3,605); blood-vessel 237 (0 to 1,181); ambiguous 231 (33 to 9,734); unassigned 33 (0 to 1,711); mural 26 (0 to 754); connective-tissue 0 (0 to 1,089; 14 libraries had any); lung-lining 0 (0 to 795); muscle-class 0 (0 to 50); cells set aside by the cell-calling code 116 (0 to 2,522). Median reads per cell, per library (median across the libraries that had the cells, then range): malignant cells 12,991 (1,819 to 45,253; 31 libraries), osteoclasts 11,837 (1,598 to 41,040; 21), connective-tissue cells 5,699 (1,680 to 20,073; 14), mural 4,006 (1,242 to 16,892; 16), blood-vessel 3,974 (1,261 to 16,891; 29), myeloid 3,781 (1,232 to 11,542; 30) and lymphoid cells 2,416 (1,076 to 4,120; 21); ambiguous cells 4,788 (1,375 to 22,475; 31), cells set aside by the cell-calling code 2,380 (1,232 to 48,901; 19), unassigned 2,161 (1,022 to 18,061; 27), lung-lining 2,681 (1,723 to 3,665; 4); muscle-class cells were in 2 libraries. Groups of fewer than 4 libraries give no median and fewer than 3 the number only.</li>
+    </ul>
+    <h2 id="what-this-means">What This Means</h2>
+    <ul>
+    <li><strong>For lead 5 (LRRC15):</strong> this cycle could not say whether LRRC15 RNA is higher in osteosarcoma tumour cells or in the sample's non-malignant connective-tissue cells (fibroblasts and similar cells). In the 10 patients with both, the estimate leaned towards the connective-tissue cells (0.48-fold, 97.5% interval 0.16–1.41), with wide spread between patients. What the data do show, descriptively, is that LRRC15 RNA was found in both compartments and above background in tumour cells in 9 of 10 patients, and that it was far lower in immune and blood-vessel cells. So the bulk-tumour LRRC15 signal most likely comes from tumour cells and connective-tissue cells together, not from immune or blood-vessel cells (our inference). This is RNA, not the surface protein that drugs bind.</li>
+    <li><strong>For CD276 (B7-H3):</strong> also undetermined (0.68-fold). Its RNA was found in tumour cells, connective-tissue cells and especially blood-vessel cells, in line with what is reported in other cancers (general knowledge stated in the plan).</li>
+    <li><strong>For lead 2:</strong> VEGFR2 (KDR) RNA was in blood-vessel cells, not above background in malignant cells. If the protein follows the RNA, which these data cannot show, the VEGFR2 route would run through blood vessels rather than tumour cells (our inference). Cycle 26's cell-line screens, which have no blood vessels, cannot test that route.</li>
+    <li><strong>For CXCR4 (lead 14, Research Queue question 8) and the inflammatory signals (leads 1 and 9):</strong> in primary tumours and recurrences, CXCR4 RNA sat in immune cells, IL1B, CXCL8 and IL1A in myeloid cells, and IL6 in several non-malignant cell types. So bulk-tumour measures of these genes probably reflect non-malignant cells, as the project's reports had warned (our inference; dissociation over-recovers immune cells).</li>
+    <li><strong>For lead 4 (DKK1):</strong> descriptively, DKK1 RNA was higher in tumour cells than in the sample's non-malignant connective-tissue cells (9.0-fold, 95% interval 2.9–27.7, 9 patients), and malignant cells had the highest level in 19 of 21 patients, among the cell types measured. DKK1 was a descriptive gene, so this is not a tested result.</li>
+    <li><strong>No view on any trial or treatment.</strong> &quot;LRRC15 RNA is mainly in stroma&quot; would not mean a drug against LRRC15 cannot work, since an antibody-drug conjugate can act through neighbouring cells; and &quot;more in tumour cells&quot; would not mean it will work. Nothing here is a reason to ask for, change or stop a treatment.</li>
+    <li><strong>What this is.</strong> A re-analysis of data that other laboratories produced. The project did not test a drug, stain tissue or study a patient. It is the nearest thing to tissue staining that public data allow, but it measures RNA in dissociated cells.</li>
+    </ul>
+    <h2 id="limits">Limits</h2>
+    <ul>
+    <li><strong>Few patients.</strong> The main comparison rests on 10 patients from three laboratories, treated as independent (see the leave-one-cohort-out rows). 12 of the 22 patients with malignant cells had no recoverable connective-tissue cells and could not be measured; those who could may differ (more stroma, more often after chemotherapy).</li>
+    <li><strong>The positive control failed.</strong> The pooled estimate for the dividing-cell genes was 2.0-fold higher in malignant cells (97.5% interval 0.52–7.76); patients varied widely (between-patient SD 2.14), so the interval included equal levels. Dividing normal cells may sit in clusters with tumour cells and be left out of the comparator, which should have favoured a pass. It limits what &quot;no difference&quot; could have meant.</li>
+    <li><strong>Purity of the comparator.</strong> Malignant cells miscalled as normal would pull every ratio towards 1-fold. Controls C3b and C6 found no sign of this, but neither can rule out a small share. The copy-number call is calibrated on immune and blood-vessel cells only.</li>
+    <li><strong>RNA shares, not amounts.</strong> L compares a gene's share of each cell type's RNA. Tumour cells gave more reads per cell, and cells with few reads were more often left uncalled.</li>
+    <li><strong>Dissociation.</strong> Which cells survive dissociation differs by type, so shares of reads by compartment are not shares of the tumour.</li>
+    <li><strong>Not blind for every gene.</strong> Cycles 2 and 11 had published per-sample values for LRRC15, CD276, GPNMB, PTK7 and CXCR4 (and, in cycle 11, other genes) in &quot;tumour-classed&quot; cells for 5 of the 10 patients, and the project's reports had discussed which cells make several panel genes (see the plan's header). The never-used patients alone gave the same direction for both primary genes (5 patients; no class with fewer than 8).</li>
+    <li><strong>Models.</strong> The plan and the reviews of it before the commit ran on one frontier AI model, in separate sessions. The analysis, this report and the first independent checks of both ran on another, the checks again in separate sessions that had none of the analyst's context. So at each stage the author and the checkers were the same model, which the project's rules have allowed since December 8, 2026 (see <a href="../process.html"><code>PROCESS.md</code></a>, rule 2). The models, and the model that made the check before publication, are named in <a href="../how-this-was-made.html"><code>HOW_THIS_WAS_MADE.md</code></a>.</li>
+    </ul>
+    <h2 id="predictions">Predictions</h2>
+    <ul>
+    <li><strong>P64: wrong.</strong> LRRC15 was not supported: class &quot;undetermined&quot;, 0.48-fold (97.5% interval 0.16–1.41) in 10 patients; H1 Inconclusive. Given 25%.</li>
+    <li><strong>P65: wrong.</strong> CD276 was not supported: class &quot;undetermined&quot;, 0.68-fold (97.5% interval 0.34–1.35) in 10 patients; H2 Inconclusive. Given 15%.</li>
+    </ul>
+    <h2 id="deviations">Deviations</h2>
+    <p>None that affects a verdict. Recorded in the plan's Deviations section:</p>
+    <ul>
+    <li><strong>Order of the controls file.</strong> The plan says the controls file is committed before any panel gene is read. The analyst could not commit; instead the file's SHA-256 was recorded in the plan before the panel stage ran, and the panel stage refuses to run without it. The file is committed with the results.</li>
+    <li><strong>Details the plan left open,</strong> fixed in the script before the controls stage was run (the script as it now stands reproduces the controls file exactly): the bootstrap's draw order and n − 1 variance; background levels for pooled comparators; compartments for the method-A-alone and method-B-alone analyses rebuilt with the plan's rules; the variance of the background-corrected ratio; which patients count in secondary analyses 3 and 4; counting-noise variance for the all-gene context (secondary analysis 10). They enter the within-patient variances of H1, H2, C5 and C7 and the sensitivity analyses, but change no rule, threshold or class.</li>
+    <li><strong>Secondary analysis 8</strong> gives, for each group, the number of patients and the range only, as the plan says (no median, which with 3 patients would be one patient's value); a group of fewer than 3 patients gives the number only. The first version also gave medians; it was corrected after the independent check.</li>
+    <li><strong>Secondary analysis 11</strong> was at first incomplete; the per-library cell counts and median reads per cell of every compartment were added after the independent check (the number of libraries and the range, with a median where 4 or more libraries had the cells, and the number only where fewer than 3 did). No other number changed.</li>
+    <li><strong>A script edit after the first panel run.</strong> After the first panel run the script was edited (the subtitle text of the first figure only); the summary file was byte-identical before and after, and the controls file reproduces its recorded checksum.</li>
+    <li><strong>The pin reproduced exactly,</strong> so no stage-1 deviation was needed.</li>
+    </ul>
+    <h2 id="re-running">Re-Running</h2>
+    <ul>
+    <li><code>python3 tools/engine_cycle25_single_cell_targets.py fetch</code> downloads the count matrices, GENCODE v32 and the GEO text records (about 2.4 GB, 5 minutes) into <code>data/engine/cycle25/raw/</code> (not in git) and checks each against <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle25_manifest.json"><code>tools/engine_cycle25_manifest.json</code></a>.</li>
+    <li>Stage 1 needs infercnvpy 0.7.0: <code>python3 -m venv --system-site-packages &lt;dir&gt;</code>, then <code>&lt;dir&gt;/bin/pip install infercnvpy==0.7.0</code>. Then <code>&lt;dir&gt;/bin/python -I tools/engine_cycle25_single_cell_targets.py stage1</code> (about 9 minutes on 4 cores), <code>controls</code> (about 2 minutes) and <code>panel</code> (under 2 minutes), or no argument for all three. Versions used: Python 3.13.18, numpy 2.5.3, scipy 1.18.1, pandas 2.3.3, infercnvpy 0.7.0, scanpy 1.12.6, anndata 0.14.0, numba 0.68.1.</li>
+    <li>Outputs: <code>data/engine/cycle25/controls.json</code>, <code>results.csv</code> and <code>summary.json</code>, and <code>docs/figures/engine25_target_location.svg</code> and <code>engine25_compartments.svg</code>. They hold aggregate results only; per-patient values stay in <code>data/engine/cycle25/raw/</code>.</li>
+    <li>The cell-calling code is in the plan's folder (<code>pipeline/</code>), used unchanged; the script checks its SHA-256 values before it runs.</li>
+    </ul>
+    <h2 id="data-sources-and-credit">Data Sources and Credit</h2>
+    <ul>
+    <li><strong>NCBI GEO GSE152048:</strong> single-cell RNA of 11 osteosarcoma lesions. Paper: PubMed 33303760 (paper, full text; only keyword-searched sentences were read before the run).</li>
+    <li><strong>NCBI GEO GSE162454:</strong> 6 primary osteosarcomas before chemotherapy. Paper: PubMed 34367994.</li>
+    <li><strong>NCBI GEO GSE299023:</strong> 6 primary biopsies before treatment. Paper: PubMed 40647416.</li>
+    <li><strong>NCBI GEO GSE318840:</strong> 8 patients, fixed-RNA probe-based single-cell profiling (registry record; no paper found).</li>
+    <li><strong>NCBI GEO GSE270231:</strong> lung metastases, 5 patients. Paper: PubMed 39540841.</li>
+    <li><strong>GENCODE release 32:</strong> gene positions (EBI).</li>
+    <li><strong>infercnvpy</strong> (public Python package): the copy-number matrix of method B.</li>
+    <li>Earlier results quoted from this project: engine cycles 2 and 11, and the reports named in the plan's header.</li>
+    </ul>
+    <h2 id="change-log">Change Log</h2>
+    <ul>
+    <li>2026-12-08: cycle run and reported. Assay controls evaluated first: not uninformative; C2, C3, C3b, C4, C5 and C6 passed; C7 failed. H1 (LRRC15) Inconclusive, 0.48-fold (97.5% interval 0.16–1.41), class &quot;undetermined&quot;; H2 (CD276) Inconclusive, 0.68-fold (0.34–1.35), class &quot;undetermined&quot;; 10 patients. Pre-set lead-2 reading: KDR RNA in blood-vessel cells, not above background in malignant cells. P64 and P65 wrong. No deviation affecting a verdict.</li>
+    <li>2026-12-08: an independent check corrected the report before publication. Secondary analysis 8 now gives each group's number of patients and range only (the medians of groups of 3 were single patients' values); secondary analysis 11 now gives every compartment's per-library cell counts and median reads per cell; corrected the reason PTK2 and PTK7 are &quot;undetermined&quot;, the number of patients in the comparisons with immune and blood-vessel cells (6 to 22, not 13 to 22), the lowest C3b slope (−0.09, not −0.10), the reading of which compartment had the highest LRRC15 level, the make-up of the chemotherapy groups, the list of genes published earlier, and two sentences that went beyond the data (VEGFR2 and the inflammatory signals, now marked as our inference). No verdict or prediction changed.</li>
+    <li>2026-12-08: a second independent check found that secondary analysis 11 gave median reads per cell for only 7 compartments; it now also gives them for ambiguous, set-aside, unassigned and lung-lining cells, and the number of libraries with muscle-class cells (2). No verdict, prediction or other number changed.</li>
+    <li>2026-12-08: a third independent check corrected two descriptions of secondary analysis 11: the Deviations entry now says medians are given where 4 or more libraries had the cells, and the change log no longer says median reads per cell are given for muscle-class cells (only the number of libraries, 2, is). No verdict, prediction or number changed.</li>
+    <li>2026-12-08: before publication, wording tightened after the last independent check: the failed positive control is described by its pooled estimate and the spread between patients (between-patient SD 2.14), without the unmeasured &quot;few dividing cells&quot;; &quot;well above background&quot; became &quot;above background in 9 of 10 patients&quot;; the power statement gives the plan's exception; the limit on models now describes the checks actually made. No number, verdict or prediction changed.</li>
+    </ul>
+    <hr>
+    <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/reports/Engine%20cycle%2025%20-%20in%20single%20tumour%20cells%20is%20the%20RNA%20for%20the%20drug%20targets%20in%20the%20tumour%20cells%20or%20the%20cells%20around%20them.md">reports/Engine cycle 25 - in single tumour cells is the RNA for the drug targets in the tumour cells or the cells around them.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
+  </main>
+</div>
+
+<footer class="site">
+ <div class="wrap">
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+ </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById("themeToggle"), root = document.documentElement;
+  try { var s = localStorage.getItem("forjohn-theme"); if (s) root.setAttribute("data-theme", s); } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("forjohn-theme", next); } catch (e) {}
+    label();
+  });
+  function label() {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    btn.textContent = dark ? "Light mode" : "Dark mode";
+  }
+  label();
+  var toc = document.getElementById("toc");
+  if (toc && "IntersectionObserver" in window) {
+    var links = Array.prototype.slice.call(toc.querySelectorAll("a"));
+    var secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+    var cur = null;
+    var io = new IntersectionObserver(function (es) {
+      var vis = es.filter(function (e) { return e.isIntersecting; })
+        .sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+      if (!vis.length) return;
+      var id = vis[0].target.id;
+      if (id === cur) return;
+      cur = id;
+      links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
+    }, { rootMargin: "-15% 0px -70% 0px" });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

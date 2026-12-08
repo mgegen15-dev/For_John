@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</a></li><li class="l1"><a href="#tested">Tested</a></li><li class="l1"><a href="#next">Next</a></li><li class="l1"><a href="#needs-a-partner">Needs a Partner</a></li><li class="l1"><a href="#rules-the-engine-follows">Rules the Engine Follows</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 8, 2026 · 14 min read</p>
-    <p class="crumb reviewed">Last independently checked December 8, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_T_cycle_23_2026-12-08.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 8, 2026 · 16 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>Research Queue</h1>
     <p><em>The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 8, 2026.</em></p>
     <h2 id="how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</h2>
@@ -240,6 +240,18 @@
     <td><strong>Inconclusive.</strong> In 18 new patients from a Rizzoli Institute cohort (GEO GSE87437; 10 poor responders; three patients also in cycle 15 excluded): 1.34 per SD (95% CI 0.48–3.73), the same direction as cycle 15 but weak and not robust (rank-based 0.98). Power was very low, as planned. Cycle 15's MYC result is still unreplicated; the next pool candidate is GSE81892. <a href="reports/engine-cycle-24-in-new-patients-does-more-myc-rna-go-with-poor-chemotherapy-response.html">Full result</a></td>
     <td>Dec 8, 2026</td>
     </tr>
+    <tr>
+    <td class="num">37</td>
+    <td>In osteosarcoma tumours profiled one cell at a time, is the RNA for the project's drug targets (LRRC15, CD276) found mainly in the malignant cells or in the normal cells around them?</td>
+    <td><strong>Inconclusive.</strong> Public single-cell RNA from 36 patients; only 10 (primary tumours and recurrences, three cohorts) had both malignant cells and non-malignant connective-tissue cells (fibroblasts and similar cells). LRRC15: 0.48-fold, malignant over connective-tissue cells (97.5% interval 0.16–1.41); CD276: 0.68-fold (0.34–1.35); both &quot;undetermined&quot;. The controls were evaluated first and the cycle was not uninformative, but the positive control (dividing-cell genes) failed. Descriptively, LRRC15 RNA was far lower in immune and blood-vessel cells than in malignant cells, and VEGFR2 (KDR) RNA was in blood-vessel cells, not above background in malignant cells. Settling LRRC15 needs tissue staining or more patients with fibroblasts. <a href="reports/engine-cycle-25-in-single-tumour-cells-is-the-rna-for-the-drug-targets-in-the-tumour-cells-or-the-cells-around-them.html">Full result</a></td>
+    <td>Dec 8, 2026</td>
+    </tr>
+    <tr>
+    <td class="num">38</td>
+    <td>In cancer cells grown in a dish (mostly not osteosarcoma), are lines with an amplified and switched-on PDGFRA or KIT gene more sensitive to compounds that block those proteins, and is their RNAi score for PDGFRA lower? (Lead 2, the tumour-cell part only)</td>
+    <td><strong>Supported, both; underpowered (nine lines each, mostly lung and brain).</strong> A re-analysis of screens that other laboratories ran, with gates passed, using six PDGFR/KIT-blocking compounds, not the osteosarcoma-trial pills. Drug screen (PRISM): d −1.47 SD (95% CI −2.13 to −0.82), an estimate that overstates the true effect, beyond all 2,000 random compound sets; but specificity against a VEGF-receptor blocker was not shown, and a second laboratory with largely the same lines did not show it (−0.31). RNAi (not blind at project level: cycle 8 had already looked at a related pair): −1.62 (−2.28 to −0.96), also an overstatement of the true effect; only 2 of the 9 lines reached the usual level for needing PDGFRA, and a neighbouring gene that is mostly silent (GSX2) also scored lower. At nine lines, even textbook controls were often missed (median detection rate 47%, an upper limit). Cancer cells in a dish, mostly not osteosarcoma; no patient was studied; the blood-vessel part of lead 2 is untested. Next step: a direct laboratory experiment in the osteosarcoma lines with the gene change (OS252, MG-63, HuO9, OS384). <a href="reports/engine-cycle-26-in-cancer-cells-in-a-dish-are-lines-with-pdgfra-or-kit-gain-more-sensitive-to-compounds-that-block-them.html">Full result</a></td>
+    <td>Dec 8, 2026</td>
+    </tr>
     </tbody>
     </table></div>
     <h2 id="next">Next</h2>
@@ -327,6 +339,11 @@
     <td>Does a PKMYT1 inhibitor kill CCNE1-amplified osteosarcoma cells (OS526, OS457, OS186, NOS1) more than low-CCNE1 ones? (Follows cycle 6.)</td>
     <td>The same kind of laboratory; lunresertib or a research-grade PKMYT1 inhibitor</td>
     </tr>
+    <tr>
+    <td class="num">39</td>
+    <td>Are the osteosarcoma cell lines with an amplified and switched-on PDGFRA (OS252, MG-63, HuO9, OS384) more sensitive to PDGFR-blocking compounds than osteosarcoma lines without it? (Follows cycle 26, which found this in other cancers' cells in a dish but could not test osteosarcoma lines directly.)</td>
+    <td>A laboratory that grows osteosarcoma cell lines, with research-grade PDGFR/KIT inhibitors</td>
+    </tr>
     </tbody>
     </table></div>
     <h2 id="rules-the-engine-follows">Rules the Engine Follows</h2>
@@ -361,6 +378,7 @@
     <li>2026-12-08: questions 23 and 32 corrected after a blind second reading of cycle 12's trial classification by a different frontier AI model found two trials counted in error as open to relapsed osteosarcoma: 56, 42 and 31 trials (was 58, 44 and 32); for question 32, 31 trials, 20 of them in one or two states, and the widest trial now reaches 18 states (was 21 states and DC). The state count is unchanged.</li>
     <li>2026-12-08: cycle 24 (MYC RNA in 18 new patients, GSE87437; look 1 of the new-patients-only MYC replication pool) run as question 36.</li>
     <li>2026-12-08: cycle 23 (9p21 copy-number loss and chemotherapy response, two European SNP 6.0 cohorts) run as question 35: inconclusive.</li>
+    <li>2026-12-08: cycle 25 (where in the tumour the RNA for LRRC15 and CD276 sits, from single-cell data) tested and reported inconclusive (question 37). Cycle 26 (PDGFRA or KIT gain and sensitivity to compounds that block them, in cancer cells in a dish) tested and reported supported, underpowered (question 38). Question 39 added from cycle 26.</li>
     </ul>
     <hr>
     <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/RESEARCH_QUEUE.md">RESEARCH_QUEUE.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>

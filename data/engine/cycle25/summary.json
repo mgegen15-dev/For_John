@@ -1,0 +1,4768 @@
+{
+ "controls": {
+  "pin": {
+   "pin_sha256": "209e5219013b64ae2f52ec9aca2278e056f33de160fae8ffe45b371250653f3e",
+   "expected": "209e5219013b64ae2f52ec9aca2278e056f33de160fae8ffe45b371250653f3e",
+   "reproduced": true,
+   "seconds": 508
+  },
+  "order_note": "Written before any panel gene was read by cell type.",
+  "C1": {
+   "libraries": 38,
+   "passing": 31,
+   "not_passing_by_reason": {
+    "held-out share above 10%": 1,
+    "fewer than 500 cells pass quality control": 2,
+    "fewer than 200 baseline reference cells, or fewer than 50 query cells": 4
+   },
+   "agreement_passing": {
+    "n": 31,
+    "median": 0.9991,
+    "min": 0.8816,
+    "max": 1.0
+   },
+   "heldout_called_malignant_passing": {
+    "n": 31,
+    "median": 0.0046,
+    "min": 0.0,
+    "max": 0.0679
+   }
+  },
+  "C2": {
+   "median_heldout_called_malignant": 0.0046,
+   "limit": 0.02,
+   "passes": true
+  },
+  "C3": {
+   "libraries": 30,
+   "G_positive": 27,
+   "G": {
+    "n": 30,
+    "median": 0.134,
+    "min": -0.028,
+    "max": 0.285
+   },
+   "passes": true,
+   "G_fibroblast": {
+    "n": 14,
+    "median": -0.017,
+    "min": -0.039,
+    "max": 0.031
+   }
+  },
+  "C3b": {
+   "libraries_primary_set": 10,
+   "b_at_most_0_25": 10,
+   "b_primary_set": {
+    "n": 10,
+    "median": -0.03,
+    "min": -0.095,
+    "max": 0.113
+   },
+   "b_lung": {
+    "n": 3,
+    "median": -0.03,
+    "min": -0.115,
+    "max": 0.102
+   },
+   "passes": true
+  },
+  "C4": {
+   "PTPRC": {
+    "evaluable": 22,
+    "holds": 22,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 22,
+     "median": 0.023,
+     "min": 0.0,
+     "max": 0.0933
+    },
+    "passes": true,
+    "lung": {
+     "n": 6,
+     "median": 0.02,
+     "min": 0.0,
+     "max": 0.0896
+    }
+   },
+   "PTPRC_fibroblast": {
+    "evaluable": 12,
+    "above_0_10": 0,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 12,
+     "median": 0.0212,
+     "min": 0.0094,
+     "max": 0.0524
+    }
+   },
+   "PTPRC_mural": {
+    "evaluable": 14,
+    "above_0_10": 0,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 14,
+     "median": 0.0312,
+     "min": 0.0,
+     "max": 0.0906
+    }
+   },
+   "PECAM1": {
+    "evaluable": 21,
+    "holds": 21,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 21,
+     "median": 0.006,
+     "min": 0.0,
+     "max": 0.0455
+    },
+    "passes": true,
+    "lung": {
+     "n": 7,
+     "median": 0.0117,
+     "min": 0.0021,
+     "max": 0.0311
+    }
+   },
+   "PECAM1_fibroblast": {
+    "evaluable": 12,
+    "above_0_10": 1,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 12,
+     "median": 0.0114,
+     "min": 0.0031,
+     "max": 0.1563
+    }
+   },
+   "PECAM1_mural": {
+    "evaluable": 13,
+    "above_0_10": 0,
+    "above_0_25": 0,
+    "ratio": {
+     "n": 13,
+     "median": 0.016,
+     "min": 0.0022,
+     "max": 0.0395
+    }
+   },
+   "passes": true,
+   "excluded_all_analyses": {
+    "primary_set": 0,
+    "lung": 0
+   },
+   "excluded_from_fibroblast_analyses": 0,
+   "excluded_from_mural_analyses": 0,
+   "col1a1_immune_over_malignant": {
+    "n": 28,
+    "median": 0.0792,
+    "min": 0.0017,
+    "max": 0.8182
+   }
+  },
+  "C6": {
+   "patients": 10,
+   "evaluable": 10,
+   "holds": 10,
+   "passes": true,
+   "genes": {
+    "n": 10,
+    "median": 9757.0,
+    "min": 1965.0,
+    "max": 13102.0
+   },
+   "p1": {
+    "n": 10,
+    "median": -3.93,
+    "min": -5.47,
+    "max": -2.51
+   },
+   "p50": {
+    "n": 10,
+    "median": 0.2,
+    "min": -0.13,
+    "max": 0.44
+   },
+   "p99": {
+    "n": 10,
+    "median": 4.6,
+    "min": 2.75,
+    "max": 5.45
+   }
+  },
+  "C5": {
+   "genes": {
+    "C1orf43": {
+     "k": 10,
+     "mean": 1.291,
+     "lo": 0.743,
+     "hi": 1.8389
+    },
+    "CHMP2A": {
+     "k": 10,
+     "mean": -0.4116,
+     "lo": -0.9448,
+     "hi": 0.1216
+    },
+    "EMC7": {
+     "k": 10,
+     "mean": -0.2997,
+     "lo": -0.8778,
+     "hi": 0.2784
+    },
+    "GPI": {
+     "k": 10,
+     "mean": -0.3077,
+     "lo": -1.3288,
+     "hi": 0.7134
+    },
+    "PSMB2": {
+     "k": 10,
+     "mean": 0.8589,
+     "lo": 0.4164,
+     "hi": 1.3015
+    },
+    "PSMB4": {
+     "k": 10,
+     "mean": 1.152,
+     "lo": 0.6614,
+     "hi": 1.6426
+    },
+    "RAB7A": {
+     "k": 10,
+     "mean": -0.0105,
+     "lo": -0.6267,
+     "hi": 0.6057
+    },
+    "REEP5": {
+     "k": 10,
+     "mean": -0.2273,
+     "lo": -0.8835,
+     "hi": 0.4289
+    },
+    "SNRPD3": {
+     "k": 8,
+     "mean": 0.7134,
+     "lo": 0.1351,
+     "hi": 1.2918
+    },
+    "VCP": {
+     "k": 10,
+     "mean": -0.2361,
+     "lo": -0.8941,
+     "hi": 0.4219
+    },
+    "VPS29": {
+     "k": 10,
+     "mean": -0.0157,
+     "lo": -0.6457,
+     "hi": 0.6143
+    }
+   },
+   "within_1": 9,
+   "median": -0.0157,
+   "passes": true
+  },
+  "C7": {
+   "k": 10,
+   "mean": 1.0077,
+   "lo": -0.9398,
+   "hi": 2.9553,
+   "tau": 2.1425,
+   "share_positive": 0.8,
+   "floor_malignant": 0.9,
+   "floor_fibroblast": 0.6,
+   "cls": "undetermined",
+   "passes": false
+  },
+  "patients": {
+   "total": 36,
+   "with_passing_library": 30,
+   "primary_set": 27,
+   "primary_set_passing_qc": 22,
+   "primary_set_with_both_compartments": 10,
+   "lung_with_both_compartments": 3,
+   "both_by_cohort": {
+    "GSE152048": 4,
+    "GSE162454": 3,
+    "GSE318840": 3
+   },
+   "both_by_lesion": {
+    "primary": 8,
+    "recurrence": 2
+   },
+   "both_by_chemo": {
+    "in the record, timing not stated": 1,
+    "no": 4,
+    "yes": 5
+   },
+   "both_never_used": 5,
+   "qc_by_chemo": {
+    "in the record, timing not stated": 1,
+    "no": 12,
+    "yes": 9
+   }
+  },
+  "uninformative": {
+   "declared": false,
+   "reasons": []
+  },
+  "caps": {
+   "C5_failed_caps_H1_H2": false,
+   "C6_failed_no_both": false,
+   "C7_failed_both_is_inconclusive": true
+  }
+ },
+ "primary": {
+  "LRRC15": {
+   "k": 10,
+   "mean": -1.064,
+   "lo": -2.621,
+   "hi": 0.493,
+   "fold": 0.48,
+   "fold_lo": 0.16,
+   "fold_hi": 1.41,
+   "tau": 1.168,
+   "share_positive": 0.3,
+   "share_negative": 0.7,
+   "L_min": -3.44,
+   "L_max": 2.09,
+   "floor_malignant": 0.9,
+   "floor_other": 0.8,
+   "floor_both": 0.8,
+   "floor_neither": 0.1,
+   "cls": "undetermined",
+   "verdict": "Inconclusive",
+   "chemo_of_measurable": {
+    "in the record, timing not stated": 1,
+    "no": 4,
+    "yes": 5
+   },
+   "cohorts_of_measurable": {
+    "GSE152048": 4,
+    "GSE162454": 3,
+    "GSE318840": 3
+   },
+   "never_used_measurable": 5,
+   "reads_per_cell_malignant": {
+    "n": 10,
+    "median": 0.198,
+    "min": 0.041,
+    "max": 1.002
+   },
+   "reads_per_cell_fibroblast": {
+    "n": 10,
+    "median": 0.182,
+    "min": 0.025,
+    "max": 2.302
+   },
+   "all_reads_per_cell_ratio_mal_over_fib": {
+    "n": 10,
+    "median": 1.83,
+    "min": 1.04,
+    "max": 3.33
+   }
+  },
+  "CD276": {
+   "k": 10,
+   "mean": -0.56,
+   "lo": -1.552,
+   "hi": 0.432,
+   "fold": 0.68,
+   "fold_lo": 0.34,
+   "fold_hi": 1.35,
+   "tau": 1.149,
+   "share_positive": 0.3,
+   "share_negative": 0.7,
+   "L_min": -2.76,
+   "L_max": 1.03,
+   "floor_malignant": 0.9,
+   "floor_other": 0.9,
+   "floor_both": 0.8,
+   "floor_neither": 0.0,
+   "cls": "undetermined",
+   "verdict": "Inconclusive",
+   "chemo_of_measurable": {
+    "in the record, timing not stated": 1,
+    "no": 4,
+    "yes": 5
+   },
+   "cohorts_of_measurable": {
+    "GSE152048": 4,
+    "GSE162454": 3,
+    "GSE318840": 3
+   },
+   "never_used_measurable": 5,
+   "reads_per_cell_malignant": {
+    "n": 10,
+    "median": 0.474,
+    "min": 0.124,
+    "max": 2.163
+   },
+   "reads_per_cell_fibroblast": {
+    "n": 10,
+    "median": 0.498,
+    "min": 0.088,
+    "max": 3.317
+   },
+   "all_reads_per_cell_ratio_mal_over_fib": {
+    "n": 10,
+    "median": 1.83,
+    "min": 1.04,
+    "max": 3.33
+   }
+  }
+ },
+ "secondary_1": {
+  "LRRC15": {
+   "k": 10,
+   "mean": -1.064,
+   "lo": -2.376,
+   "hi": 0.247,
+   "fold": 0.48,
+   "fold_lo": 0.19,
+   "fold_hi": 1.19,
+   "tau": 1.168,
+   "share_positive": 0.3,
+   "share_negative": 0.7,
+   "L_min": -3.44,
+   "L_max": 2.09,
+   "floor_malignant": 0.9,
+   "floor_other": 0.8,
+   "floor_both": 0.8,
+   "floor_neither": 0.1,
+   "cls": "undetermined"
+  },
+  "CD276": {
+   "k": 10,
+   "mean": -0.56,
+   "lo": -1.396,
+   "hi": 0.276,
+   "fold": 0.68,
+   "fold_lo": 0.38,
+   "fold_hi": 1.21,
+   "tau": 1.149,
+   "share_positive": 0.3,
+   "share_negative": 0.7,
+   "L_min": -2.76,
+   "L_max": 1.03,
+   "floor_malignant": 0.9,
+   "floor_other": 0.9,
+   "floor_both": 0.8,
+   "floor_neither": 0.0,
+   "cls": "undetermined"
+  },
+  "GPNMB": {
+   "k": 10,
+   "mean": -1.075,
+   "lo": -2.086,
+   "hi": -0.064,
+   "fold": 0.47,
+   "fold_lo": 0.24,
+   "fold_hi": 0.96,
+   "tau": 0.923,
+   "share_positive": 0.3,
+   "share_negative": 0.7,
+   "L_min": -2.67,
+   "L_max": 1.56,
+   "floor_malignant": 0.5,
+   "floor_other": 0.7,
+   "floor_both": 0.4,
+   "floor_neither": 0.2,
+   "cls": "undetermined"
+  },
+  "PTK7": {
+   "k": 10,
+   "mean": 0.032,
+   "lo": -0.614,
+   "hi": 0.678,
+   "fold": 1.02,
+   "fold_lo": 0.65,
+   "fold_hi": 1.6,
+   "tau": 0.874,
+   "share_positive": 0.4,
+   "share_negative": 0.6,
+   "L_min": -1.02,
+   "L_max": 1.67,
+   "floor_malignant": 1.0,
+   "floor_other": 0.7,
+   "floor_both": 0.7,
+   "floor_neither": 0.0,
+   "cls": "undetermined"
+  },
+  "KDR": {
+   "k": 7,
+   "mean": -0.601,
+   "lo": -2.405,
+   "hi": 1.204,
+   "fold": 0.66,
+   "fold_lo": 0.19,
+   "fold_hi": 2.3,
+   "tau": 1.338,
+   "share_positive": 0.429,
+   "share_negative": 0.571,
+   "L_min": -3.33,
+   "L_max": 2.0,
+   "floor_malignant": 0.0,
+   "floor_other": 0.0,
+   "floor_both": 0.0,
+   "floor_neither": 1.0,
+   "cls": "not measurable"
+  },
+  "PDGFRA": {
+   "k": 10,
+   "mean": -1.659,
+   "lo": -3.225,
+   "hi": -0.093,
+   "fold": 0.32,
+   "fold_lo": 0.11,
+   "fold_hi": 0.94,
+   "tau": 1.94,
+   "share_positive": 0.2,
+   "share_negative": 0.8,
+   "L_min": -4.85,
+   "L_max": 2.03,
+   "floor_malignant": 0.8,
+   "floor_other": 0.9,
+   "floor_both": 0.7,
+   "floor_neither": 0.0,
+   "cls": "mainly stromal fibroblasts"
+  },
+  "PDGFRB": {
+   "k": 10,
+   "mean": -2.742,
+   "lo": -4.567,
+   "hi": -0.917,
+   "fold": 0.15,
+   "fold_lo": 0.04,
+   "fold_hi": 0.53,
+   "tau": 2.04,
+   "share_positive": 0.0,
+   "share_negative": 1.0,
+   "L_min": -7.69,
+   "L_max": -0.05,
+   "floor_malignant": 0.4,
+   "floor_other": 1.0,
+   "floor_both": 0.4,
+   "floor_neither": 0.0,
+   "cls": "mainly stromal fibroblasts"
+  },
+  "KIT": {
+   "k": 5,
+   "mean": 0.524,
+   "lo": -1.994,
+   "hi": 3.042,
+   "fold": 1.44,
+   "fold_lo": 0.25,
+   "fold_hi": 8.24,
+   "tau": 1.399,
+   "share_positive": 0.6,
+   "share_negative": 0.4,
+   "L_min": -1.13,
+   "L_max": 4.74,
+   "floor_malignant": 0.6,
+   "floor_other": 0.2,
+   "floor_both": 0.0,
+   "floor_neither": 0.2,
+   "cls": "not measurable"
+  },
+  "VEGFA": {
+   "k": 10,
+   "mean": 0.478,
+   "lo": -0.414,
+   "hi": 1.369,
+   "fold": 1.39,
+   "fold_lo": 0.75,
+   "fold_hi": 2.58,
+   "tau": 1.192,
+   "share_positive": 0.7,
+   "share_negative": 0.3,
+   "L_min": -2.23,
+   "L_max": 2.51,
+   "floor_malignant": 0.9,
+   "floor_other": 0.6,
+   "floor_both": 0.5,
+   "floor_neither": 0.0,
+   "cls": "undetermined"
+  },
+  "MET": {
+   "k": 8,
+   "mean": 1.709,
+   "lo": -0.225,
+   "hi": 3.643,
+   "fold": 3.27,
+   "fold_lo": 0.86,
+   "fold_hi": 12.49,
+   "tau": 2.126,
+   "share_positive": 0.875,
+   "share_negative": 0.125,
+   "L_min": -0.84,
+   "L_max": 3.84,
+   "floor_malignant": 0.875,
+   "floor_other": 0.125,
+   "floor_both": 0.125,
+   "floor_neither": 0.125,
+   "cls": "undetermined"
+  },
+  "CXCR4": {
+   "k": 9,
+   "mean": -0.209,
+   "lo": -0.918,
+   "hi": 0.5,
+   "fold": 0.87,
+   "fold_lo": 0.53,
+   "fold_hi": 1.41,
+   "tau": 0.659,
+   "share_positive": 0.111,
+   "share_negative": 0.889,
+   "L_min": -0.87,
+   "L_max": 2.16,
+   "floor_malignant": 0.111,
+   "floor_other": 0.0,
+   "floor_both": 0.0,
+   "floor_neither": 0.889,
+   "cls": "not above background in malignant cells or fibroblasts"
+  },
+  "IL1A": {
+   "k": 4,
+   "mean": -1.104,
+   "lo": -4.184,
+   "hi": 1.977,
+   "fold": 0.47,
+   "fold_lo": 0.06,
+   "fold_hi": 3.94,
+   "tau": 0.999,
+   "share_positive": 0.25,
+   "share_negative": 0.75,
+   "L_min": -3.05,
+   "L_max": 2.43,
+   "floor_malignant": 0.0,
+   "floor_other": 0.0,
+   "floor_both": 0.0,
+   "floor_neither": 1.0,
+   "cls": "not measurable"
+  },
+  "IL1B": {
+   "k": 8,
+   "mean": -0.978,
+   "lo": -2.423,
+   "hi": 0.467,
+   "fold": 0.51,
+   "fold_lo": 0.19,
+   "fold_hi": 1.38,
+   "tau": 1.405,
+   "share_positive": 0.25,
+   "share_negative": 0.75,
+   "L_min": -3.69,
+   "L_max": 1.14,
+   "floor_malignant": 0.125,
+   "floor_other": 0.125,
+   "floor_both": 0.0,
+   "floor_neither": 0.75,
+   "cls": "not above background in malignant cells or fibroblasts"
+  },
+  "IL6": {
+   "k": 10,
+   "mean": -4.515,
+   "lo": -6.23,
+   "hi": -2.799,
+   "fold": 0.04,
+   "fold_lo": 0.01,
+   "fold_hi": 0.14,
+   "tau": 1.795,
+   "share_positive": 0.0,
+   "share_negative": 1.0,
+   "L_min": -7.8,
+   "L_max": -1.18,
+   "floor_malignant": 0.2,
+   "floor_other": 0.8,
+   "floor_both": 0.2,
+   "floor_neither": 0.2,
+   "cls": "mainly stromal fibroblasts"
+  },
+  "CXCL8": {
+   "k": 8,
+   "mean": -0.398,
+   "lo": -1.395,
+   "hi": 0.598,
+   "fold": 0.76,
+   "fold_lo": 0.38,
+   "fold_hi": 1.51,
+   "tau": 0.794,
+   "share_positive": 0.375,
+   "share_negative": 0.625,
+   "L_min": -1.6,
+   "L_max": 4.84,
+   "floor_malignant": 0.125,
+   "floor_other": 0.0,
+   "floor_both": 0.0,
+   "floor_neither": 0.875,
+   "cls": "not above background in malignant cells or fibroblasts"
+  },
+  "DKK1": {
+   "k": 9,
+   "mean": 3.175,
+   "lo": 1.557,
+   "hi": 4.792,
+   "fold": 9.03,
+   "fold_lo": 2.94,
+   "fold_hi": 27.7,
+   "tau": 1.9,
+   "share_positive": 1.0,
+   "share_negative": 0.0,
+   "L_min": 0.67,
+   "L_max": 5.72,
+   "floor_malignant": 1.0,
+   "floor_other": 0.222,
+   "floor_both": 0.222,
+   "floor_neither": 0.0,
+   "cls": "mainly tumour cells"
+  },
+  "PTK2": {
+   "k": 10,
+   "mean": 0.482,
+   "lo": 0.068,
+   "hi": 0.896,
+   "fold": 1.4,
+   "fold_lo": 1.05,
+   "fold_hi": 1.86,
+   "tau": 0.39,
+   "share_positive": 0.9,
+   "share_negative": 0.1,
+   "L_min": -0.45,
+   "L_max": 2.53,
+   "floor_malignant": 1.0,
+   "floor_other": 0.7,
+   "floor_both": 0.7,
+   "floor_neither": 0.0,
+   "cls": "undetermined"
+  }
+ },
+ "secondary_2": {
+  "LRRC15": {
+   "mural": {
+    "k": 10,
+    "mean": 1.923,
+    "lo": -0.472,
+    "hi": 4.318,
+    "fold": 3.79,
+    "fold_lo": 0.72,
+    "fold_hi": 19.95,
+    "tau": 3.239,
+    "share_positive": 0.9,
+    "share_negative": 0.1,
+    "L_min": -3.37,
+    "L_max": 5.15,
+    "floor_malignant": 0.9,
+    "floor_other": 0.1,
+    "floor_both": 0.1,
+    "floor_neither": 0.1,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 20,
+    "mean": 3.48,
+    "lo": 2.403,
+    "hi": 4.556,
+    "fold": 11.16,
+    "fold_lo": 5.29,
+    "fold_hi": 23.52,
+    "tau": 1.882,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.6,
+    "L_max": 8.21,
+    "floor_malignant": 0.95,
+    "floor_other": 0.05,
+    "floor_both": 0.05,
+    "floor_neither": 0.05,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 21,
+    "mean": 3.916,
+    "lo": 2.759,
+    "hi": 5.072,
+    "fold": 15.09,
+    "fold_lo": 6.77,
+    "fold_hi": 33.64,
+    "tau": 2.024,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.36,
+    "L_max": 9.4,
+    "floor_malignant": 0.952,
+    "floor_other": 0.095,
+    "floor_both": 0.095,
+    "floor_neither": 0.048,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 16,
+    "mean": 4.526,
+    "lo": 2.84,
+    "hi": 6.211,
+    "fold": 23.03,
+    "fold_lo": 7.16,
+    "fold_hi": 74.1,
+    "tau": 2.468,
+    "share_positive": 0.938,
+    "share_negative": 0.062,
+    "L_min": -0.9,
+    "L_max": 11.18,
+    "floor_malignant": 1.0,
+    "floor_other": 0.188,
+    "floor_both": 0.188,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 3.712,
+    "lo": 2.196,
+    "hi": 5.228,
+    "fold": 13.1,
+    "fold_lo": 4.58,
+    "fold_hi": 37.47,
+    "tau": 2.049,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.23,
+    "L_max": 7.51,
+    "floor_malignant": 0.923,
+    "floor_other": 0.077,
+    "floor_both": 0.077,
+    "floor_neither": 0.077,
+    "cls": null
+   }
+  },
+  "CD276": {
+   "mural": {
+    "k": 11,
+    "mean": -1.302,
+    "lo": -1.965,
+    "hi": -0.64,
+    "fold": 0.41,
+    "fold_lo": 0.26,
+    "fold_hi": 0.64,
+    "tau": 0.958,
+    "share_positive": 0.091,
+    "share_negative": 0.909,
+    "L_min": -2.8,
+    "L_max": 0.21,
+    "floor_malignant": 0.818,
+    "floor_other": 0.636,
+    "floor_both": 0.455,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": -0.957,
+    "lo": -1.507,
+    "hi": -0.407,
+    "fold": 0.52,
+    "fold_lo": 0.35,
+    "fold_hi": 0.75,
+    "tau": 1.183,
+    "share_positive": 0.238,
+    "share_negative": 0.762,
+    "L_min": -3.09,
+    "L_max": 0.83,
+    "floor_malignant": 0.905,
+    "floor_other": 0.905,
+    "floor_both": 0.81,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": 0.346,
+    "lo": -0.124,
+    "hi": 0.816,
+    "fold": 1.27,
+    "fold_lo": 0.92,
+    "fold_hi": 1.76,
+    "tau": 1.028,
+    "share_positive": 0.682,
+    "share_negative": 0.318,
+    "L_min": -2.23,
+    "L_max": 2.4,
+    "floor_malignant": 0.909,
+    "floor_other": 0.864,
+    "floor_both": 0.773,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": -0.152,
+    "lo": -0.667,
+    "hi": 0.364,
+    "fold": 0.9,
+    "fold_lo": 0.63,
+    "fold_hi": 1.29,
+    "tau": 0.987,
+    "share_positive": 0.471,
+    "share_negative": 0.529,
+    "L_min": -1.71,
+    "L_max": 1.73,
+    "floor_malignant": 0.941,
+    "floor_other": 0.941,
+    "floor_both": 0.882,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 3.108,
+    "lo": 1.889,
+    "hi": 4.327,
+    "fold": 8.62,
+    "fold_lo": 3.7,
+    "fold_hi": 20.07,
+    "tau": 1.883,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.25,
+    "L_max": 6.14,
+    "floor_malignant": 0.846,
+    "floor_other": 0.308,
+    "floor_both": 0.231,
+    "floor_neither": 0.077,
+    "cls": null
+   }
+  },
+  "GPNMB": {
+   "mural": {
+    "k": 11,
+    "mean": 0.254,
+    "lo": -1.153,
+    "hi": 1.66,
+    "fold": 1.19,
+    "fold_lo": 0.45,
+    "fold_hi": 3.16,
+    "tau": 2.04,
+    "share_positive": 0.545,
+    "share_negative": 0.455,
+    "L_min": -2.73,
+    "L_max": 2.73,
+    "floor_malignant": 0.545,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.455,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": 2.257,
+    "lo": 1.483,
+    "hi": 3.032,
+    "fold": 4.78,
+    "fold_lo": 2.8,
+    "fold_hi": 8.18,
+    "tau": 1.575,
+    "share_positive": 0.952,
+    "share_negative": 0.048,
+    "L_min": -0.61,
+    "L_max": 4.72,
+    "floor_malignant": 0.667,
+    "floor_other": 0.048,
+    "floor_both": 0.048,
+    "floor_neither": 0.333,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": -2.961,
+    "lo": -3.978,
+    "hi": -1.944,
+    "fold": 0.13,
+    "fold_lo": 0.06,
+    "fold_hi": 0.26,
+    "tau": 2.287,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -8.31,
+    "L_max": -0.27,
+    "floor_malignant": 0.636,
+    "floor_other": 1.0,
+    "floor_both": 0.636,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": -1.678,
+    "lo": -2.426,
+    "hi": -0.93,
+    "fold": 0.31,
+    "fold_lo": 0.19,
+    "fold_hi": 0.53,
+    "tau": 1.278,
+    "share_positive": 0.059,
+    "share_negative": 0.941,
+    "L_min": -4.46,
+    "L_max": 0.44,
+    "floor_malignant": 0.647,
+    "floor_other": 1.0,
+    "floor_both": 0.647,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 2.192,
+    "lo": 0.59,
+    "hi": 3.795,
+    "fold": 4.57,
+    "fold_lo": 1.5,
+    "fold_hi": 13.88,
+    "tau": 2.619,
+    "share_positive": 0.923,
+    "share_negative": 0.077,
+    "L_min": -2.34,
+    "L_max": 4.55,
+    "floor_malignant": 0.615,
+    "floor_other": 0.154,
+    "floor_both": 0.154,
+    "floor_neither": 0.385,
+    "cls": null
+   }
+  },
+  "PTK7": {
+   "mural": {
+    "k": 11,
+    "mean": 0.026,
+    "lo": -0.511,
+    "hi": 0.564,
+    "fold": 1.02,
+    "fold_lo": 0.7,
+    "fold_hi": 1.48,
+    "tau": 0.703,
+    "share_positive": 0.545,
+    "share_negative": 0.455,
+    "L_min": -1.42,
+    "L_max": 0.96,
+    "floor_malignant": 1.0,
+    "floor_other": 0.545,
+    "floor_both": 0.545,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": 0.689,
+    "lo": 0.118,
+    "hi": 1.259,
+    "fold": 1.61,
+    "fold_lo": 1.09,
+    "fold_hi": 2.39,
+    "tau": 1.09,
+    "share_positive": 0.714,
+    "share_negative": 0.286,
+    "L_min": -1.83,
+    "L_max": 2.75,
+    "floor_malignant": 1.0,
+    "floor_other": 0.714,
+    "floor_both": 0.714,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": 3.989,
+    "lo": 3.197,
+    "hi": 4.782,
+    "fold": 15.88,
+    "fold_lo": 9.17,
+    "fold_hi": 27.5,
+    "tau": 1.561,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 1.62,
+    "L_max": 7.03,
+    "floor_malignant": 1.0,
+    "floor_other": 0.136,
+    "floor_both": 0.136,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": 4.305,
+    "lo": 3.502,
+    "hi": 5.108,
+    "fold": 19.76,
+    "fold_lo": 11.33,
+    "fold_hi": 34.49,
+    "tau": 1.476,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 1.76,
+    "L_max": 6.82,
+    "floor_malignant": 1.0,
+    "floor_other": 0.353,
+    "floor_both": 0.353,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 3.81,
+    "lo": 2.831,
+    "hi": 4.789,
+    "fold": 14.03,
+    "fold_lo": 7.12,
+    "fold_hi": 27.65,
+    "tau": 1.476,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.94,
+    "L_max": 5.99,
+    "floor_malignant": 1.0,
+    "floor_other": 0.308,
+    "floor_both": 0.308,
+    "floor_neither": 0.0,
+    "cls": null
+   }
+  },
+  "KDR": {
+   "mural": {
+    "k": 8,
+    "mean": -2.349,
+    "lo": -4.516,
+    "hi": -0.183,
+    "fold": 0.2,
+    "fold_lo": 0.04,
+    "fold_hi": 0.88,
+    "tau": 1.731,
+    "share_positive": 0.25,
+    "share_negative": 0.75,
+    "L_min": -7.78,
+    "L_max": 1.64,
+    "floor_malignant": 0.0,
+    "floor_other": 0.125,
+    "floor_both": 0.0,
+    "floor_neither": 0.875,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": -8.428,
+    "lo": -9.13,
+    "hi": -7.726,
+    "fold": 0.0,
+    "fold_lo": 0.0,
+    "fold_hi": 0.0,
+    "tau": 1.291,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -11.63,
+    "L_max": -5.59,
+    "floor_malignant": 0.048,
+    "floor_other": 1.0,
+    "floor_both": 0.048,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 15,
+    "mean": -1.044,
+    "lo": -1.629,
+    "hi": -0.46,
+    "fold": 0.48,
+    "fold_lo": 0.32,
+    "fold_hi": 0.73,
+    "tau": 0.643,
+    "share_positive": 0.2,
+    "share_negative": 0.8,
+    "L_min": -2.53,
+    "L_max": 1.63,
+    "floor_malignant": 0.067,
+    "floor_other": 0.467,
+    "floor_both": 0.067,
+    "floor_neither": 0.533,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 12,
+    "mean": -0.233,
+    "lo": -1.452,
+    "hi": 0.986,
+    "fold": 0.85,
+    "fold_lo": 0.37,
+    "fold_hi": 1.98,
+    "tau": 1.413,
+    "share_positive": 0.417,
+    "share_negative": 0.583,
+    "L_min": -3.38,
+    "L_max": 3.24,
+    "floor_malignant": 0.083,
+    "floor_other": 0.333,
+    "floor_both": 0.0,
+    "floor_neither": 0.583,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 8,
+    "mean": -1.109,
+    "lo": -2.757,
+    "hi": 0.539,
+    "fold": 0.46,
+    "fold_lo": 0.15,
+    "fold_hi": 1.45,
+    "tau": 1.531,
+    "share_positive": 0.375,
+    "share_negative": 0.625,
+    "L_min": -3.62,
+    "L_max": 1.71,
+    "floor_malignant": 0.0,
+    "floor_other": 0.25,
+    "floor_both": 0.0,
+    "floor_neither": 0.75,
+    "cls": null
+   }
+  },
+  "PDGFRA": {
+   "mural": {
+    "k": 11,
+    "mean": 1.006,
+    "lo": -0.49,
+    "hi": 2.503,
+    "fold": 2.01,
+    "fold_lo": 0.71,
+    "fold_hi": 5.67,
+    "tau": 1.82,
+    "share_positive": 0.636,
+    "share_negative": 0.364,
+    "L_min": -1.84,
+    "L_max": 4.47,
+    "floor_malignant": 0.909,
+    "floor_other": 0.364,
+    "floor_both": 0.364,
+    "floor_neither": 0.091,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": 3.266,
+    "lo": 2.284,
+    "hi": 4.248,
+    "fold": 9.62,
+    "fold_lo": 4.87,
+    "fold_hi": 19.0,
+    "tau": 1.76,
+    "share_positive": 0.905,
+    "share_negative": 0.095,
+    "L_min": -0.17,
+    "L_max": 7.6,
+    "floor_malignant": 0.905,
+    "floor_other": 0.143,
+    "floor_both": 0.143,
+    "floor_neither": 0.095,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": 4.027,
+    "lo": 2.938,
+    "hi": 5.115,
+    "fold": 16.3,
+    "fold_lo": 7.66,
+    "fold_hi": 34.65,
+    "tau": 1.883,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.3,
+    "L_max": 9.22,
+    "floor_malignant": 0.909,
+    "floor_other": 0.091,
+    "floor_both": 0.045,
+    "floor_neither": 0.045,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": 4.164,
+    "lo": 2.942,
+    "hi": 5.386,
+    "fold": 17.93,
+    "fold_lo": 7.69,
+    "fold_hi": 41.82,
+    "tau": 2.018,
+    "share_positive": 0.941,
+    "share_negative": 0.059,
+    "L_min": -2.67,
+    "L_max": 7.76,
+    "floor_malignant": 0.941,
+    "floor_other": 0.529,
+    "floor_both": 0.471,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 4.34,
+    "lo": 2.52,
+    "hi": 6.161,
+    "fold": 20.26,
+    "fold_lo": 5.74,
+    "fold_hi": 71.54,
+    "tau": 2.556,
+    "share_positive": 0.923,
+    "share_negative": 0.077,
+    "L_min": -0.06,
+    "L_max": 9.35,
+    "floor_malignant": 0.846,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.154,
+    "cls": null
+   }
+  },
+  "PDGFRB": {
+   "mural": {
+    "k": 11,
+    "mean": -4.38,
+    "lo": -5.475,
+    "hi": -3.285,
+    "fold": 0.05,
+    "fold_lo": 0.02,
+    "fold_hi": 0.1,
+    "tau": 1.606,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -6.42,
+    "L_max": -2.22,
+    "floor_malignant": 0.364,
+    "floor_other": 1.0,
+    "floor_both": 0.364,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": 0.914,
+    "lo": -0.372,
+    "hi": 2.199,
+    "fold": 1.88,
+    "fold_lo": 0.77,
+    "fold_hi": 4.59,
+    "tau": 2.391,
+    "share_positive": 0.81,
+    "share_negative": 0.19,
+    "L_min": -6.35,
+    "L_max": 7.81,
+    "floor_malignant": 0.667,
+    "floor_other": 0.381,
+    "floor_both": 0.286,
+    "floor_neither": 0.238,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 21,
+    "mean": 2.59,
+    "lo": 1.338,
+    "hi": 3.842,
+    "fold": 6.02,
+    "fold_lo": 2.53,
+    "fold_hi": 14.34,
+    "tau": 2.21,
+    "share_positive": 0.762,
+    "share_negative": 0.238,
+    "L_min": -2.11,
+    "L_max": 7.1,
+    "floor_malignant": 0.619,
+    "floor_other": 0.286,
+    "floor_both": 0.143,
+    "floor_neither": 0.238,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 15,
+    "mean": 4.638,
+    "lo": 2.945,
+    "hi": 6.331,
+    "fold": 24.9,
+    "fold_lo": 7.7,
+    "fold_hi": 80.51,
+    "tau": 2.388,
+    "share_positive": 0.933,
+    "share_negative": 0.067,
+    "L_min": -2.58,
+    "L_max": 9.21,
+    "floor_malignant": 0.733,
+    "floor_other": 0.133,
+    "floor_both": 0.133,
+    "floor_neither": 0.267,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 2.512,
+    "lo": 0.158,
+    "hi": 4.865,
+    "fold": 5.7,
+    "fold_lo": 1.12,
+    "fold_hi": 29.15,
+    "tau": 3.816,
+    "share_positive": 0.692,
+    "share_negative": 0.308,
+    "L_min": -3.02,
+    "L_max": 8.22,
+    "floor_malignant": 0.692,
+    "floor_other": 0.462,
+    "floor_both": 0.308,
+    "floor_neither": 0.154,
+    "cls": null
+   }
+  },
+  "KIT": {
+   "mural": {
+    "k": 6,
+    "mean": -0.732,
+    "lo": -2.302,
+    "hi": 0.837,
+    "fold": 0.6,
+    "fold_lo": 0.2,
+    "fold_hi": 1.79,
+    "tau": 0.925,
+    "share_positive": 0.5,
+    "share_negative": 0.5,
+    "L_min": -2.65,
+    "L_max": 1.11,
+    "floor_malignant": 0.833,
+    "floor_other": 0.167,
+    "floor_both": 0.167,
+    "floor_neither": 0.167,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 17,
+    "mean": -4.231,
+    "lo": -5.138,
+    "hi": -3.324,
+    "fold": 0.05,
+    "fold_lo": 0.03,
+    "fold_hi": 0.1,
+    "tau": 1.3,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -8.71,
+    "L_max": -1.83,
+    "floor_malignant": 0.471,
+    "floor_other": 1.0,
+    "floor_both": 0.471,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 10,
+    "mean": -0.428,
+    "lo": -2.47,
+    "hi": 1.614,
+    "fold": 0.74,
+    "fold_lo": 0.18,
+    "fold_hi": 3.06,
+    "tau": 2.52,
+    "share_positive": 0.5,
+    "share_negative": 0.5,
+    "L_min": -6.94,
+    "L_max": 3.07,
+    "floor_malignant": 0.7,
+    "floor_other": 0.6,
+    "floor_both": 0.4,
+    "floor_neither": 0.1,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 7,
+    "mean": 1.949,
+    "lo": -0.281,
+    "hi": 4.178,
+    "fold": 3.86,
+    "fold_lo": 0.82,
+    "fold_hi": 18.1,
+    "tau": 1.587,
+    "share_positive": 0.714,
+    "share_negative": 0.286,
+    "L_min": -2.05,
+    "L_max": 5.03,
+    "floor_malignant": 0.857,
+    "floor_other": 0.143,
+    "floor_both": 0.143,
+    "floor_neither": 0.143,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 9,
+    "mean": -2.627,
+    "lo": -4.903,
+    "hi": -0.351,
+    "fold": 0.16,
+    "fold_lo": 0.03,
+    "fold_hi": 0.78,
+    "tau": 2.352,
+    "share_positive": 0.333,
+    "share_negative": 0.667,
+    "L_min": -8.86,
+    "L_max": 0.85,
+    "floor_malignant": 0.556,
+    "floor_other": 0.667,
+    "floor_both": 0.333,
+    "floor_neither": 0.111,
+    "cls": null
+   }
+  },
+  "VEGFA": {
+   "mural": {
+    "k": 11,
+    "mean": 0.994,
+    "lo": 0.027,
+    "hi": 1.961,
+    "fold": 1.99,
+    "fold_lo": 1.02,
+    "fold_hi": 3.89,
+    "tau": 1.405,
+    "share_positive": 0.818,
+    "share_negative": 0.182,
+    "L_min": -0.59,
+    "L_max": 2.82,
+    "floor_malignant": 0.909,
+    "floor_other": 0.091,
+    "floor_both": 0.091,
+    "floor_neither": 0.091,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": 3.006,
+    "lo": 2.289,
+    "hi": 3.724,
+    "fold": 8.03,
+    "fold_lo": 4.89,
+    "fold_hi": 13.21,
+    "tau": 1.342,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.7,
+    "L_max": 6.12,
+    "floor_malignant": 0.952,
+    "floor_other": 0.048,
+    "floor_both": 0.048,
+    "floor_neither": 0.048,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": -0.023,
+    "lo": -0.699,
+    "hi": 0.653,
+    "fold": 0.98,
+    "fold_lo": 0.62,
+    "fold_hi": 1.57,
+    "tau": 1.255,
+    "share_positive": 0.455,
+    "share_negative": 0.545,
+    "L_min": -2.55,
+    "L_max": 2.93,
+    "floor_malignant": 0.955,
+    "floor_other": 0.909,
+    "floor_both": 0.864,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": 0.696,
+    "lo": 0.142,
+    "hi": 1.251,
+    "fold": 1.62,
+    "fold_lo": 1.1,
+    "fold_hi": 2.38,
+    "tau": 1.054,
+    "share_positive": 0.647,
+    "share_negative": 0.353,
+    "L_min": -1.1,
+    "L_max": 2.56,
+    "floor_malignant": 0.941,
+    "floor_other": 0.941,
+    "floor_both": 0.882,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 3.017,
+    "lo": 2.075,
+    "hi": 3.958,
+    "fold": 8.09,
+    "fold_lo": 4.21,
+    "fold_hi": 15.54,
+    "tau": 1.419,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 1.21,
+    "L_max": 5.82,
+    "floor_malignant": 1.0,
+    "floor_other": 0.308,
+    "floor_both": 0.308,
+    "floor_neither": 0.0,
+    "cls": null
+   }
+  },
+  "MET": {
+   "mural": {
+    "k": 9,
+    "mean": 1.199,
+    "lo": -0.596,
+    "hi": 2.995,
+    "fold": 2.3,
+    "fold_lo": 0.66,
+    "fold_hi": 7.97,
+    "tau": 2.013,
+    "share_positive": 0.667,
+    "share_negative": 0.333,
+    "L_min": -1.08,
+    "L_max": 3.98,
+    "floor_malignant": 0.778,
+    "floor_other": 0.111,
+    "floor_both": 0.111,
+    "floor_neither": 0.222,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 19,
+    "mean": -3.0,
+    "lo": -4.066,
+    "hi": -1.934,
+    "fold": 0.13,
+    "fold_lo": 0.06,
+    "fold_hi": 0.26,
+    "tau": 1.903,
+    "share_positive": 0.053,
+    "share_negative": 0.947,
+    "L_min": -7.02,
+    "L_max": 0.87,
+    "floor_malignant": 0.579,
+    "floor_other": 0.947,
+    "floor_both": 0.526,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 16,
+    "mean": 2.258,
+    "lo": 1.445,
+    "hi": 3.071,
+    "fold": 4.78,
+    "fold_lo": 2.72,
+    "fold_hi": 8.4,
+    "tau": 1.168,
+    "share_positive": 0.875,
+    "share_negative": 0.125,
+    "L_min": -0.69,
+    "L_max": 5.67,
+    "floor_malignant": 0.75,
+    "floor_other": 0.438,
+    "floor_both": 0.312,
+    "floor_neither": 0.125,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 16,
+    "mean": -0.661,
+    "lo": -1.817,
+    "hi": 0.494,
+    "fold": 0.63,
+    "fold_lo": 0.28,
+    "fold_hi": 1.41,
+    "tau": 1.946,
+    "share_positive": 0.438,
+    "share_negative": 0.562,
+    "L_min": -4.24,
+    "L_max": 2.97,
+    "floor_malignant": 0.562,
+    "floor_other": 0.875,
+    "floor_both": 0.438,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 11,
+    "mean": 2.335,
+    "lo": 0.885,
+    "hi": 3.784,
+    "fold": 5.04,
+    "fold_lo": 1.85,
+    "fold_hi": 13.78,
+    "tau": 1.588,
+    "share_positive": 0.727,
+    "share_negative": 0.273,
+    "L_min": -0.55,
+    "L_max": 5.98,
+    "floor_malignant": 0.727,
+    "floor_other": 0.091,
+    "floor_both": 0.091,
+    "floor_neither": 0.273,
+    "cls": null
+   }
+  },
+  "CXCR4": {
+   "mural": {
+    "k": 10,
+    "mean": -1.318,
+    "lo": -2.138,
+    "hi": -0.499,
+    "fold": 0.4,
+    "fold_lo": 0.23,
+    "fold_hi": 0.71,
+    "tau": 1.031,
+    "share_positive": 0.1,
+    "share_negative": 0.9,
+    "L_min": -2.96,
+    "L_max": 0.73,
+    "floor_malignant": 0.1,
+    "floor_other": 0.1,
+    "floor_both": 0.0,
+    "floor_neither": 0.8,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 20,
+    "mean": -4.323,
+    "lo": -5.137,
+    "hi": -3.508,
+    "fold": 0.05,
+    "fold_lo": 0.03,
+    "fold_hi": 0.09,
+    "tau": 1.631,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -6.61,
+    "L_max": -1.09,
+    "floor_malignant": 0.0,
+    "floor_other": 0.85,
+    "floor_both": 0.0,
+    "floor_neither": 0.15,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": -5.134,
+    "lo": -5.644,
+    "hi": -4.624,
+    "fold": 0.03,
+    "fold_lo": 0.02,
+    "fold_hi": 0.04,
+    "tau": 1.021,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -8.8,
+    "L_max": -2.92,
+    "floor_malignant": 0.045,
+    "floor_other": 1.0,
+    "floor_both": 0.045,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": -2.052,
+    "lo": -2.629,
+    "hi": -1.475,
+    "fold": 0.24,
+    "fold_lo": 0.16,
+    "fold_hi": 0.36,
+    "tau": 0.895,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -4.91,
+    "L_max": -0.64,
+    "floor_malignant": 0.0,
+    "floor_other": 0.941,
+    "floor_both": 0.0,
+    "floor_neither": 0.059,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": -7.038,
+    "lo": -7.821,
+    "hi": -6.256,
+    "fold": 0.01,
+    "fold_lo": 0.0,
+    "fold_hi": 0.01,
+    "tau": 1.158,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -9.34,
+    "L_max": -4.74,
+    "floor_malignant": 0.0,
+    "floor_other": 1.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.0,
+    "cls": null
+   }
+  },
+  "IL1A": {
+   "mural": {
+    "k": 4,
+    "mean": -0.834,
+    "lo": -4.712,
+    "hi": 3.043,
+    "fold": 0.56,
+    "fold_lo": 0.04,
+    "fold_hi": 8.24,
+    "tau": 1.692,
+    "share_positive": 0.25,
+    "share_negative": 0.75,
+    "L_min": -3.83,
+    "L_max": 2.81,
+    "floor_malignant": 0.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 1.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 6,
+    "mean": 0.562,
+    "lo": -0.906,
+    "hi": 2.03,
+    "fold": 1.48,
+    "fold_lo": 0.53,
+    "fold_hi": 4.08,
+    "tau": 0.0,
+    "share_positive": 0.833,
+    "share_negative": 0.167,
+    "L_min": -1.58,
+    "L_max": 4.2,
+    "floor_malignant": 0.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 1.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 14,
+    "mean": -5.789,
+    "lo": -6.679,
+    "hi": -4.899,
+    "fold": 0.02,
+    "fold_lo": 0.01,
+    "fold_hi": 0.03,
+    "tau": 1.083,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -7.94,
+    "L_max": -2.78,
+    "floor_malignant": 0.0,
+    "floor_other": 1.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 8,
+    "mean": -1.113,
+    "lo": -2.288,
+    "hi": 0.061,
+    "fold": 0.46,
+    "fold_lo": 0.2,
+    "fold_hi": 1.04,
+    "tau": 0.945,
+    "share_positive": 0.125,
+    "share_negative": 0.875,
+    "L_min": -3.88,
+    "L_max": 0.86,
+    "floor_malignant": 0.0,
+    "floor_other": 0.75,
+    "floor_both": 0.0,
+    "floor_neither": 0.25,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 6,
+    "mean": -0.355,
+    "lo": -1.118,
+    "hi": 0.407,
+    "fold": 0.78,
+    "fold_lo": 0.46,
+    "fold_hi": 1.33,
+    "tau": 0.0,
+    "share_positive": 0.167,
+    "share_negative": 0.833,
+    "L_min": -3.01,
+    "L_max": 0.58,
+    "floor_malignant": 0.0,
+    "floor_other": 0.167,
+    "floor_both": 0.0,
+    "floor_neither": 0.833,
+    "cls": null
+   }
+  },
+  "IL1B": {
+   "mural": {
+    "k": 9,
+    "mean": -0.663,
+    "lo": -1.231,
+    "hi": -0.095,
+    "fold": 0.63,
+    "fold_lo": 0.43,
+    "fold_hi": 0.94,
+    "tau": 0.109,
+    "share_positive": 0.222,
+    "share_negative": 0.778,
+    "L_min": -2.43,
+    "L_max": 1.93,
+    "floor_malignant": 0.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 1.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 16,
+    "mean": -0.271,
+    "lo": -1.15,
+    "hi": 0.609,
+    "fold": 0.83,
+    "fold_lo": 0.45,
+    "fold_hi": 1.52,
+    "tau": 1.3,
+    "share_positive": 0.438,
+    "share_negative": 0.562,
+    "L_min": -3.62,
+    "L_max": 2.46,
+    "floor_malignant": 0.062,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.938,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": -6.703,
+    "lo": -7.323,
+    "hi": -6.083,
+    "fold": 0.01,
+    "fold_lo": 0.01,
+    "fold_hi": 0.01,
+    "tau": 1.15,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -8.69,
+    "L_max": -2.77,
+    "floor_malignant": 0.045,
+    "floor_other": 1.0,
+    "floor_both": 0.045,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 15,
+    "mean": -1.11,
+    "lo": -2.269,
+    "hi": 0.049,
+    "fold": 0.46,
+    "fold_lo": 0.21,
+    "fold_hi": 1.03,
+    "tau": 1.586,
+    "share_positive": 0.333,
+    "share_negative": 0.667,
+    "L_min": -6.44,
+    "L_max": 1.94,
+    "floor_malignant": 0.0,
+    "floor_other": 0.667,
+    "floor_both": 0.0,
+    "floor_neither": 0.333,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 12,
+    "mean": -0.987,
+    "lo": -1.792,
+    "hi": -0.181,
+    "fold": 0.5,
+    "fold_lo": 0.29,
+    "fold_hi": 0.88,
+    "tau": 0.908,
+    "share_positive": 0.167,
+    "share_negative": 0.833,
+    "L_min": -3.68,
+    "L_max": 0.6,
+    "floor_malignant": 0.083,
+    "floor_other": 0.333,
+    "floor_both": 0.0,
+    "floor_neither": 0.583,
+    "cls": null
+   }
+  },
+  "IL6": {
+   "mural": {
+    "k": 8,
+    "mean": -3.903,
+    "lo": -6.086,
+    "hi": -1.721,
+    "fold": 0.07,
+    "fold_lo": 0.01,
+    "fold_hi": 0.3,
+    "tau": 2.104,
+    "share_positive": 0.125,
+    "share_negative": 0.875,
+    "L_min": -6.19,
+    "L_max": 0.86,
+    "floor_malignant": 0.25,
+    "floor_other": 0.75,
+    "floor_both": 0.125,
+    "floor_neither": 0.125,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 15,
+    "mean": -3.253,
+    "lo": -4.584,
+    "hi": -1.921,
+    "fold": 0.1,
+    "fold_lo": 0.04,
+    "fold_hi": 0.26,
+    "tau": 2.002,
+    "share_positive": 0.133,
+    "share_negative": 0.867,
+    "L_min": -7.62,
+    "L_max": 1.95,
+    "floor_malignant": 0.267,
+    "floor_other": 0.667,
+    "floor_both": 0.2,
+    "floor_neither": 0.267,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 16,
+    "mean": -3.752,
+    "lo": -4.959,
+    "hi": -2.545,
+    "fold": 0.07,
+    "fold_lo": 0.03,
+    "fold_hi": 0.17,
+    "tau": 2.086,
+    "share_positive": 0.062,
+    "share_negative": 0.938,
+    "L_min": -6.77,
+    "L_max": 0.98,
+    "floor_malignant": 0.25,
+    "floor_other": 0.938,
+    "floor_both": 0.188,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 9,
+    "mean": 0.517,
+    "lo": -0.909,
+    "hi": 1.944,
+    "fold": 1.43,
+    "fold_lo": 0.53,
+    "fold_hi": 3.85,
+    "tau": 1.404,
+    "share_positive": 0.556,
+    "share_negative": 0.444,
+    "L_min": -1.89,
+    "L_max": 2.9,
+    "floor_malignant": 0.333,
+    "floor_other": 0.444,
+    "floor_both": 0.111,
+    "floor_neither": 0.333,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 11,
+    "mean": -1.952,
+    "lo": -3.489,
+    "hi": -0.415,
+    "fold": 0.26,
+    "fold_lo": 0.09,
+    "fold_hi": 0.75,
+    "tau": 1.811,
+    "share_positive": 0.182,
+    "share_negative": 0.818,
+    "L_min": -6.28,
+    "L_max": 2.24,
+    "floor_malignant": 0.273,
+    "floor_other": 0.455,
+    "floor_both": 0.182,
+    "floor_neither": 0.455,
+    "cls": null
+   }
+  },
+  "CXCL8": {
+   "mural": {
+    "k": 9,
+    "mean": -0.171,
+    "lo": -1.141,
+    "hi": 0.8,
+    "fold": 0.89,
+    "fold_lo": 0.45,
+    "fold_hi": 1.74,
+    "tau": 0.905,
+    "share_positive": 0.444,
+    "share_negative": 0.556,
+    "L_min": -2.68,
+    "L_max": 2.15,
+    "floor_malignant": 0.111,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.889,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 17,
+    "mean": -0.374,
+    "lo": -1.005,
+    "hi": 0.257,
+    "fold": 0.77,
+    "fold_lo": 0.5,
+    "fold_hi": 1.2,
+    "tau": 0.945,
+    "share_positive": 0.235,
+    "share_negative": 0.765,
+    "L_min": -2.58,
+    "L_max": 3.25,
+    "floor_malignant": 0.118,
+    "floor_other": 0.176,
+    "floor_both": 0.0,
+    "floor_neither": 0.706,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": -5.73,
+    "lo": -6.466,
+    "hi": -4.995,
+    "fold": 0.02,
+    "fold_lo": 0.01,
+    "fold_hi": 0.03,
+    "tau": 1.069,
+    "share_positive": 0.0,
+    "share_negative": 1.0,
+    "L_min": -10.44,
+    "L_max": -1.29,
+    "floor_malignant": 0.091,
+    "floor_other": 1.0,
+    "floor_both": 0.091,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 16,
+    "mean": -1.6,
+    "lo": -2.829,
+    "hi": -0.37,
+    "fold": 0.33,
+    "fold_lo": 0.14,
+    "fold_hi": 0.77,
+    "tau": 1.621,
+    "share_positive": 0.188,
+    "share_negative": 0.812,
+    "L_min": -7.42,
+    "L_max": 2.58,
+    "floor_malignant": 0.062,
+    "floor_other": 0.875,
+    "floor_both": 0.062,
+    "floor_neither": 0.125,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 12,
+    "mean": -0.477,
+    "lo": -1.466,
+    "hi": 0.513,
+    "fold": 0.72,
+    "fold_lo": 0.36,
+    "fold_hi": 1.43,
+    "tau": 1.087,
+    "share_positive": 0.5,
+    "share_negative": 0.5,
+    "L_min": -3.67,
+    "L_max": 1.27,
+    "floor_malignant": 0.167,
+    "floor_other": 0.5,
+    "floor_both": 0.083,
+    "floor_neither": 0.417,
+    "cls": null
+   }
+  },
+  "DKK1": {
+   "mural": {
+    "k": 9,
+    "mean": 2.283,
+    "lo": 0.539,
+    "hi": 4.028,
+    "fold": 4.87,
+    "fold_lo": 1.45,
+    "fold_hi": 16.32,
+    "tau": 1.964,
+    "share_positive": 0.889,
+    "share_negative": 0.111,
+    "L_min": -1.35,
+    "L_max": 6.19,
+    "floor_malignant": 1.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 17,
+    "mean": 3.189,
+    "lo": 2.339,
+    "hi": 4.039,
+    "fold": 9.12,
+    "fold_lo": 5.06,
+    "fold_hi": 16.44,
+    "tau": 0.909,
+    "share_positive": 0.941,
+    "share_negative": 0.059,
+    "L_min": -1.31,
+    "L_max": 6.2,
+    "floor_malignant": 1.0,
+    "floor_other": 0.059,
+    "floor_both": 0.059,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 18,
+    "mean": 4.505,
+    "lo": 3.438,
+    "hi": 5.573,
+    "fold": 22.71,
+    "fold_lo": 10.83,
+    "fold_hi": 47.59,
+    "tau": 1.166,
+    "share_positive": 0.944,
+    "share_negative": 0.056,
+    "L_min": -0.61,
+    "L_max": 9.68,
+    "floor_malignant": 1.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 15,
+    "mean": 5.019,
+    "lo": 3.766,
+    "hi": 6.271,
+    "fold": 32.42,
+    "fold_lo": 13.6,
+    "fold_hi": 77.24,
+    "tau": 1.066,
+    "share_positive": 0.933,
+    "share_negative": 0.067,
+    "L_min": -0.43,
+    "L_max": 9.12,
+    "floor_malignant": 1.0,
+    "floor_other": 0.067,
+    "floor_both": 0.067,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 12,
+    "mean": 3.637,
+    "lo": 2.639,
+    "hi": 4.635,
+    "fold": 12.44,
+    "fold_lo": 6.23,
+    "fold_hi": 24.85,
+    "tau": 1.111,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 2.07,
+    "L_max": 7.9,
+    "floor_malignant": 1.0,
+    "floor_other": 0.0,
+    "floor_both": 0.0,
+    "floor_neither": 0.0,
+    "cls": null
+   }
+  },
+  "PTK2": {
+   "mural": {
+    "k": 11,
+    "mean": -1.028,
+    "lo": -1.6,
+    "hi": -0.456,
+    "fold": 0.49,
+    "fold_lo": 0.33,
+    "fold_hi": 0.73,
+    "tau": 0.825,
+    "share_positive": 0.182,
+    "share_negative": 0.818,
+    "L_min": -1.91,
+    "L_max": 0.29,
+    "floor_malignant": 1.0,
+    "floor_other": 0.818,
+    "floor_both": 0.818,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "endothelial": {
+    "k": 21,
+    "mean": -1.299,
+    "lo": -1.591,
+    "hi": -1.007,
+    "fold": 0.41,
+    "fold_lo": 0.33,
+    "fold_hi": 0.5,
+    "tau": 0.523,
+    "share_positive": 0.048,
+    "share_negative": 0.952,
+    "L_min": -2.56,
+    "L_max": 1.92,
+    "floor_malignant": 1.0,
+    "floor_other": 0.952,
+    "floor_both": 0.952,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "myeloid": {
+    "k": 22,
+    "mean": 1.778,
+    "lo": 1.455,
+    "hi": 2.102,
+    "fold": 3.43,
+    "fold_lo": 2.74,
+    "fold_hi": 4.29,
+    "tau": 0.655,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.75,
+    "L_max": 3.46,
+    "floor_malignant": 1.0,
+    "floor_other": 0.773,
+    "floor_both": 0.773,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "osteoclast": {
+    "k": 17,
+    "mean": 3.341,
+    "lo": 2.911,
+    "hi": 3.771,
+    "fold": 10.13,
+    "fold_lo": 7.52,
+    "fold_hi": 13.66,
+    "tau": 0.694,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 1.54,
+    "L_max": 4.7,
+    "floor_malignant": 1.0,
+    "floor_other": 0.471,
+    "floor_both": 0.471,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "lymphoid": {
+    "k": 13,
+    "mean": 2.748,
+    "lo": 1.695,
+    "hi": 3.802,
+    "fold": 6.72,
+    "fold_lo": 3.24,
+    "fold_hi": 13.95,
+    "tau": 1.496,
+    "share_positive": 1.0,
+    "share_negative": 0.0,
+    "L_min": 0.08,
+    "L_max": 6.02,
+    "floor_malignant": 1.0,
+    "floor_other": 0.615,
+    "floor_both": 0.615,
+    "floor_neither": 0.0,
+    "cls": null
+   }
+  }
+ },
+ "lead2_reading": "VEGFR2 (KDR) RNA was found in blood-vessel cells and was not above background in malignant cells",
+ "secondary_3": {
+  "LRRC15": {
+   "patients": 22,
+   "highest": {
+    "malignant": 14,
+    "fibroblast": 7,
+    "mural": 1,
+    "endothelial": 0,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "CD276": {
+   "patients": 22,
+   "highest": {
+    "malignant": 2,
+    "fibroblast": 1,
+    "mural": 4,
+    "endothelial": 13,
+    "myeloid": 0,
+    "osteoclast": 2,
+    "lymphoid": 0
+   }
+  },
+  "GPNMB": {
+   "patients": 22,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 0,
+    "myeloid": 20,
+    "osteoclast": 2,
+    "lymphoid": 0
+   }
+  },
+  "PTK7": {
+   "patients": 22,
+   "highest": {
+    "malignant": 10,
+    "fibroblast": 6,
+    "mural": 2,
+    "endothelial": 4,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "KDR": {
+   "patients": 22,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 1,
+    "endothelial": 21,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "PDGFRA": {
+   "patients": 22,
+   "highest": {
+    "malignant": 11,
+    "fibroblast": 8,
+    "mural": 2,
+    "endothelial": 1,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "PDGFRB": {
+   "patients": 22,
+   "highest": {
+    "malignant": 6,
+    "fibroblast": 2,
+    "mural": 11,
+    "endothelial": 2,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 1
+   }
+  },
+  "KIT": {
+   "patients": 20,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 1,
+    "endothelial": 15,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 4
+   }
+  },
+  "VEGFA": {
+   "patients": 22,
+   "highest": {
+    "malignant": 8,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 0,
+    "myeloid": 12,
+    "osteoclast": 2,
+    "lymphoid": 0
+   }
+  },
+  "MET": {
+   "patients": 21,
+   "highest": {
+    "malignant": 1,
+    "fibroblast": 1,
+    "mural": 0,
+    "endothelial": 18,
+    "myeloid": 0,
+    "osteoclast": 1,
+    "lymphoid": 0
+   }
+  },
+  "CXCR4": {
+   "patients": 22,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 1,
+    "myeloid": 8,
+    "osteoclast": 0,
+    "lymphoid": 13
+   }
+  },
+  "IL1A": {
+   "patients": 14,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 0,
+    "myeloid": 14,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "IL1B": {
+   "patients": 22,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 0,
+    "myeloid": 22,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "IL6": {
+   "patients": 19,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 5,
+    "mural": 2,
+    "endothelial": 4,
+    "myeloid": 6,
+    "osteoclast": 0,
+    "lymphoid": 2
+   }
+  },
+  "CXCL8": {
+   "patients": 22,
+   "highest": {
+    "malignant": 0,
+    "fibroblast": 0,
+    "mural": 0,
+    "endothelial": 0,
+    "myeloid": 20,
+    "osteoclast": 2,
+    "lymphoid": 0
+   }
+  },
+  "DKK1": {
+   "patients": 21,
+   "highest": {
+    "malignant": 19,
+    "fibroblast": 0,
+    "mural": 1,
+    "endothelial": 1,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  },
+  "PTK2": {
+   "patients": 22,
+   "highest": {
+    "malignant": 2,
+    "fibroblast": 0,
+    "mural": 6,
+    "endothelial": 14,
+    "myeloid": 0,
+    "osteoclast": 0,
+    "lymphoid": 0
+   }
+  }
+ },
+ "secondary_4": {
+  "LRRC15": {
+   "malignant": {
+    "n": 22,
+    "median": 0.7,
+    "min": 0.05,
+    "max": 0.974
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.217,
+    "min": 0.002,
+    "max": 0.667
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.004,
+    "min": 0.0,
+    "max": 0.301
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.026
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.011,
+    "min": 0.0,
+    "max": 0.086
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.086
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.008
+   }
+  },
+  "CD276": {
+   "malignant": {
+    "n": 22,
+    "median": 0.337,
+    "min": 0.023,
+    "max": 0.853
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.083,
+    "min": 0.004,
+    "max": 0.402
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.024,
+    "min": 0.011,
+    "max": 0.232
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.053,
+    "min": 0.018,
+    "max": 0.258
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.097,
+    "min": 0.011,
+    "max": 0.611
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.21,
+    "min": 0.006,
+    "max": 0.654
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.019
+   }
+  },
+  "GPNMB": {
+   "malignant": {
+    "n": 22,
+    "median": 0.148,
+    "min": 0.009,
+    "max": 0.662
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.037,
+    "min": 0.014,
+    "max": 0.304
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.006,
+    "min": 0.001,
+    "max": 0.039
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.018
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.384,
+    "min": 0.148,
+    "max": 0.907
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.249,
+    "min": 0.006,
+    "max": 0.537
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.002,
+    "min": 0.001,
+    "max": 0.014
+   }
+  },
+  "PTK7": {
+   "malignant": {
+    "n": 22,
+    "median": 0.719,
+    "min": 0.033,
+    "max": 0.917
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.097,
+    "min": 0.003,
+    "max": 0.456
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.021,
+    "min": 0.005,
+    "max": 0.268
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.03,
+    "min": 0.001,
+    "max": 0.229
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.012,
+    "min": 0.0,
+    "max": 0.07
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.012,
+    "min": 0.0,
+    "max": 0.062
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.006,
+    "min": 0.0,
+    "max": 0.011
+   }
+  },
+  "KDR": {
+   "malignant": {
+    "n": 22,
+    "median": 0.033,
+    "min": 0.0,
+    "max": 0.398
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.006,
+    "min": 0.0,
+    "max": 0.073
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.006,
+    "min": 0.0,
+    "max": 0.808
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.881,
+    "min": 0.542,
+    "max": 0.968
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.018,
+    "min": 0.0,
+    "max": 0.084
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.01,
+    "min": 0.0,
+    "max": 0.08
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.017
+   }
+  },
+  "PDGFRA": {
+   "malignant": {
+    "n": 22,
+    "median": 0.64,
+    "min": 0.046,
+    "max": 0.971
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.263,
+    "min": 0.01,
+    "max": 0.692
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.014,
+    "min": 0.001,
+    "max": 0.138
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.006,
+    "min": 0.0,
+    "max": 0.028
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.077
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.014,
+    "min": 0.001,
+    "max": 0.073
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.009
+   }
+  },
+  "PDGFRB": {
+   "malignant": {
+    "n": 22,
+    "median": 0.438,
+    "min": 0.007,
+    "max": 0.909
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.242,
+    "min": 0.012,
+    "max": 0.762
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.233,
+    "min": 0.05,
+    "max": 0.712
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.011,
+    "min": 0.0,
+    "max": 0.187
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.119
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.007,
+    "min": 0.0,
+    "max": 0.054
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.004,
+    "min": 0.0,
+    "max": 0.183
+   }
+  },
+  "KIT": {
+   "malignant": {
+    "n": 22,
+    "median": 0.058,
+    "min": 0.0,
+    "max": 0.849
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.011,
+    "min": 0.0,
+    "max": 0.138
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.008,
+    "min": 0.0,
+    "max": 0.471
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.35,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.043,
+    "min": 0.0,
+    "max": 0.733
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.068,
+    "min": 0.0,
+    "max": 0.5
+   }
+  },
+  "VEGFA": {
+   "malignant": {
+    "n": 22,
+    "median": 0.369,
+    "min": 0.02,
+    "max": 0.918
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.042,
+    "min": 0.004,
+    "max": 0.419
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.007,
+    "min": 0.001,
+    "max": 0.095
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.021
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.152,
+    "min": 0.01,
+    "max": 0.888
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.083,
+    "min": 0.004,
+    "max": 0.664
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.004,
+    "min": 0.001,
+    "max": 0.01
+   }
+  },
+  "MET": {
+   "malignant": {
+    "n": 22,
+    "median": 0.406,
+    "min": 0.0,
+    "max": 0.883
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.112
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.071
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.152,
+    "min": 0.0,
+    "max": 0.87
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.017,
+    "min": 0.0,
+    "max": 0.194
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.214,
+    "min": 0.003,
+    "max": 1.0
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.023
+   }
+  },
+  "CXCR4": {
+   "malignant": {
+    "n": 22,
+    "median": 0.04,
+    "min": 0.001,
+    "max": 0.354
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.011,
+    "min": 0.002,
+    "max": 0.067
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.01,
+    "min": 0.001,
+    "max": 0.043
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.06,
+    "min": 0.003,
+    "max": 0.321
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.521,
+    "min": 0.099,
+    "max": 0.855
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.053,
+    "min": 0.003,
+    "max": 0.26
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.336,
+    "min": 0.072,
+    "max": 0.743
+   }
+  },
+  "IL1A": {
+   "malignant": {
+    "n": 20,
+    "median": 0.03,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "fibroblast": {
+    "n": 9,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.044
+   },
+   "mural": {
+    "n": 10,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.015
+   },
+   "endothelial": {
+    "n": 19,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.045
+   },
+   "myeloid": {
+    "n": 20,
+    "median": 0.883,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "osteoclast": {
+    "n": 16,
+    "median": 0.063,
+    "min": 0.0,
+    "max": 0.5
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.054
+   }
+  },
+  "IL1B": {
+   "malignant": {
+    "n": 22,
+    "median": 0.022,
+    "min": 0.0,
+    "max": 0.306
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.04
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.02
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.013
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.915,
+    "min": 0.151,
+    "max": 0.985
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.017,
+    "min": 0.0,
+    "max": 0.092
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.003,
+    "min": 0.001,
+    "max": 0.079
+   }
+  },
+  "IL6": {
+   "malignant": {
+    "n": 22,
+    "median": 0.039,
+    "min": 0.0,
+    "max": 0.477
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.302,
+    "min": 0.012,
+    "max": 0.699
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.037,
+    "min": 0.0,
+    "max": 0.217
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.055,
+    "min": 0.0,
+    "max": 0.627
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.336,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.01,
+    "min": 0.0,
+    "max": 0.055
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.015,
+    "min": 0.0,
+    "max": 0.6
+   }
+  },
+  "CXCL8": {
+   "malignant": {
+    "n": 22,
+    "median": 0.027,
+    "min": 0.0,
+    "max": 0.664
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.013,
+    "min": 0.0,
+    "max": 0.071
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.056
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.071
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.878,
+    "min": 0.143,
+    "max": 0.98
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.037,
+    "min": 0.001,
+    "max": 0.419
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.004,
+    "min": 0.0,
+    "max": 0.008
+   }
+  },
+  "DKK1": {
+   "malignant": {
+    "n": 22,
+    "median": 0.839,
+    "min": 0.064,
+    "max": 0.989
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.011,
+    "min": 0.0,
+    "max": 0.235
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.004,
+    "min": 0.0,
+    "max": 0.077
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.002,
+    "min": 0.0,
+    "max": 0.25
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.005,
+    "min": 0.0,
+    "max": 0.067
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.213
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.01
+   }
+  },
+  "PTK2": {
+   "malignant": {
+    "n": 22,
+    "median": 0.527,
+    "min": 0.039,
+    "max": 0.902
+   },
+   "fibroblast": {
+    "n": 10,
+    "median": 0.049,
+    "min": 0.001,
+    "max": 0.234
+   },
+   "mural": {
+    "n": 11,
+    "median": 0.038,
+    "min": 0.017,
+    "max": 0.497
+   },
+   "endothelial": {
+    "n": 21,
+    "median": 0.088,
+    "min": 0.0,
+    "max": 0.651
+   },
+   "myeloid": {
+    "n": 22,
+    "median": 0.058,
+    "min": 0.005,
+    "max": 0.297
+   },
+   "osteoclast": {
+    "n": 17,
+    "median": 0.013,
+    "min": 0.001,
+    "max": 0.113
+   },
+   "lymphoid": {
+    "n": 13,
+    "median": 0.004,
+    "min": 0.001,
+    "max": 0.03
+   }
+  }
+ },
+ "extra_condition": {
+  "LRRC15": {
+   "malignant_highest_in_most": true,
+   "comparisons_with_8": 5,
+   "all_above_0": true,
+   "holds": true
+  },
+  "CD276": {
+   "malignant_highest_in_most": false,
+   "comparisons_with_8": 5,
+   "all_above_0": false,
+   "holds": false
+  }
+ },
+ "secondary_5": {
+  "LRRC15": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.027,
+    "min": 0.0,
+    "max": 0.352
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.025
+   },
+   "patients_above_ambient": 20
+  },
+  "CD276": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.071,
+    "min": 0.007,
+    "max": 0.136
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.009,
+    "min": 0.002,
+    "max": 0.067
+   },
+   "patients_above_ambient": 22
+  },
+  "GPNMB": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.042,
+    "min": 0.002,
+    "max": 0.232
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.024,
+    "min": 0.005,
+    "max": 0.071
+   },
+   "patients_above_ambient": 16
+  },
+  "PTK7": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.045,
+    "min": 0.012,
+    "max": 0.304
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.003,
+    "min": 0.001,
+    "max": 0.052
+   },
+   "patients_above_ambient": 22
+  },
+  "KDR": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.007
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.02
+   },
+   "patients_above_ambient": 3
+  },
+  "PDGFRA": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.059,
+    "min": 0.003,
+    "max": 0.306
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.004,
+    "min": 0.0,
+    "max": 0.086
+   },
+   "patients_above_ambient": 21
+  },
+  "PDGFRB": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.05,
+    "min": 0.0,
+    "max": 0.18
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.005,
+    "min": 0.001,
+    "max": 0.175
+   },
+   "patients_above_ambient": 18
+  },
+  "KIT": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.007
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.004
+   },
+   "patients_above_ambient": 13
+  },
+  "VEGFA": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.094,
+    "min": 0.01,
+    "max": 0.498
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.017,
+    "min": 0.002,
+    "max": 0.359
+   },
+   "patients_above_ambient": 21
+  },
+  "MET": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.003,
+    "min": 0.0,
+    "max": 0.065
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.008
+   },
+   "patients_above_ambient": 15
+  },
+  "CXCR4": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.008,
+    "min": 0.0,
+    "max": 0.039
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.013,
+    "min": 0.002,
+    "max": 0.134
+   },
+   "patients_above_ambient": 8
+  },
+  "IL1A": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.004
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.006
+   },
+   "patients_above_ambient": 2
+  },
+  "IL1B": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.072
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.004,
+    "min": 0.001,
+    "max": 0.242
+   },
+   "patients_above_ambient": 2
+  },
+  "IL6": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.014
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.01
+   },
+   "patients_above_ambient": 9
+  },
+  "CXCL8": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.015,
+    "min": 0.0,
+    "max": 0.103
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.012,
+    "min": 0.0,
+    "max": 0.222
+   },
+   "patients_above_ambient": 5
+  },
+  "DKK1": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.015,
+    "min": 0.0,
+    "max": 0.231
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.001,
+    "min": 0.0,
+    "max": 0.094
+   },
+   "patients_above_ambient": 21
+  },
+  "PTK2": {
+   "patients": 22,
+   "share_with_read": {
+    "n": 22,
+    "median": 0.042,
+    "min": 0.004,
+    "max": 0.252
+   },
+   "ambient_expected": {
+    "n": 22,
+    "median": 0.004,
+    "min": 0.001,
+    "max": 0.067
+   },
+   "patients_above_ambient": 22
+  }
+ },
+ "secondary_6": {
+  "LRRC15": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "CD276": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "GPNMB": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 2
+  },
+  "PTK7": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "KDR": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "PDGFRA": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 2
+  },
+  "PDGFRB": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 6
+  },
+  "KIT": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "VEGFA": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 2
+  },
+  "MET": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "CXCR4": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 2
+  },
+  "IL1A": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "IL1B": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 3
+  },
+  "IL6": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  },
+  "CXCL8": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 4
+  },
+  "DKK1": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 8
+  },
+  "PTK2": {
+   "patients": 22,
+   "patients_zero_share_20_points_above_expected": 0
+  }
+ },
+ "secondary_8": {
+  "LRRC15": {
+   "lesion": {
+    "lung metastasis": {
+     "n": 3,
+     "min": 0.9,
+     "max": 3.46
+    },
+    "primary": {
+     "n": 8,
+     "min": -2.56,
+     "max": 2.09
+    },
+    "recurrence": {
+     "n": 2
+    }
+   },
+   "chemo": {
+    "in the record, timing not stated": {
+     "n": 1
+    },
+    "no": {
+     "n": 4,
+     "min": -2.56,
+     "max": -0.82
+    },
+    "not stated": {
+     "n": 2
+    },
+    "yes": {
+     "n": 6,
+     "min": -2.42,
+     "max": 2.09
+    }
+   },
+   "cohort": {
+    "GSE152048": {
+     "n": 5,
+     "min": -2.42,
+     "max": 2.09
+    },
+    "GSE162454": {
+     "n": 3,
+     "min": -2.56,
+     "max": -1.39
+    },
+    "GSE270231": {
+     "n": 2
+    },
+    "GSE318840": {
+     "n": 3,
+     "min": -3.44,
+     "max": 1.86
+    }
+   },
+   "method": {
+    "files also list chromatin peaks": {
+     "n": 1
+    },
+    "whole cells, 3' RNA": {
+     "n": 9,
+     "min": -2.56,
+     "max": 2.44
+    },
+    "whole cells, probe-based": {
+     "n": 3,
+     "min": -3.44,
+     "max": 1.86
+    }
+   }
+  },
+  "CD276": {
+   "lesion": {
+    "lung metastasis": {
+     "n": 3,
+     "min": -1.3,
+     "max": 1.69
+    },
+    "primary": {
+     "n": 8,
+     "min": -1.26,
+     "max": 1.03
+    },
+    "recurrence": {
+     "n": 2
+    }
+   },
+   "chemo": {
+    "in the record, timing not stated": {
+     "n": 1
+    },
+    "no": {
+     "n": 4,
+     "min": -1.03,
+     "max": 0.23
+    },
+    "not stated": {
+     "n": 2
+    },
+    "yes": {
+     "n": 6,
+     "min": -2.76,
+     "max": 1.03
+    }
+   },
+   "cohort": {
+    "GSE152048": {
+     "n": 5,
+     "min": -2.76,
+     "max": 1.03
+    },
+    "GSE162454": {
+     "n": 3,
+     "min": -1.03,
+     "max": 0.23
+    },
+    "GSE270231": {
+     "n": 2
+    },
+    "GSE318840": {
+     "n": 3,
+     "min": -1.03,
+     "max": 0.13
+    }
+   },
+   "method": {
+    "files also list chromatin peaks": {
+     "n": 1
+    },
+    "whole cells, 3' RNA": {
+     "n": 9,
+     "min": -2.76,
+     "max": 1.69
+    },
+    "whole cells, probe-based": {
+     "n": 3,
+     "min": -1.03,
+     "max": 0.13
+    }
+   }
+  }
+ },
+ "secondary_9": {
+  "LRRC15": {
+   "never-used patients only": {
+    "k": 5,
+    "mean": -1.762,
+    "lo": -3.97,
+    "hi": 0.447,
+    "fold": 0.29,
+    "fold_lo": 0.06,
+    "fold_hi": 1.36,
+    "tau": 1.051,
+    "share_positive": 0.2,
+    "share_negative": 0.8,
+    "L_min": -3.44,
+    "L_max": 0.39,
+    "floor_malignant": 1.0,
+    "floor_other": 1.0,
+    "floor_both": 1.0,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "all lesions, lung metastases included": {
+    "k": 13,
+    "mean": -0.36,
+    "lo": -1.901,
+    "hi": 1.181,
+    "fold": 0.78,
+    "fold_lo": 0.27,
+    "fold_hi": 2.27,
+    "tau": 1.466,
+    "share_positive": 0.462,
+    "share_negative": 0.538,
+    "L_min": -3.44,
+    "L_max": 3.46,
+    "floor_malignant": 0.923,
+    "floor_other": 0.615,
+    "floor_both": 0.615,
+    "floor_neither": 0.077,
+    "cls": "undetermined"
+   },
+   "primary tumours only": {
+    "k": 8,
+    "mean": -0.959,
+    "lo": -2.742,
+    "hi": 0.824,
+    "fold": 0.51,
+    "fold_lo": 0.15,
+    "fold_hi": 1.77,
+    "tau": 1.063,
+    "share_positive": 0.25,
+    "share_negative": 0.75,
+    "L_min": -2.56,
+    "L_max": 2.09,
+    "floor_malignant": 0.875,
+    "floor_other": 0.75,
+    "floor_both": 0.75,
+    "floor_neither": 0.125,
+    "cls": "undetermined"
+   },
+   "method A calls alone": {
+    "k": 10,
+    "mean": -1.03,
+    "lo": -2.557,
+    "hi": 0.498,
+    "fold": 0.49,
+    "fold_lo": 0.17,
+    "fold_hi": 1.41,
+    "tau": 1.214,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.4,
+    "L_max": 2.0,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "method B calls alone": {
+    "k": 11,
+    "mean": -1.116,
+    "lo": -2.572,
+    "hi": 0.34,
+    "fold": 0.46,
+    "fold_lo": 0.17,
+    "fold_hi": 1.27,
+    "tau": 1.246,
+    "share_positive": 0.273,
+    "share_negative": 0.727,
+    "L_min": -3.45,
+    "L_max": 2.13,
+    "floor_malignant": 1.0,
+    "floor_other": 0.818,
+    "floor_both": 0.818,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "fibroblasts and mural cells pooled": {
+    "k": 14,
+    "mean": -0.353,
+    "lo": -1.957,
+    "hi": 1.251,
+    "fold": 0.78,
+    "fold_lo": 0.26,
+    "fold_hi": 2.38,
+    "tau": 1.513,
+    "share_positive": 0.429,
+    "share_negative": 0.571,
+    "L_min": -3.44,
+    "L_max": 4.24,
+    "floor_malignant": 0.929,
+    "floor_other": 0.571,
+    "floor_both": 0.571,
+    "floor_neither": 0.071,
+    "cls": "undetermined"
+   },
+   "fibroblasts with muscle-class cells added back": {
+    "k": 10,
+    "mean": -1.053,
+    "lo": -2.591,
+    "hi": 0.484,
+    "fold": 0.48,
+    "fold_lo": 0.17,
+    "fold_hi": 1.4,
+    "tau": 1.201,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.38,
+    "L_max": 2.09,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "ambient-corrected L": {
+    "k": 10,
+    "mean": -1.305,
+    "lo": -3.288,
+    "hi": 0.677,
+    "fold": 0.4,
+    "fold_lo": 0.1,
+    "fold_hi": 1.6,
+    "tau": 1.364,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.95,
+    "L_max": 5.36,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "leaving out GSE152048": {
+    "k": 6,
+    "mean": -1.381,
+    "lo": -3.691,
+    "hi": 0.93,
+    "fold": 0.38,
+    "fold_lo": 0.08,
+    "fold_hi": 1.91,
+    "tau": 1.221,
+    "share_positive": 0.167,
+    "share_negative": 0.833,
+    "L_min": -3.44,
+    "L_max": 1.86,
+    "floor_malignant": 0.833,
+    "floor_other": 0.833,
+    "floor_both": 0.833,
+    "floor_neither": 0.167,
+    "cls": null
+   },
+   "leaving out GSE162454": {
+    "k": 7,
+    "mean": -0.626,
+    "lo": -3.015,
+    "hi": 1.763,
+    "fold": 0.65,
+    "fold_lo": 0.12,
+    "fold_hi": 3.39,
+    "tau": 1.759,
+    "share_positive": 0.429,
+    "share_negative": 0.571,
+    "L_min": -3.44,
+    "L_max": 2.09,
+    "floor_malignant": 0.857,
+    "floor_other": 0.714,
+    "floor_both": 0.714,
+    "floor_neither": 0.143,
+    "cls": null
+   },
+   "leaving out GSE299023": {
+    "k": 10,
+    "mean": -1.064,
+    "lo": -2.621,
+    "hi": 0.493,
+    "fold": 0.48,
+    "fold_lo": 0.16,
+    "fold_hi": 1.41,
+    "tau": 1.168,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.44,
+    "L_max": 2.09,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "leaving out GSE318840": {
+    "k": 7,
+    "mean": -1.216,
+    "lo": -3.005,
+    "hi": 0.574,
+    "fold": 0.43,
+    "fold_lo": 0.12,
+    "fold_hi": 1.49,
+    "tau": 0.913,
+    "share_positive": 0.286,
+    "share_negative": 0.714,
+    "L_min": -2.56,
+    "L_max": 2.09,
+    "floor_malignant": 1.0,
+    "floor_other": 0.857,
+    "floor_both": 0.857,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "leaving out patients with fewer than two reference classes": {
+    "k": 9,
+    "mean": -1.244,
+    "lo": -2.95,
+    "hi": 0.461,
+    "fold": 0.42,
+    "fold_lo": 0.13,
+    "fold_hi": 1.38,
+    "tau": 1.076,
+    "share_positive": 0.222,
+    "share_negative": 0.778,
+    "L_min": -3.44,
+    "L_max": 2.09,
+    "floor_malignant": 0.889,
+    "floor_other": 0.778,
+    "floor_both": 0.778,
+    "floor_neither": 0.111,
+    "cls": "undetermined"
+   },
+   "without the 10-read minimum": {
+    "k": 10,
+    "mean": -1.064,
+    "lo": -2.621,
+    "hi": 0.493,
+    "fold": 0.48,
+    "fold_lo": 0.16,
+    "fold_hi": 1.41,
+    "tau": 1.168,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.44,
+    "L_max": 2.09,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "L re-centred on the patient's median over the 11 C5 genes": {
+    "k": 10,
+    "mean": -1.319,
+    "lo": -3.078,
+    "hi": 0.441,
+    "fold": 0.4,
+    "fold_lo": 0.12,
+    "fold_hi": 1.36,
+    "tau": 1.398,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -3.76,
+    "L_max": 2.1,
+    "floor_malignant": 0.9,
+    "floor_other": 0.8,
+    "floor_both": 0.8,
+    "floor_neither": 0.1,
+    "cls": "undetermined"
+   },
+   "unweighted t-test": {
+    "k": 10,
+    "mean": -0.988,
+    "p": 0.1296
+   },
+   "sign test": {
+    "k": 10,
+    "positive": 3,
+    "p": 0.3438
+   }
+  },
+  "CD276": {
+   "never-used patients only": {
+    "k": 5,
+    "mean": -0.721,
+    "lo": -3.012,
+    "hi": 1.569,
+    "fold": 0.61,
+    "fold_lo": 0.12,
+    "fold_hi": 2.97,
+    "tau": 1.461,
+    "share_positive": 0.4,
+    "share_negative": 0.6,
+    "L_min": -2.76,
+    "L_max": 0.23,
+    "floor_malignant": 1.0,
+    "floor_other": 1.0,
+    "floor_both": 1.0,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "all lesions, lung metastases included": {
+    "k": 13,
+    "mean": -0.377,
+    "lo": -1.202,
+    "hi": 0.447,
+    "fold": 0.77,
+    "fold_lo": 0.43,
+    "fold_hi": 1.36,
+    "tau": 1.137,
+    "share_positive": 0.385,
+    "share_negative": 0.615,
+    "L_min": -2.76,
+    "L_max": 1.69,
+    "floor_malignant": 0.923,
+    "floor_other": 0.846,
+    "floor_both": 0.769,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "primary tumours only": {
+    "k": 8,
+    "mean": -0.377,
+    "lo": -1.146,
+    "hi": 0.391,
+    "fold": 0.77,
+    "fold_lo": 0.45,
+    "fold_hi": 1.31,
+    "tau": 0.708,
+    "share_positive": 0.25,
+    "share_negative": 0.75,
+    "L_min": -1.26,
+    "L_max": 1.03,
+    "floor_malignant": 0.875,
+    "floor_other": 0.875,
+    "floor_both": 0.75,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "method A calls alone": {
+    "k": 10,
+    "mean": -0.547,
+    "lo": -1.515,
+    "hi": 0.42,
+    "fold": 0.68,
+    "fold_lo": 0.35,
+    "fold_hi": 1.34,
+    "tau": 1.12,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -2.69,
+    "L_max": 1.02,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "method B calls alone": {
+    "k": 11,
+    "mean": -0.739,
+    "lo": -1.682,
+    "hi": 0.205,
+    "fold": 0.6,
+    "fold_lo": 0.31,
+    "fold_hi": 1.15,
+    "tau": 1.167,
+    "share_positive": 0.273,
+    "share_negative": 0.727,
+    "L_min": -2.76,
+    "L_max": 0.94,
+    "floor_malignant": 1.0,
+    "floor_other": 0.909,
+    "floor_both": 0.909,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "fibroblasts and mural cells pooled": {
+    "k": 14,
+    "mean": -0.947,
+    "lo": -1.716,
+    "hi": -0.178,
+    "fold": 0.52,
+    "fold_lo": 0.3,
+    "fold_hi": 0.88,
+    "tau": 1.122,
+    "share_positive": 0.214,
+    "share_negative": 0.786,
+    "L_min": -2.78,
+    "L_max": 0.33,
+    "floor_malignant": 0.857,
+    "floor_other": 0.857,
+    "floor_both": 0.714,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "fibroblasts with muscle-class cells added back": {
+    "k": 10,
+    "mean": -0.545,
+    "lo": -1.501,
+    "hi": 0.412,
+    "fold": 0.69,
+    "fold_lo": 0.35,
+    "fold_hi": 1.33,
+    "tau": 1.105,
+    "share_positive": 0.4,
+    "share_negative": 0.6,
+    "L_min": -2.76,
+    "L_max": 1.03,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "ambient-corrected L": {
+    "k": 10,
+    "mean": -0.652,
+    "lo": -2.0,
+    "hi": 0.697,
+    "fold": 0.64,
+    "fold_lo": 0.25,
+    "fold_hi": 1.62,
+    "tau": 1.162,
+    "share_positive": 0.2,
+    "share_negative": 0.8,
+    "L_min": -2.85,
+    "L_max": 6.41,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "leaving out GSE152048": {
+    "k": 6,
+    "mean": -0.336,
+    "lo": -1.108,
+    "hi": 0.436,
+    "fold": 0.79,
+    "fold_lo": 0.46,
+    "fold_hi": 1.35,
+    "tau": 0.579,
+    "share_positive": 0.333,
+    "share_negative": 0.667,
+    "L_min": -1.03,
+    "L_max": 0.23,
+    "floor_malignant": 0.833,
+    "floor_other": 1.0,
+    "floor_both": 0.833,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "leaving out GSE162454": {
+    "k": 7,
+    "mean": -0.664,
+    "lo": -2.038,
+    "hi": 0.71,
+    "fold": 0.63,
+    "fold_lo": 0.24,
+    "fold_hi": 1.64,
+    "tau": 1.199,
+    "share_positive": 0.286,
+    "share_negative": 0.714,
+    "L_min": -2.76,
+    "L_max": 1.03,
+    "floor_malignant": 0.857,
+    "floor_other": 0.857,
+    "floor_both": 0.714,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "leaving out GSE299023": {
+    "k": 10,
+    "mean": -0.56,
+    "lo": -1.552,
+    "hi": 0.432,
+    "fold": 0.68,
+    "fold_lo": 0.34,
+    "fold_hi": 1.35,
+    "tau": 1.149,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -2.76,
+    "L_max": 1.03,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "leaving out GSE318840": {
+    "k": 7,
+    "mean": -0.651,
+    "lo": -2.062,
+    "hi": 0.76,
+    "fold": 0.64,
+    "fold_lo": 0.24,
+    "fold_hi": 1.69,
+    "tau": 1.236,
+    "share_positive": 0.286,
+    "share_negative": 0.714,
+    "L_min": -2.76,
+    "L_max": 1.03,
+    "floor_malignant": 1.0,
+    "floor_other": 0.857,
+    "floor_both": 0.857,
+    "floor_neither": 0.0,
+    "cls": null
+   },
+   "leaving out patients with fewer than two reference classes": {
+    "k": 9,
+    "mean": -0.318,
+    "lo": -0.997,
+    "hi": 0.36,
+    "fold": 0.8,
+    "fold_lo": 0.5,
+    "fold_hi": 1.28,
+    "tau": 0.707,
+    "share_positive": 0.333,
+    "share_negative": 0.667,
+    "L_min": -1.26,
+    "L_max": 1.03,
+    "floor_malignant": 0.889,
+    "floor_other": 0.889,
+    "floor_both": 0.778,
+    "floor_neither": 0.0,
+    "cls": "both"
+   },
+   "without the 10-read minimum": {
+    "k": 10,
+    "mean": -0.56,
+    "lo": -1.552,
+    "hi": 0.432,
+    "fold": 0.68,
+    "fold_lo": 0.34,
+    "fold_hi": 1.35,
+    "tau": 1.149,
+    "share_positive": 0.3,
+    "share_negative": 0.7,
+    "L_min": -2.76,
+    "L_max": 1.03,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "L re-centred on the patient's median over the 11 C5 genes": {
+    "k": 10,
+    "mean": -0.838,
+    "lo": -1.687,
+    "hi": 0.011,
+    "fold": 0.56,
+    "fold_lo": 0.31,
+    "fold_hi": 1.01,
+    "tau": 0.892,
+    "share_positive": 0.1,
+    "share_negative": 0.9,
+    "L_min": -2.43,
+    "L_max": 1.04,
+    "floor_malignant": 0.9,
+    "floor_other": 0.9,
+    "floor_both": 0.8,
+    "floor_neither": 0.0,
+    "cls": "undetermined"
+   },
+   "unweighted t-test": {
+    "k": 10,
+    "mean": -0.547,
+    "p": 0.1312
+   },
+   "sign test": {
+    "k": 10,
+    "positive": 3,
+    "p": 0.3438
+   }
+  }
+ },
+ "secondary_10": {
+  "genes_with_8": 11883,
+  "all_genes_median": 0.053,
+  "percentile": {
+   "LRRC15": 11.2,
+   "CD276": 21.6,
+   "GPNMB": 11.1,
+   "PTK7": 49.2,
+   "KDR": null,
+   "PDGFRA": 6.1,
+   "PDGFRB": 2.0,
+   "KIT": null,
+   "VEGFA": 75.1,
+   "MET": 97.5,
+   "CXCR4": 33.8,
+   "IL1A": null,
+   "IL1B": 9.7,
+   "IL6": 0.3,
+   "CXCL8": 22.2,
+   "DKK1": 99.6,
+   "PTK2": 76.0,
+   "C1orf43": 94.7,
+   "CHMP2A": 26.7,
+   "EMC7": 30.4,
+   "GPI": 30.1,
+   "PSMB2": 88.2,
+   "PSMB4": 93.4,
+   "RAB7A": 46.3,
+   "REEP5": 34.2,
+   "SNRPD3": 84.4,
+   "VCP": 33.8,
+   "VPS29": 45.7
+  }
+ },
+ "secondary_11": {
+  "cells_by_compartment_passing_libraries": {
+   "ambiguous": 40417,
+   "endothelial": 9034,
+   "excluded": 10830,
+   "fibroblast": 5679,
+   "malignant": 59337,
+   "mural": 3670,
+   "myeloid": 50040,
+   "osteoclast": 14629,
+   "unassigned": 6545,
+   "lymphoid": 20652,
+   "muscle": 100,
+   "epithelial": 1045
+  },
+  "cells_per_library_by_compartment": {
+   "ambiguous": {
+    "n": 31,
+    "median": 231.0,
+    "min": 33.0,
+    "max": 9734.0
+   },
+   "endothelial": {
+    "n": 31,
+    "median": 237.0,
+    "min": 0.0,
+    "max": 1181.0
+   },
+   "epithelial": {
+    "n": 31,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 795.0
+   },
+   "excluded": {
+    "n": 31,
+    "median": 116.0,
+    "min": 0.0,
+    "max": 2522.0
+   },
+   "fibroblast": {
+    "n": 31,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 1089.0
+   },
+   "lymphoid": {
+    "n": 31,
+    "median": 252.0,
+    "min": 0.0,
+    "max": 4167.0
+   },
+   "malignant": {
+    "n": 31,
+    "median": 1389.0,
+    "min": 14.0,
+    "max": 6785.0
+   },
+   "mural": {
+    "n": 31,
+    "median": 26.0,
+    "min": 0.0,
+    "max": 754.0
+   },
+   "muscle": {
+    "n": 31,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 50.0
+   },
+   "myeloid": {
+    "n": 31,
+    "median": 1075.0,
+    "min": 0.0,
+    "max": 6433.0
+   },
+   "osteoclast": {
+    "n": 31,
+    "median": 250.0,
+    "min": 0.0,
+    "max": 3605.0
+   },
+   "unassigned": {
+    "n": 31,
+    "median": 33.0,
+    "min": 0.0,
+    "max": 1711.0
+   },
+   "all cells passing quality control": {
+    "n": 31,
+    "median": 6815.0,
+    "min": 1699.0,
+    "max": 19149.0
+   }
+  },
+  "median_reads_per_cell_per_library_by_compartment": {
+   "ambiguous": {
+    "n": 31,
+    "median": 4788.0,
+    "min": 1375.0,
+    "max": 22475.0
+   },
+   "endothelial": {
+    "n": 29,
+    "median": 3974.0,
+    "min": 1261.0,
+    "max": 16891.0
+   },
+   "epithelial": {
+    "n": 4,
+    "median": 2681.0,
+    "min": 1723.0,
+    "max": 3665.0
+   },
+   "excluded": {
+    "n": 19,
+    "median": 2380.0,
+    "min": 1232.0,
+    "max": 48901.0
+   },
+   "fibroblast": {
+    "n": 14,
+    "median": 5699.0,
+    "min": 1680.0,
+    "max": 20073.0
+   },
+   "lymphoid": {
+    "n": 21,
+    "median": 2416.0,
+    "min": 1076.0,
+    "max": 4120.0
+   },
+   "malignant": {
+    "n": 31,
+    "median": 12991.0,
+    "min": 1819.0,
+    "max": 45253.0
+   },
+   "mural": {
+    "n": 16,
+    "median": 4006.0,
+    "min": 1242.0,
+    "max": 16892.0
+   },
+   "muscle": {
+    "n": 2
+   },
+   "myeloid": {
+    "n": 30,
+    "median": 3781.0,
+    "min": 1232.0,
+    "max": 11542.0
+   },
+   "osteoclast": {
+    "n": 21,
+    "median": 11837.0,
+    "min": 1598.0,
+    "max": 41040.0
+   },
+   "unassigned": {
+    "n": 27,
+    "median": 2161.0,
+    "min": 1022.0,
+    "max": 18061.0
+   }
+  },
+  "malignant_cells_per_patient_both": {
+   "n": 10,
+   "median": 2077.0,
+   "min": 97.0,
+   "max": 6785.0
+  },
+  "fibroblast_cells_per_patient_both": {
+   "n": 10,
+   "median": 497.0,
+   "min": 126.0,
+   "max": 1089.0
+  },
+  "median_reads_per_cell_ratio_mal_over_fib": {
+   "n": 10,
+   "median": 1.7,
+   "min": 0.98,
+   "max": 3.56
+  }
+ },
+ "secondary_7": {
+  "LRRC15": {
+   "tau": 1.168,
+   "L_min": -3.44,
+   "L_max": 2.09
+  },
+  "CD276": {
+   "tau": 1.149,
+   "L_min": -2.76,
+   "L_max": 1.03
+  },
+  "GPNMB": {
+   "tau": 0.923,
+   "L_min": -2.67,
+   "L_max": 1.56
+  },
+  "PTK7": {
+   "tau": 0.874,
+   "L_min": -1.02,
+   "L_max": 1.67
+  },
+  "KDR": {
+   "tau": 1.338,
+   "L_min": -3.33,
+   "L_max": 2.0
+  },
+  "PDGFRA": {
+   "tau": 1.94,
+   "L_min": -4.85,
+   "L_max": 2.03
+  },
+  "PDGFRB": {
+   "tau": 2.04,
+   "L_min": -7.69,
+   "L_max": -0.05
+  },
+  "KIT": {
+   "tau": 1.399,
+   "L_min": -1.13,
+   "L_max": 4.74
+  },
+  "VEGFA": {
+   "tau": 1.192,
+   "L_min": -2.23,
+   "L_max": 2.51
+  },
+  "MET": {
+   "tau": 2.126,
+   "L_min": -0.84,
+   "L_max": 3.84
+  },
+  "CXCR4": {
+   "tau": 0.659,
+   "L_min": -0.87,
+   "L_max": 2.16
+  },
+  "IL1A": {
+   "tau": 0.999,
+   "L_min": -3.05,
+   "L_max": 2.43
+  },
+  "IL1B": {
+   "tau": 1.405,
+   "L_min": -3.69,
+   "L_max": 1.14
+  },
+  "IL6": {
+   "tau": 1.795,
+   "L_min": -7.8,
+   "L_max": -1.18
+  },
+  "CXCL8": {
+   "tau": 0.794,
+   "L_min": -1.6,
+   "L_max": 4.84
+  },
+  "DKK1": {
+   "tau": 1.9,
+   "L_min": 0.67,
+   "L_max": 5.72
+  },
+  "PTK2": {
+   "tau": 0.39,
+   "L_min": -0.45,
+   "L_max": 2.53
+  }
+ },
+ "c7_c5_reference": {
+  "C5_median": -0.0157,
+  "C7": {
+   "k": 10,
+   "mean": 1.0077,
+   "lo": -0.9398,
+   "hi": 2.9553,
+   "tau": 2.1425,
+   "share_positive": 0.8,
+   "floor_malignant": 0.9,
+   "floor_fibroblast": 0.6,
+   "cls": "undetermined",
+   "passes": false
+  }
+ }
+}

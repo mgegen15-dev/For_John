@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine Cycle 26: In Cancer Cells Grown in a Dish (Mostly Not Osteosarcoma), Are Lines with an Amplified and Switched-On PDGFRA or KIT Gene More Sensitive to Compounds That Block Those Proteins, and Is Their RNAi Score for PDGFRA Lower? · For John</title>
+<meta name="description" content="Run December 8, 2026. The twenty-sixth cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md, committed at commit…">
+<link rel="canonical" href="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-26-in-cancer-cells-in-a-dish-are-lines-with-pdgfra-or-kit-gain-more-sensitive-to-compounds-that-block-them.html">
+<meta name="theme-color" content="#14264a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="For John">
+<meta property="og:title" content="Engine Cycle 26: In Cancer Cells Grown in a Dish (Mostly Not Osteosarcoma), Are Lines with an Amplified and Switched-On PDGFRA or KIT Gene More Sensitive to Compounds That Block Those Proteins, and Is Their RNAi Score for PDGFRA Lower? · For John">
+<meta property="og:description" content="Run December 8, 2026. The twenty-sixth cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md, committed at commit…">
+<meta property="og:url" content="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-26-in-cancer-cells-in-a-dish-are-lines-with-pdgfra-or-kit-gain-more-sensitive-to-compounds-that-block-them.html">
+<meta property="og:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../doc.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="wordmark" href="../index.html">For John</a>
+    <nav aria-label="Site">
+      <a href="../families.html">For Families</a>
+      <a href="../index.html#findings">Findings</a>
+      <a href="../research-queue.html">Research Engine</a>
+      <a href="../reports.html">All Reports</a>
+      <a href="../how-this-was-made.html">Methods</a>
+    </nav>
+    <a class="btn btn-gold" href="../audit-guide.html">Review This Work</a>
+  </div>
+</header>
+
+<div class="doclayout">
+  <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#step-0-assay-checks-evaluated-first">Step 0: Assay Checks (Evaluated First)</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#robustness-of-h1-and-h2-same-test-different-choices-no-correction">Robustness of H1 and H2 (Same Test, Different Choices; No Correction)</a></li><li class="l1"><a href="#secondary-analyses-holm-correction-across-the-six-none-changes-a-verdict">Secondary Analyses (Holm Correction Across the Six; None Changes a Verdict)</a></li><li class="l1"><a href="#the-osteosarcoma-table-a-resource-not-a-test">The Osteosarcoma Table (a Resource, Not a Test)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
+  <main id="main" class="doc">
+    <p class="crumb">Report · Updated December 8, 2026 · 25 min read</p>
+    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <h1>Engine Cycle 26: In Cancer Cells Grown in a Dish (Mostly Not Osteosarcoma), Are Lines with an Amplified and Switched-On PDGFRA or KIT Gene More Sensitive to Compounds That Block Those Proteins, and Is Their RNAi Score for PDGFRA Lower?</h1>
+    <p><em>Run December 8, 2026. The twenty-sixth cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md"><code>research_notes/Engine/cycle-26-kinase-pill-cell-screens/PREREGISTRATION.md</code></a>, committed at commit <code>4167efc</code> before any drug-response or dependency value was compared between lines with and without the gene change, with the record of the reviews in <code>consultation.md</code> beside it. Script: <code>tools/engine_cycle26_kinase_pill_cells.py</code>. Results: <code>data/engine/cycle26/</code>. A re-analysis of screens that other laboratories ran. Research only; no patient was studied, and nothing here is about any patient's treatment.</em></p>
+    <h2 id="summary">Summary</h2>
+    <p>Lead 2 of this project asks whether extra copies of a block of chromosome 4q12 (the genes KDR, KIT and PDGFRA) or of VEGFA predict who benefits from the kinase pills used in relapsed osteosarcoma. This cycle asks the part of that question that cancer cells in a dish can answer, in a re-analysis of screens that other laboratories ran: are cell lines with an amplified and switched-on PDGFRA or KIT gene (at least twice the average copy number, and RNA present) more sensitive to six compounds that block those proteins, and do they have a lower RNAi score for PDGFRA? The lines are cancer cells in a dish, mostly not osteosarcoma (lung 4, brain 2, and one each of head and neck, oesophagus or stomach, and liver in the main test). No patient was studied. This cycle does not test the blood-vessel part of lead 2 at all: a dish of tumour cells has no blood vessels.</p>
+    <ul>
+    <li><strong>Step 0, read before either hypothesis.</strong> The drug-screen gate passed (three of four textbook controls detected at full size). The RNAi gate passed (four of four). Neither &quot;assay failed&quot; rule fired.
+    <ul>
+    <li><strong>Detection rates, an upper limit.</strong> Cut down at random to nine lines, the size of the main test, the four drug-screen controls were detected in 9%, 31%, 62% and over 99% of draws (median 47%). <strong>So at this group size the test would more often than not have missed even a textbook pair.</strong> The four RNAi controls: over 99%, 51%, 48% and 55% (median 53%).</li>
+    <li><strong>Controls matched to this test in amplification level or in how the compounds were chosen were mostly missed</strong> when cut down to nine (see Step 0). The rates are an upper limit, for the reasons given there.</li>
+    </ul>
+    </li>
+    <li><strong>H1 (main): Supported, and underpowered by the project's rule.</strong> In cancer cells in a dish, mostly not osteosarcoma, 466 units (lines from the same person counted once), the 9 with the gene change were more sensitive to the set S compounds (six compounds that are not the pills used in osteosarcoma trials): <strong>d = −1.47 standard deviations (95% CI −2.13 to −0.82)</strong>. None of 2,000 random sets of six other compounds did as well in the same lines (rule (b)), and the result held with any one of the nine left out (rule (c)). With the osteosarcoma line MG-63 included: −1.68 (−2.30 to −1.06). It rests on nine cancer cell lines, mostly lung and brain, and like any &quot;Supported&quot; estimate here it overstates the true effect.
+    <ul>
+    <li><strong>Specificity to PDGFR/KIT-blocking compounds was not shown.</strong> Against fruquintinib, a VEGF-receptor blocker without PDGFR or KIT, the contrast was −0.63 (−1.40 to +0.14).</li>
+    <li><strong>The second laboratory, largely the same cell lines, did not show it:</strong> −0.31 (−0.92 to +0.30), with partly different compounds of the same class.</li>
+    </ul>
+    </li>
+    <li><strong>H2: Supported, not blind at project level (cycle 8 had already looked at a related pair in this RNAi data), and underpowered.</strong> In cancer cells in a dish, mostly not osteosarcoma, 628 units, the 9 with an amplified and switched-on PDGFRA had a lower RNAi score for PDGFRA: d = −1.62 (−2.28 to −0.96), an average difference of −0.245 on the score's scale. Like any &quot;Supported&quot; estimate here, it overstates the true effect. Only <strong>2 of the 9</strong> were at −0.5 or lower, the level used here for &quot;need&quot;; one of the two is NCI-H1703, a line already known from published work to respond to PDGFR-blocking drugs. <strong>One neighbour-gene control, GSX2, was also detected</strong>, although GSX2 is switched on in only about 2% of all lines (two of the nine).</li>
+    <li><strong>Predictions:</strong> P67 (at least three of the four drug-screen controls with a detection rate of 50% or more, given 55%) was wrong: two of four. P68 (H1 supported, given 10%) was right.</li>
+    </ul>
+    <p>Nothing here is a reason to ask for, change or stop a treatment.</p>
+    <p><strong>How to read the labels.</strong> Every number here is <strong>(our calculation)</strong> from open data unless marked otherwise.</p>
+    <h2 id="what-was-tested">What Was Tested</h2>
+    <ul>
+    <li><strong>Data</strong> (all public; see &quot;Data sources and credit&quot;):
+    <ul>
+    <li><strong>PRISM Repurposing 20Q2, secondary screen</strong> (Broad Institute): area under the dose-response curve (AUC) at eight doses up to 10 µM; lower means more killing or slowing. Two batches, HTS002 and MTS010. The per-dose file gave the low-dose analysis.</li>
+    <li><strong>GDSC release 8.5</strong> (Wellcome Sanger Institute and Massachusetts General Hospital): AUC per compound and line, a second laboratory.</li>
+    <li><strong>DEMETER2 combined RNAi:</strong> a gene dependency score; lower means the cells need the gene more.</li>
+    <li><strong>DepMap 24Q4:</strong> copy number, RNA, mutations, fusions, cancer type and patient identifiers. <strong>Project Score CRISPR release 2</strong> and <strong>DepMap CRISPR</strong>, descriptive only.</li>
+    </ul>
+    </li>
+    <li><strong>Exposure, fixed in the plan:</strong> relative copy number of at least 2 <strong>and</strong> RNA of at least 1 (log2 TPM+1) for PDGFRA or KIT. 29 of 1,596 DepMap lines meet it. Lines from the same patient with the same exposure count as one unit.</li>
+    <li><strong>Lines with a known lesion</strong> that by itself predicts response (a hotspot KIT mutation, a BCR::ABL1 fusion, or EOL-1 with FIP1L1::PDGFRA; 31 lines) were removed from every test and reported separately.</li>
+    <li><strong>The compounds of the main test (set S):</strong> imatinib, crenolanib, CP-673451, quizartinib, GTP-14564 (batch HTS002) and pexidartinib (MTS010), chosen by a rule on the screen's own target annotation (PDGFRA or KIT, no VEGF receptor, at most eight targets, an activity filter). <strong>These six are not the pills used in osteosarcoma trials.</strong> By the screen's annotation, two are preclinical laboratory compounds (CP-673451, GTP-14564), three were in clinical trials when the screen was annotated (crenolanib, quizartinib, pexidartinib) and one is an approved medicine (imatinib). The rule, re-run on the data, gave the same six.</li>
+    <li><strong>Outcome scale:</strong> each compound's AUC turned into rank-based normal scores across the panel; a unit's composite is the mean of its scores, rescaled to mean 0 and SD 1.</li>
+    <li><strong>Model (cycle 10's):</strong> ordinary least squares with cancer lineage as fixed effects. <strong>d</strong> is the adjusted difference divided by the SD of the lineage-adjusted outcome, with a t-based 95% interval. Negative means more sensitive (drugs) or a lower RNAi score (H2).</li>
+    <li><strong>Verdict rule, fixed in advance.</strong> &quot;Supported&quot; needs all three: (a) d of −0.2 or lower with the whole 95% interval below zero; (b) fewer than 100 of 2,000 random six-compound sets (871 compounds not annotated with PDGFRA, PDGFRB or KIT, and not osteosarcoma-trial pills) with a d at or below set S's (for H2: fewer than 5% of 6,137 other genes); (c) with any one exposed unit left out, d stays at −0.2 or lower and the whole 80% interval below zero. &quot;Refuted&quot; needs the whole 95% interval above −0.2 (for H1, both without and with MG-63). Anything else is &quot;Inconclusive&quot;. A failed gate gives &quot;assay failed&quot;. With fewer than ten exposed lines a result is labelled underpowered whatever it shows (cycle 10's rule).</li>
+    <li><strong>MG-63 left out of the verdict.</strong> MG-63, the one osteosarcoma line with the gene change in PRISM, was already public as very sensitive to five of the osteosarcoma pills (cycle 10). The verdict was taken without it; the estimate with it is given beside.</li>
+    <li><strong>Power, stated in the plan:</strong> with nine exposed lines the 95% interval is about ±0.67 SD. &quot;Supported&quot; was likely only for an effect of textbook size or two to three strongly sensitive lines; &quot;Inconclusive&quot; was the expected result.</li>
+    </ul>
+    <h2 id="step-0-assay-checks-evaluated-first">Step 0: Assay Checks (Evaluated First)</h2>
+    <p>The script's <code>step0</code> mode was run, and its output read, before H1 or H2 was computed; the same numbers are in <code>data/engine/cycle26/step0.json</code>. The gate and the &quot;assay failed&quot; rule were applied exactly as the plan orders.</p>
+    <p><strong>The drug-screen gate (PRISM batch HTS002; known-lesion lines removed; MG-63 left out).</strong> A control is &quot;detected&quot; if d is −0.2 or lower with the whole 95% interval below zero.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Control</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    <th>Detected</th>
+    <th>Detection rate cut down to 9 (upper limit)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>G1: MET amplified and switched on, crizotinib</td>
+    <td>459 (19)</td>
+    <td>−0.29 (−0.76 to +0.19)</td>
+    <td>No</td>
+    <td class="num">9.3%</td>
+    </tr>
+    <tr>
+    <td>G2: ERBB2 amplified and switched on, lapatinib</td>
+    <td>454 (21)</td>
+    <td>−0.55 (−1.01 to −0.09)</td>
+    <td>Yes</td>
+    <td class="num">30.5%</td>
+    </tr>
+    <tr>
+    <td>G3: BRAF p.V600E, PLX-4720</td>
+    <td>460 (41)</td>
+    <td>−0.79 (−1.24 to −0.35)</td>
+    <td>Yes</td>
+    <td class="num">62.4%</td>
+    </tr>
+    <tr>
+    <td>G4: intact TP53, three MDM2 blockers (not blind: cycle 10)</td>
+    <td>461 (136)</td>
+    <td>−1.46 (−1.63 to −1.28)</td>
+    <td>Yes</td>
+    <td class="num">99.8%</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><strong>Gate: passed (three of four).</strong> Median detection rate 46.5%: <strong>at this group size, the test would more often than not have missed even a textbook pair.</strong></p>
+    <p><strong>The RNAi gate (each gene amplified and switched on, against the RNAi score of the same gene).</strong></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Control</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    <th>Detected</th>
+    <th>Detection rate cut down to 9 (upper limit)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>ERBB2</td>
+    <td>629 (31)</td>
+    <td>−2.21 (−2.56 to −1.86)</td>
+    <td>Yes</td>
+    <td class="num">99.9%</td>
+    </tr>
+    <tr>
+    <td>MET</td>
+    <td>630 (24)</td>
+    <td>−1.23 (−1.63 to −0.82)</td>
+    <td>Yes</td>
+    <td class="num">51.3%</td>
+    </tr>
+    <tr>
+    <td>EGFR</td>
+    <td>630 (50)</td>
+    <td>−0.80 (−1.09 to −0.50)</td>
+    <td>Yes</td>
+    <td class="num">47.7%</td>
+    </tr>
+    <tr>
+    <td>MDM2 (not blind: cycle 8)</td>
+    <td>629 (18)</td>
+    <td>−0.78 (−1.25 to −0.30)</td>
+    <td>Yes</td>
+    <td class="num">55.2%</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><strong>RNAi gate: passed (four of four).</strong> Median detection rate 53%.</p>
+    <p><strong>The detection rates are an upper limit</strong> on what the main tests could have seen. They apply conditions (a) and (c) of &quot;Supported&quot; but not (b), and the cut-down groups do not have the 4q12 group's mix of cancer types. The drugs of three of the four drug-screen controls (crizotinib, lapatinib, PLX-4720) were measured more tightly than three of the five HTS002 compounds of set S (GTP-14564, CP-673451 and quizartinib are among the noisiest of the batch). More than half of the ERBB2 control lines are amplified to a higher level than any 4q12-exposed line in the main panel. No set S compound has a line in batch HTS002 known to respond to it. The RNAi rates come from other genes' reagents and do not show that the RNAi reagents for PDGFRA work.</p>
+    <p><strong>Like-for-like controls (not part of the gate).</strong></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Control</th>
+    <th>Units (with the change)</th>
+    <th>Full size: d (95% CI)</th>
+    <th>Cut down to 9 (upper limit)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Same level: MET below 4.1 times, crizotinib</td>
+    <td>454 (14)</td>
+    <td>+0.07 (−0.48 to +0.63)</td>
+    <td class="num">0.0%</td>
+    </tr>
+    <tr>
+    <td>Same level: ERBB2 below 4.1 times, lapatinib</td>
+    <td>441 (8)</td>
+    <td>−0.97 (−1.68 to −0.26)</td>
+    <td>read once at 8: met (a) and (c)</td>
+    </tr>
+    <tr>
+    <td>Rule-built MET composite (10 compounds)</td>
+    <td>470 (20)</td>
+    <td>−0.64 (−1.09 to −0.18)</td>
+    <td class="num">28.1%</td>
+    </tr>
+    <tr>
+    <td>Rule-built ERBB2 composite (18 compounds)</td>
+    <td>468 (21)</td>
+    <td>−0.66 (−1.12 to −0.20)</td>
+    <td class="num">41.8%</td>
+    </tr>
+    <tr>
+    <td>Rule-built BRAF composite (10 compounds)</td>
+    <td>461 (41)</td>
+    <td>−1.50 (−1.93 to −1.07)</td>
+    <td class="num">98.3%</td>
+    </tr>
+    <tr>
+    <td>RNAi same level: ERBB2</td>
+    <td>606 (8)</td>
+    <td>−1.29 (−1.99 to −0.59)</td>
+    <td>read once at 8: met (a) and (c)</td>
+    </tr>
+    <tr>
+    <td>RNAi same level: MET</td>
+    <td>623 (17)</td>
+    <td>+0.02 (−0.47 to +0.51)</td>
+    <td class="num">0.3%</td>
+    </tr>
+    <tr>
+    <td>RNAi same level: EGFR</td>
+    <td>617 (37)</td>
+    <td>−0.54 (−0.88 to −0.20)</td>
+    <td class="num">21.9%</td>
+    </tr>
+    <tr>
+    <td>RNAi same level: MDM2</td>
+    <td>621 (10)</td>
+    <td>−1.06 (−1.69 to −0.43)</td>
+    <td class="num">100%</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><strong>By the plan's reading, beside both verdicts:</strong> a textbook pair matched to this test in amplification level, or in how its compounds were chosen, would more often than not have been missed. (Drug screen: the same-level MET control was at 0%, and only one of the three rule-built composites reached 50%. RNAi: only one of the three cut-down same-level controls reached 50%.)</p>
+    <p><strong>Other positive controls (not part of the gate).</strong> Cabozantinib with MET gain: −0.33 (−0.80 to +0.14), 19 of 441 units, not detected (expected: detected). Erlotinib with EGFR gain: −0.24 (−0.57 to +0.09), 43 of 450, not detected (expected: detected). Idasanutlin with MDM2 gain among TP53-intact lines (MTS010): −0.08 (−0.76 to +0.59), 10 of 188; the expected direction, which was all the plan asked of it.</p>
+    <p><strong>In-pathway control lines</strong> (the only check that the compounds reach PDGFRA or KIT in these assays; the batch that carries the main test has none). Rank among all lines measured with that compound, 1 = most sensitive:</p>
+    <ul>
+    <li>Second laboratory (GDSC), imatinib: eight of the nine BCR::ABL1 lines ranked between 2nd and 11th of 402; the ninth ranked 178th. Kasumi-1 (KIT p.N822K) ranked 3rd of 911 with masitinib and 40th of 904 with amuvatinib, but 210th of 402 with imatinib (tested only up to 2 µM there). EOL-1 (FIP1L1::PDGFRA) ranked 2nd of 911 with masitinib, 36th of 904 with amuvatinib and 84th of 402 with imatinib.</li>
+    <li>PRISM, pexidartinib (MTS010): SKNO-1 (KIT p.N822K) ranked 85th of 525.</li>
+    </ul>
+    <p>Not matched (no response expected, not failures): BCR::ABL1 lines and EOL-1 with pexidartinib; BCR::ABL1 lines with masitinib or amuvatinib. Lines with KIT p.D816V or p.D816N, which resist imatinib-type compounds, are in none of the screens.</p>
+    <h2 id="results">Results</h2>
+    <p><img src="../figures/engine26_kinase_cells.svg" alt="Lines with the gene change minus lines without, lineage-adjusted, per standard deviation of the adjusted outcome, with 95% intervals" /></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Measure</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    <th>p</th>
+    <th>Verdict</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><strong>H1: set S composite, 4q12 gain, MG-63 left out</strong></td>
+    <td><strong>466 (9)</strong></td>
+    <td><strong>−1.47 (−2.13 to −0.82)</strong></td>
+    <td>&lt;0.001</td>
+    <td><strong>Supported (underpowered)</strong></td>
+    </tr>
+    <tr>
+    <td>H1 with MG-63</td>
+    <td>467 (10)</td>
+    <td>−1.68 (−2.30 to −1.06)</td>
+    <td>&lt;0.001</td>
+    <td>(beside the verdict)</td>
+    </tr>
+    <tr>
+    <td><strong>H2: PDGFRA RNAi score, PDGFRA gain (not blind at project level)</strong></td>
+    <td><strong>628 (9)</strong></td>
+    <td><strong>−1.62 (−2.28 to −0.96)</strong></td>
+    <td>&lt;0.001</td>
+    <td><strong>Supported (underpowered)</strong></td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><strong>H1, the three conditions.</strong></p>
+    <ul>
+    <li>(a) met: d −1.47, whole interval below zero.</li>
+    <li>(b) met: <strong>0 of 2,000</strong> random six-compound sets had a d at or below −1.47. The random sets themselves leaned the same way in these lines: median d −0.33 (5th percentile −0.81, 95th +0.14). So the nine lines were somewhat more sensitive to compounds in general, and set S stood well beyond that.</li>
+    <li>(c) met: with any one of the nine left out, the weakest d was −1.23 and the highest upper end of the 80% interval −0.78.</li>
+    <li><strong>Because only an observed effect of about −0.67 or stronger could pass, this estimate overstates the true effect</strong> (the plan's simulation: a true effect of −0.5 would be reported as about −0.9 on average).</li>
+    <li><strong>Detection rates, an upper limit</strong> (see Step 0 for why): the four drug-screen controls, cut down to nine, were detected in 9.3%, 30.5%, 62.4% and 99.8% of draws (median 46.5%). <strong>At this group size the test would more often than not have missed even a textbook pair</strong>, and a textbook pair matched to this test in amplification level, or in how its compounds were chosen, would more often than not have been missed.</li>
+    </ul>
+    <p><strong>H2, the three conditions.</strong></p>
+    <ul>
+    <li>(a) met: d −1.62; the average RNAi score was 0.245 lower in the exposed units (median −0.06 against 0.00 in the others).</li>
+    <li>(b) met: 1 of 6,137 other genes (0.02%) had a d at or below PDGFRA's in the same lines.</li>
+    <li>(c) met: with any one of the nine left out, the weakest d was −0.86 and the highest upper end of the 80% interval −0.40.</li>
+    <li><strong>Only 2 of the 9 exposed units had a PDGFRA score of −0.5 or lower</strong> (and 1 of the 619 others). For the other seven the shift is small: a small average shift, not a dependency by the usual threshold. One of the two is NCI-H1703.</li>
+    <li><strong>This estimate also overstates the true effect</strong>, for the same reason as H1.</li>
+    <li><strong>Detection rates, an upper limit</strong> (from other genes' reagents; see Step 0): the four RNAi controls, cut down to nine, were detected in 99.9%, 51.3%, 47.7% and 55.2% of draws (median 53%). A same-level RNAi control would more often than not have been missed: only one of the three cut-down same-level controls reached 50%.</li>
+    <li><strong>One neighbour-gene control was detected: GSX2</strong> (−0.97, −1.64 to −0.31; 9 of 627 units). GSX2 sits beside PDGFRA, is amplified in all nine lines, and is switched on (RNA of at least 1) in only about 2% of all lines and in two of the nine (RNA below 1 in the other seven; <code>summary.json</code>, <code>GSX2_rna</code>). A lower RNAi score for a gene that is mostly silent in these lines suggests that part of the H2 signal may come from the amplified region or the reagents rather than from the cells needing the PDGFRA protein (our inference). The other two neighbours were not detected: CHIC2 +0.40 (−0.32 to +1.11), LNX1 (a weak control) +0.10 (−0.81 to +1.00).</li>
+    <li><strong>No line known to depend on PDGFRA was available to show that the RNAi reagents for PDGFRA work.</strong> EOL-1 has no RNAi data, and NCI-H1703 is one of the nine tested lines. For KIT, the reagent check was mixed: Kasumi-1 (KIT p.N822K) ranked 56th of 13,380 genes for KIT, SKNO-1 (the same mutation) only 4,061st of 11,136.</li>
+    <li><strong>Not blind at project level.</strong> Cycle 8 had already compared KIT amplification with dependency on every gene, and re-tested its hits in this RNAi file; the plan disclosed this, and no prediction was recorded for H2. Cycle 8's result for the related pair, read after the plan was committed: in 12 KIT-amplified lines with RNAi data, a PDGFRA score difference of −0.088 (95% CI −0.176 to +0.001), not replicated by its rule. That used KIT amplification alone; this cycle requires PDGFRA itself to be amplified and switched on.</li>
+    </ul>
+    <p><strong>Single compounds of set S</strong> (on the units of the verdict panel; percentile of each compound's d among every other compound measured in the same batch that passed the activity filter, 897 in HTS002 and 139 in MTS010; lower means further towards sensitivity):</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Compound</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    <th>Percentile</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Imatinib</td>
+    <td>444 (8)</td>
+    <td>−0.73 (−1.44 to −0.03)</td>
+    <td class="num">7.7</td>
+    </tr>
+    <tr>
+    <td>Crenolanib</td>
+    <td>457 (9)</td>
+    <td>−1.10 (−1.76 to −0.43)</td>
+    <td class="num">1.7</td>
+    </tr>
+    <tr>
+    <td>CP-673451</td>
+    <td>434 (8)</td>
+    <td>−0.90 (−1.61 to −0.19)</td>
+    <td class="num">3.9</td>
+    </tr>
+    <tr>
+    <td>Quizartinib</td>
+    <td>444 (8)</td>
+    <td>−1.06 (−1.76 to −0.36)</td>
+    <td class="num">1.8</td>
+    </tr>
+    <tr>
+    <td>GTP-14564</td>
+    <td>424 (8)</td>
+    <td>−0.49 (−1.20 to +0.22)</td>
+    <td class="num">23.0</td>
+    </tr>
+    <tr>
+    <td>Pexidartinib (MTS010)</td>
+    <td>334 (6)</td>
+    <td>−1.49 (−2.30 to −0.69)</td>
+    <td class="num">0.0</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>All six pointed the same way. The reference distribution itself was shifted: its median d on the same lines was −0.21 in HTS002 and −0.06 in MTS010 (<code>data/engine/cycle26/reference_percentiles.csv</code>; no other compound is named).</p>
+    <p><strong>Negative controls: other amplicons, same compounds</strong> (4q12-exposed lines and MG-63 removed first). CCNE1: +0.06 (−0.63 to +0.74), 9 of 457. KLF5: +0.83 (+0.18 to +1.47), 10 of 458. NKX2-1: +0.24 (−0.45 to +0.92), 9 of 457. <strong>None detected</strong> (none was more sensitive). KLF5-amplified lines were less sensitive, with the whole interval above zero, so groups of about nine lines defined by an unrelated amplicon can differ from the rest by nearly 1 SD. None of the three other amplicons showed the H1 pattern.</p>
+    <h2 id="robustness-of-h1-and-h2-same-test-different-choices-no-correction">Robustness of H1 and H2 (Same Test, Different Choices; No Correction)</h2>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>H1 variant</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Raw AUC z-scores (cycle 10's scale)</td>
+    <td>466 (9)</td>
+    <td>−1.49 (−2.15 to −0.84)</td>
+    </tr>
+    <tr>
+    <td>With MG-63</td>
+    <td>467 (10)</td>
+    <td>−1.68 (−2.30 to −1.06)</td>
+    </tr>
+    <tr>
+    <td>Without NCI-H1703</td>
+    <td>465 (8)</td>
+    <td>−1.25 (−1.95 to −0.55)</td>
+    </tr>
+    <tr>
+    <td>Only units with PDGFRA or KIT switched on</td>
+    <td>171 (9)</td>
+    <td>−1.39 (−2.06 to −0.73)</td>
+    </tr>
+    <tr>
+    <td>RNA of at least 3</td>
+    <td>466 (8)</td>
+    <td>−1.40 (−2.10 to −0.70)</td>
+    </tr>
+    <tr>
+    <td>Copy number of at least 1.5</td>
+    <td>466 (15)</td>
+    <td>−0.89 (−1.41 to −0.36)</td>
+    </tr>
+    <tr>
+    <td>Amplified regardless of RNA</td>
+    <td>469 (11)</td>
+    <td>−1.26 (−1.86 to −0.66)</td>
+    </tr>
+    <tr>
+    <td>PDGFRA copy number, per doubling, units with PDGFRA switched on</td>
+    <td class="num">93</td>
+    <td>−0.49 (−0.91 to −0.07)</td>
+    </tr>
+    <tr>
+    <td>Target-matched: PDGFRA gain, the four set S compounds annotated with PDGFRA</td>
+    <td>467 (7)</td>
+    <td>−1.43 (−2.18 to −0.68)</td>
+    </tr>
+    <tr>
+    <td>The three tightly measured compounds (imatinib, crenolanib, pexidartinib)</td>
+    <td>455 (9)</td>
+    <td>−1.42 (−2.08 to −0.77)</td>
+    </tr>
+    <tr>
+    <td>No lineage adjustment</td>
+    <td>466 (9)</td>
+    <td>−1.53 (−2.18 to −0.88)</td>
+    </tr>
+    <tr>
+    <td>Adjusted for cancer type instead of lineage</td>
+    <td>466 (9)</td>
+    <td>−1.47 (−2.13 to −0.80)</td>
+    </tr>
+    <tr>
+    <td>Lung lines left out</td>
+    <td>374 (5)</td>
+    <td>−1.41 (−2.30 to −0.52)</td>
+    </tr>
+    <tr>
+    <td>Brain lines left out</td>
+    <td>432 (7)</td>
+    <td>−1.87 (−2.61 to −1.13)</td>
+    </tr>
+    <tr>
+    <td>Permutation within lineage (10,000 shuffles)</td>
+    <td>466 (9)</td>
+    <td>none as extreme; p = 0.0001</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>H2 variant</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Without NCI-H1703</td>
+    <td>627 (8)</td>
+    <td>−1.38 (−2.08 to −0.68)</td>
+    </tr>
+    <tr>
+    <td>Only units with PDGFRA switched on</td>
+    <td>136 (9)</td>
+    <td>−0.77 (−1.49 to −0.05)</td>
+    </tr>
+    <tr>
+    <td>Rank-based normal scores instead of the RNAi score</td>
+    <td>628 (9)</td>
+    <td>−0.85 (−1.51 to −0.18)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li>Every H1 variant kept the whole interval below zero, including without NCI-H1703 and when amplified lines were compared only with lines that have RNA for the gene without the amplification. So the H1 result does not rest largely on a line already known to respond, and it is not only a matter of the gene being switched on.</li>
+    <li>H2 also held in every variant, but weakened by about half on rank-based scores and among lines with PDGFRA switched on. Its size depends on a few low scores (our inference).</li>
+    </ul>
+    <h2 id="secondary-analyses-holm-correction-across-the-six-none-changes-a-verdict">Secondary Analyses (Holm Correction Across the Six; None Changes a Verdict)</h2>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>#</th>
+    <th>Analysis</th>
+    <th>Units (with the change)</th>
+    <th>d (95% CI)</th>
+    <th>Holm-adjusted p</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td class="num">1</td>
+    <td>Osteosarcoma-trial pills (set M: cabozantinib, regorafenib, apatinib, sorafenib, lenvatinib, pazopanib, sunitinib, anlotinib)</td>
+    <td>662 (9)</td>
+    <td>−1.54 (−2.20 to −0.89)</td>
+    <td>&lt;0.001</td>
+    </tr>
+    <tr>
+    <td class="num">2</td>
+    <td>Specificity: set S minus fruquintinib</td>
+    <td>309 (7)</td>
+    <td>−0.63 (−1.40 to +0.14)</td>
+    <td class="num">0.21</td>
+    </tr>
+    <tr>
+    <td class="num">3</td>
+    <td>PDGFRA-exposed units only</td>
+    <td>466 (7)</td>
+    <td>−1.59 (−2.33 to −0.84)</td>
+    <td>&lt;0.001</td>
+    </tr>
+    <tr>
+    <td class="num">4</td>
+    <td>Set S at 1 µM and below (measured viability)</td>
+    <td>466 (9)</td>
+    <td>−1.17 (−1.83 to −0.51)</td>
+    <td class="num">0.002</td>
+    </tr>
+    <tr>
+    <td class="num">5</td>
+    <td>Second laboratory (GDSC), largely the same cell lines, partly different compounds of the same class</td>
+    <td>663 (11)</td>
+    <td>−0.31 (−0.92 to +0.30)</td>
+    <td class="num">0.31</td>
+    </tr>
+    <tr>
+    <td class="num">6</td>
+    <td>Both laboratories, one value per line</td>
+    <td>791 (13)</td>
+    <td>−0.84 (−1.40 to −0.29)</td>
+    <td class="num">0.009</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>Specificity (2).</strong> <strong>Specificity to PDGFR/KIT-blocking compounds was not shown</strong>: the contrast's interval includes zero. On the same 309 units, set S alone was −1.42 (−2.17 to −0.67) and fruquintinib alone −0.57 (−1.34 to +0.19), not detected. With MG-63 the contrast was −0.78 (−1.50 to −0.06). Tivozanib, which the screen annotates with KIT and PDGFR as well as the VEGF receptors, was −0.60 (−1.27 to +0.07) in 439 units (9 with the change); no reading is attached to it.</li>
+    <li><strong>Osteosarcoma-trial pills (1).</strong> By the screen's annotated targets, five of the eight pills (regorafenib, apatinib, sorafenib, pazopanib and sunitinib) are also annotated with KIT, and four of them with PDGFRA or PDGFRB; anlotinib is annotated with PDGFRB; cabozantinib and lenvatinib with neither (lenvatinib's mechanism field does list KIT and PDGFR). All eight pointed the same way, and six of the eight had the whole interval below zero. With MG-63, whose response to most of them was already public: −1.51 (−2.13 to −0.89). This is cancer cells in a dish, mostly not osteosarcoma; it is not a test of these pills in patients or of their action on blood vessels, and nothing here is a reason to ask for, change or stop a treatment.</li>
+    <li><strong>Low dose (4).</strong> At doses of about 0.6 µM and below, where these compounds are more likely to act through their intended targets, the effect remained. This composite rests on more measurements than the AUC composite (some line and compound pairs have per-dose values but no fitted curve).</li>
+    <li><strong>Second laboratory (5).</strong> GDSC adds four exposed lines that PRISM's panel lacks (HuO9, NCI-H2085, RO82-W-1 and SW1783). Its compounds are imatinib (only two exposed lines; tested up to 2 µM), masitinib and amuvatinib (up to 20 µM, where more of the killing is likely off-target). With MG-63: −0.14 (−0.73 to +0.44). The in-pathway lines suggest that these GDSC compounds do reach KIT, PDGFRA and ABL1 in that assay (see Step 0; our inference).</li>
+    <li><strong>Both laboratories (6)</strong> is significant after correction, but most of it comes from PRISM: the second laboratory alone showed no clear effect.</li>
+    </ul>
+    <p><strong>Also reported, not tested.</strong></p>
+    <ul>
+    <li><strong>KIT-exposed units alone:</strong> 4 in the drug panel and 5 with KIT RNAi data, too few to test.</li>
+    <li><strong>Growth factors in the 27 exposed lines</strong> (known-lesion lines left out): RNA of at least 1 for PDGFA in 81%, PDGFB 37%, PDGFC 100%, PDGFD 56% and KITLG 96%. So most of these lines have RNA for at least one growth factor that can activate the receptor (RNA, not protein; our inference).</li>
+    <li><strong>Sanger CRISPR (Project Score, release 2):</strong> only two exposed lines, both brain tumour lines. PDGFRA ranked 1,950th and 2,195th of 17,647 genes (fold change −0.49 and −0.40); KIT 5,818th and 8,723rd. The neighbour CHIC2 ranked 2,990th in one of the two. Not a clear dependency.</li>
+    <li><strong>DepMap CRISPR (seen before the plan; descriptive):</strong> PDGFRA −1.28 (−1.81 to −0.75) in 1,046 units, 14 with the change. Its neighbours: KIT +0.52, CHIC2 +0.42, LNX1 −0.28 (intervals include zero) and GSX2 −0.62 (−1.15 to −0.08). PDGFRA is the most negative of the five, but GSX2, a gene switched on in about 2% of all lines, is also below zero, so this is not clean evidence of a dependency.</li>
+    <li><strong>Outside this cycle's question:</strong> CCNE1 amplification with adavosertib in GDSC2 (cycle 10's definition, a second-laboratory estimate of cycle 10's inconclusive test): −0.36 (−0.75 to +0.03) in 956 lines, 27 amplified.</li>
+    </ul>
+    <h2 id="the-osteosarcoma-table-a-resource-not-a-test">The Osteosarcoma Table (a Resource, Not a Test)</h2>
+    <p><code>data/engine/cycle26/osteosarcoma_lines.csv</code> lists every DepMap osteosarcoma line (28): copy number and RNA of PDGFRA, KIT, KDR and VEGFA; RNA of PDGFA, PDGFB, PDGFC, PDGFD and KITLG; whether it meets the definition; which screens contain it; and, where it has drug data, its composite rank, labelled &quot;one line, exploratory&quot;. It has one row per cell line and no donor field. It is for a laboratory choosing lines for a direct experiment.</p>
+    <ul>
+    <li>Four lines meet the definition: OS252 (PDGFRA and KIT at about ten times the average copy number), MG-63, HuO9 and OS384. Only MG-63 is in PRISM; MG-63 and HuO9 are in GDSC.</li>
+    <li>PDGFRA is switched on in all 25 osteosarcoma lines with RNA data, and KIT in 11. KDR RNA is below 1 in 24 of the 25.</li>
+    </ul>
+    <h2 id="what-this-means">What This Means</h2>
+    <ul>
+    <li><strong>Read by the plan's fixed rule:</strong> H1 and H2 were both supported, and two exposed units had a PDGFRA score of −0.5 or lower. So <strong>the tumour-cell part of lead 2 has support across cancer cells in a dish, mostly not osteosarcoma. A direct experiment in the osteosarcoma lines of the table is reasonable to propose. The blood-vessel part stays untested.</strong></li>
+    <li><strong>How much weight it bears.</strong> Both results rest on about nine cell lines, mostly lung and brain, and no patient was studied. Both estimates overstate the true effect. The plan's own detection rates say that at this group size the test would more often than not have missed even a textbook pair, so a large observed effect here is partly the luck that lets any effect pass.</li>
+    <li><strong>What weakens H1.</strong>
+    <ul>
+    <li>Specificity to PDGFR/KIT-blocking compounds was not shown: the nine lines also leaned towards sensitivity to fruquintinib, which does not target PDGFR or KIT, and to compounds in general (though set S stood beyond all 2,000 random sets).</li>
+    <li>The second laboratory, largely the same cell lines but partly different compounds, did not show it.</li>
+    <li>The textbook controls behaved unevenly: MET gain with crizotinib was not detected at full size, and neither were the two other positive controls (cabozantinib with MET, erlotinib with EGFR).</li>
+    </ul>
+    </li>
+    <li><strong>What supports H1 beyond the verdict.</strong> It held without the one line already known to respond (NCI-H1703), against lines that have RNA for the gene without the amplification, at low doses, in the three tightly measured compounds, with lung or brain lines left out, and per doubling of PDGFRA copy number. It was not seen with these three other amplicons (CCNE1, KLF5, NKX2-1).</li>
+    <li><strong>What weakens H2.</strong> Only two of the nine lines reached the usual level for needing the gene, and one of them is the line already known to respond. A neighbouring gene that is switched on in about 2% of all lines, and in only two of these nine (GSX2), also showed a lower score in the same lines. The RNAi reagents for PDGFRA could not be checked in a known dependent line. And H2 was not blind at project level. For the other seven lines this is a small average shift, not a dependency by the usual threshold.</li>
+    <li><strong>For lead 2:</strong> in cancer cells in a dish, mostly not osteosarcoma, lines with an amplified and switched-on PDGFRA or KIT were more sensitive to these compounds, but this did not show that the effect runs through PDGFRA or KIT (specificity was not shown, and the second laboratory did not see it). It is a reason for a direct laboratory experiment in osteosarcoma lines (OS252, MG-63, HuO9 and OS384 have the gene change), not a conclusion about patients. It does not show that a 4q12 gain in a tumour predicts benefit from any treatment, and it says nothing about the blood-vessel effects through which these pills are thought mainly to act.</li>
+    <li><strong>For families:</strong> nothing here changes care. These are cells in a dish. Nothing here is a reason to ask for, change or stop a treatment.</li>
+    </ul>
+    <h2 id="limits">Limits</h2>
+    <ul>
+    <li><strong>Small groups.</strong> Nine lines with the gene change in each main test, mostly lung and brain; one bone line (MG-63) only beside the verdict. Underpowered by the project's rule, whatever it showed.</li>
+    <li><strong>Cells in a dish.</strong> No blood vessels, and growth factors only from the serum or the cells themselves. Not a test of KDR or VEGFA, or of anything in patients.</li>
+    <li><strong>Mostly low-level amplification.</strong> In the drug verdict panel the qualifying gene is at 2.05 to 3.95 times the average copy number; H2's nine include one line at 4.8 and one at 10.8 times; &quot;switched on&quot; means RNA present, not an active receptor.</li>
+    <li><strong>The compounds are not the osteosarcoma pills.</strong> Set S holds two preclinical compounds, three trial compounds and one approved medicine; two of the six are not annotated as blocking PDGFRA.</li>
+    <li><strong>Assay noise.</strong> Batch HTS002 is not calibrated (36% of AUC values above 1), and three of the five HTS002 set S compounds are among its noisiest. No set S compound has a line in HTS002 known to respond to it.</li>
+    <li><strong>Detection rates are upper limits</strong>, and the like-for-like controls were mostly missed when cut down to nine.</li>
+    <li><strong>Growth rate and assay length</strong> (five days in PRISM, three in GDSC) were not adjusted for.</li>
+    <li><strong>Not blind.</strong> MG-63's response to the osteosarcoma pills was public (it was left out of the verdict). H2 and two controls (G4 and the MDM2 RNAi control) were not blind at project level.</li>
+    </ul>
+    <h2 id="predictions">Predictions</h2>
+    <ul>
+    <li><strong>P67: wrong.</strong> Two of the four drug-screen gate controls had a detection rate of 50% or more when cut down to nine (detection rates, an upper limit: BRAF p.V600E with PLX-4720 62.4%; intact TP53 with MDM2 blockers 99.8%), not three. MET gain with crizotinib reached 9.3% and ERBB2 gain with lapatinib 30.5%. The full-size gate passed (three of four). Given 55%.</li>
+    <li><strong>P68: right.</strong> H1 was supported: d −1.47 (95% CI −2.13 to −0.82) in 9 of 466 units, MG-63 left out; 0 of 2,000 random compound sets at or below; held with any one line left out. Given 10%. It rests on nine cancer cell lines in a dish, mostly not osteosarcoma, and the estimate overstates the true effect.</li>
+    </ul>
+    <h2 id="deviations">Deviations</h2>
+    <p>None that affects a verdict. Choices the plan left open are recorded, dated, in the plan's Deviations section: the permutation p-value is two-sided with (count + 1) / (shuffles + 1); each robustness row rebuilds its panel and recomputes the scores; a few descriptive items (growth-factor RNA, in-pathway ranks, CRISPR ranks) are given as summaries or ranks among all measured lines; and the gene-change copy number for the &quot;per doubling&quot; row is the mean of log2 copy number over a unit's lines. All file checksums matched the values recorded in the plan, and every panel count matched the plan's. After the independent check, two descriptive aggregates were added to <code>summary.json</code> (GSX2 RNA counts; the not-matched in-pathway pairs) and the specificity contrast was added to the figure; no estimate changed (recorded in the plan's Deviations).</p>
+    <h2 id="re-running">Re-Running</h2>
+    <ul>
+    <li><code>python3 -I tools/engine_cycle26_kinase_pill_cells.py fetch</code> runs <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle26_fetch.py"><code>tools/engine_cycle26_fetch.py</code></a>, which downloads the new files (GDSC release 8.5, the Sanger model list, Project Score release 2, PRISM's per-dose file, and three DepMap 24Q4 files; about 1.05 GB) into <code>data/engine/cycle26/raw/</code> (not in git) and checks every file, new and shared, against its SHA-256.</li>
+    <li>It also needs the shared DepMap 24Q4, DEMETER2 and PRISM files of earlier cycles in <code>data/engine/depmap/raw/</code> and <code>data/engine/prism/raw/</code> (see <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle05_06_depmap.py"><code>tools/engine_cycle05_06_depmap.py</code></a> and <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle10_prism.py"><code>tools/engine_cycle10_prism.py</code></a>).</li>
+    <li><code>python3 -I tools/engine_cycle26_kinase_pill_cells.py step0</code> runs Step 0 alone; with no argument it runs everything, Step 0 first. A full run took under three minutes on four cores, most of it reading the large files.</li>
+    <li>Outputs: <code>data/engine/cycle26/results.csv</code>, <code>summary.json</code>, <code>step0.json</code>, <code>reference_percentiles.csv</code>, <code>osteosarcoma_lines.csv</code>, and <code>docs/figures/engine26_kinase_cells.svg</code>. They hold aggregate results, apart from the plan's osteosarcoma table (one row per cell line, no donor field). numpy 2.5.3, pandas 2.3.3, scipy 1.18.1.</li>
+    <li>The power simulation (<code>power_sim.py</code>) is next to the plan.</li>
+    </ul>
+    <h2 id="data-sources-and-credit">Data Sources and Credit</h2>
+    <ul>
+    <li><strong>PRISM Repurposing 20Q2</strong> (Broad Institute): secondary-screen dose-response, treatment and cell-line files, and the per-dose viability file; Figshare article 20564034.</li>
+    <li><strong>Genomics of Drug Sensitivity in Cancer, release 8.5</strong> (Wellcome Sanger Institute and Massachusetts General Hospital): GDSC1 and GDSC2 fitted dose-response files and the screened-compound list.</li>
+    <li><strong>Cell Model Passports</strong> (Wellcome Sanger Institute): model list, to map GDSC lines to DepMap.</li>
+    <li><strong>Project Score CRISPR screens, release 2</strong> (Wellcome Sanger Institute): fold-change values.</li>
+    <li><strong>DEMETER2 combined RNAi dependency scores</strong> (Broad Institute), the copy used in cycle 8.</li>
+    <li><strong>DepMap 24Q4 Public</strong> (Broad Institute): copy number, RNA, mutations, fusions, model information and CRISPR gene effect; Figshare article 27993248.</li>
+    <li><strong>Earlier cycles:</strong> cycle 8's results file (<a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle08/hits.csv"><code>data/engine/cycle08/hits.csv</code></a>) and cycle 10's report (our calculation).</li>
+    </ul>
+    <h2 id="change-log">Change Log</h2>
+    <ul>
+    <li>2026-12-08: cycle run and reported (cancer cells in a dish, mostly not osteosarcoma; no patient studied). Step 0 evaluated first: drug-screen gate passed (three of four), RNAi gate passed (four of four); detection rates (upper limits) median 47% and 53%. H1 supported (underpowered): d −1.47 (95% CI −2.13 to −0.82), 0 of 2,000 random sets at or below, held with any one line left out; specificity against fruquintinib not shown, and not seen in the second laboratory. H2 supported (underpowered, not blind at project level): d −1.62 (−2.28 to −0.96), 2 of 9 exposed lines at −0.5 or lower, neighbour-gene control GSX2 also detected. P67 wrong, P68 right. No deviation affecting a verdict.</li>
+    <li>2026-12-08: an independent check corrected the report before publication. GSX2 is switched on in two of the nine H2 lines (about 2% of all lines), not silent in them; the wording on it was corrected and the counts are now in <code>summary.json</code>. The &quot;For lead 2&quot; reading no longer calls the gene change a marker of sensitivity, since specificity was not shown. &quot;Makes the protein&quot; became &quot;has RNA for the gene&quot;. The KLF5 control (less sensitive, whole interval above zero) is now reported, and the claim drawn from the amplicon controls was softened. The H1 &quot;Refuted&quot; rule is stated in full, the detection rates (an upper limit) are given beside both verdicts, the not-matched in-pathway pairs are listed, a post-hoc description of the nine units was removed, the amplification limit was corrected for H2, and the set M result and the figure now say that these are cells in a dish and that no patient was studied (the figure also shows the specificity contrast). No number or verdict changed.</li>
+    <li>2026-12-08: a second independent check corrected the report before publication. Two detection rates that were 99.8% and 99.9% had been rounded to 100% in the summary and now read &quot;over 99%&quot;. The set M note now says it uses the screen's annotated targets, and that lenvatinib's mechanism field does list KIT and PDGFR. The second-laboratory note now says imatinib was tested only up to 2 µM there (masitinib and amuvatinib up to 20 µM). The figure footer now says the cell lines are mostly not osteosarcoma and that the nine lines with the 4q12 gain are mostly lung and brain. No number or verdict changed.</li>
+    <li>2026-12-08: before publication, &quot;one per patient&quot; in the summary became &quot;lines from the same person counted once&quot;, so as not to suggest that patients were studied. No number or verdict changed.</li>
+    </ul>
+    <hr>
+    <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/reports/Engine%20cycle%2026%20-%20in%20cancer%20cells%20in%20a%20dish%20are%20lines%20with%20PDGFRA%20or%20KIT%20gain%20more%20sensitive%20to%20compounds%20that%20block%20them.md">reports/Engine cycle 26 - in cancer cells in a dish are lines with PDGFRA or KIT gain more sensitive to compounds that block them.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
+  </main>
+</div>
+
+<footer class="site">
+ <div class="wrap">
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+ </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById("themeToggle"), root = document.documentElement;
+  try { var s = localStorage.getItem("forjohn-theme"); if (s) root.setAttribute("data-theme", s); } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("forjohn-theme", next); } catch (e) {}
+    label();
+  });
+  function label() {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    btn.textContent = dark ? "Light mode" : "Dark mode";
+  }
+  label();
+  var toc = document.getElementById("toc");
+  if (toc && "IntersectionObserver" in window) {
+    var links = Array.prototype.slice.call(toc.querySelectorAll("a"));
+    var secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+    var cur = null;
+    var io = new IntersectionObserver(function (es) {
+      var vis = es.filter(function (e) { return e.isIntersecting; })
+        .sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+      if (!vis.length) return;
+      var id = vis[0].target.id;
+      if (id === cur) return;
+      cur = id;
+      links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
+    }, { rootMargin: "-15% 0px -70% 0px" });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

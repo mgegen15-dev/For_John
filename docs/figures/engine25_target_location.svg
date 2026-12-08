@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 646" width="980" height="646" font-family="system-ui, sans-serif" font-size="13" role="img" aria-label="Malignant cells against the same sample&#x27;s non-malignant connective-tissue cells (fibroblasts and similar cells)">
+<rect width="980" height="646" fill="#ffffff"/>
+<text x="16" y="26" font-weight="600" fill="#1d2430" font-size="12">Malignant cells against the same sample&#x27;s non-malignant connective-tissue cells (fibroblasts and similar cells)</text>
+<text x="16" y="44" fill="#525b6b" font-size="12">Pooled ratio of the gene&#x27;s share of RNA reads, malignant over connective-tissue cells (fold, log scale; above 1 = more in malignant cells)</text>
+<line x1="400.0" y1="68" x2="400.0" y2="594" stroke="#e2e5ea"/>
+<text x="400.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">1/32</text>
+<line x1="482.0" y1="68" x2="482.0" y2="594" stroke="#e2e5ea"/>
+<text x="482.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">1/8</text>
+<line x1="564.0" y1="68" x2="564.0" y2="594" stroke="#e2e5ea"/>
+<text x="564.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">1/2</text>
+<line x1="605.0" y1="68" x2="605.0" y2="594" stroke="#525b6b"/>
+<text x="605.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">1</text>
+<line x1="646.0" y1="68" x2="646.0" y2="594" stroke="#e2e5ea"/>
+<text x="646.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">2</text>
+<line x1="728.0" y1="68" x2="728.0" y2="594" stroke="#e2e5ea"/>
+<text x="728.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">8</text>
+<line x1="810.0" y1="68" x2="810.0" y2="594" stroke="#e2e5ea"/>
+<text x="810.0" y="610" text-anchor="middle" fill="#525b6b" font-size="12">32</text>
+<text x="16" y="94.0" fill="#1d2430">LRRC15 (primary, 97.5%; 10 patients)</text>
+<line x1="497.5" y1="90.0" x2="625.2" y2="90.0" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="561.4" cy="90.0" r="5" fill="#1f5fa8"/>
+<text x="970" y="94.0" text-anchor="end" fill="#525b6b" font-size="12">0.48 (0.16–1.41)</text>
+<text x="16" y="122.0" fill="#1d2430">CD276 (primary, 97.5%; 10 patients)</text>
+<line x1="541.4" y1="118.0" x2="622.7" y2="118.0" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="582.0" cy="118.0" r="5" fill="#1f5fa8"/>
+<text x="970" y="122.0" text-anchor="end" fill="#525b6b" font-size="12">0.68 (0.34–1.35)</text>
+<text x="16" y="150.0" fill="#1d2430">GPNMB (descriptive, 95%; 10 patients)</text>
+<line x1="519.5" y1="146.0" x2="602.4" y2="146.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="560.9" cy="146.0" r="5" fill="#6b7686"/>
+<text x="970" y="150.0" text-anchor="end" fill="#525b6b" font-size="12">0.47 (0.24–0.96)</text>
+<text x="16" y="178.0" fill="#1d2430">PTK7 (descriptive, 95%; 10 patients)</text>
+<line x1="579.8" y1="174.0" x2="632.8" y2="174.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="606.3" cy="174.0" r="5" fill="#6b7686"/>
+<text x="970" y="178.0" text-anchor="end" fill="#525b6b" font-size="12">1.02 (0.65–1.60)</text>
+<text x="16" y="206.0" fill="#1d2430">KDR (descriptive, 95%; 7 patients)</text>
+<line x1="506.4" y1="202.0" x2="654.4" y2="202.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="580.4" cy="202.0" r="5" fill="#6b7686"/>
+<text x="970" y="206.0" text-anchor="end" fill="#525b6b" font-size="12">0.66 (0.19–2.30)</text>
+<text x="16" y="234.0" fill="#1d2430">PDGFRA (descriptive, 95%; 10 patients)</text>
+<line x1="472.8" y1="230.0" x2="601.2" y2="230.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="537.0" cy="230.0" r="5" fill="#6b7686"/>
+<text x="970" y="234.0" text-anchor="end" fill="#525b6b" font-size="12">0.32 (0.11–0.94)</text>
+<text x="16" y="262.0" fill="#1d2430">PDGFRB (descriptive, 95%; 10 patients)</text>
+<line x1="417.8" y1="258.0" x2="567.4" y2="258.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="492.6" cy="258.0" r="5" fill="#6b7686"/>
+<text x="970" y="262.0" text-anchor="end" fill="#525b6b" font-size="12">0.15 (0.04–0.53)</text>
+<text x="16" y="290.0" fill="#1d2430">KIT (descriptive, 95%; 5 patients)</text>
+<line x1="523.2" y1="286.0" x2="729.7" y2="286.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="626.5" cy="286.0" r="5" fill="#6b7686"/>
+<text x="970" y="290.0" text-anchor="end" fill="#525b6b" font-size="12">1.44 (0.25–8.24)</text>
+<text x="16" y="318.0" fill="#1d2430">VEGFA (descriptive, 95%; 10 patients)</text>
+<line x1="588.0" y1="314.0" x2="661.1" y2="314.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="624.6" cy="314.0" r="5" fill="#6b7686"/>
+<text x="970" y="318.0" text-anchor="end" fill="#525b6b" font-size="12">1.39 (0.75–2.58)</text>
+<text x="16" y="346.0" fill="#1d2430">MET (descriptive, 95%; 8 patients)</text>
+<line x1="595.8" y1="342.0" x2="754.4" y2="342.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="675.1" cy="342.0" r="5" fill="#6b7686"/>
+<text x="970" y="346.0" text-anchor="end" fill="#525b6b" font-size="12">3.27 (0.86–12.49)</text>
+<text x="16" y="374.0" fill="#1d2430">CXCR4 (descriptive, 95%; 9 patients)</text>
+<line x1="567.4" y1="370.0" x2="625.5" y2="370.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="596.4" cy="370.0" r="5" fill="#6b7686"/>
+<text x="970" y="374.0" text-anchor="end" fill="#525b6b" font-size="12">0.87 (0.53–1.41)</text>
+<text x="16" y="402.0" fill="#1d2430">IL1A (descriptive, 95%; 4 patients)</text>
+<line x1="433.5" y1="398.0" x2="686.1" y2="398.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="559.7" cy="398.0" r="5" fill="#6b7686"/>
+<text x="970" y="402.0" text-anchor="end" fill="#525b6b" font-size="12">0.47 (0.06–3.94)</text>
+<text x="16" y="430.0" fill="#1d2430">IL1B (descriptive, 95%; 8 patients)</text>
+<line x1="505.7" y1="426.0" x2="624.1" y2="426.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="564.9" cy="426.0" r="5" fill="#6b7686"/>
+<text x="970" y="430.0" text-anchor="end" fill="#525b6b" font-size="12">0.51 (0.19–1.38)</text>
+<text x="16" y="458.0" fill="#1d2430">IL6 (descriptive, 95%; 10 patients)</text>
+<line x1="400.0" y1="454.0" x2="490.2" y2="454.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="419.9" cy="454.0" r="5" fill="#6b7686"/>
+<text x="970" y="458.0" text-anchor="end" fill="#525b6b" font-size="12">0.04 (0.01–0.14)</text>
+<text x="16" y="486.0" fill="#1d2430">CXCL8 (descriptive, 95%; 8 patients)</text>
+<line x1="547.8" y1="482.0" x2="629.5" y2="482.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="588.7" cy="482.0" r="5" fill="#6b7686"/>
+<text x="970" y="486.0" text-anchor="end" fill="#525b6b" font-size="12">0.76 (0.38–1.51)</text>
+<text x="16" y="514.0" fill="#1d2430">DKK1 (descriptive, 95%; 9 patients)</text>
+<line x1="668.8" y1="510.0" x2="801.5" y2="510.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="735.2" cy="510.0" r="5" fill="#6b7686"/>
+<text x="970" y="514.0" text-anchor="end" fill="#525b6b" font-size="12">9.03 (2.94–27.70)</text>
+<text x="16" y="542.0" fill="#1d2430">PTK2 (descriptive, 95%; 10 patients)</text>
+<line x1="607.8" y1="538.0" x2="641.7" y2="538.0" stroke="#6b7686" stroke-width="2"/>
+<circle cx="624.8" cy="538.0" r="5" fill="#6b7686"/>
+<text x="970" y="542.0" text-anchor="end" fill="#525b6b" font-size="12">1.40 (1.05–1.86)</text>
+<text x="16" y="570.0" fill="#1d2430">Control C7: MKI67 + TOP2A (97.5%; 10 patients)</text>
+<line x1="566.5" y1="566.0" x2="726.2" y2="566.0" stroke="#b0592a" stroke-width="2"/>
+<circle cx="646.3" cy="566.0" r="5" fill="#b0592a"/>
+<text x="970" y="570.0" text-anchor="end" fill="#525b6b" font-size="12">2.01 (0.52–7.76)</text>
+<text x="16" y="632" fill="#525b6b" font-size="11">RNA from dissociated cells, public data; primary tumours and recurrences; patients pooled (random effects). Not protein. Intervals are cut at the axis edge.</text>
+</svg>
