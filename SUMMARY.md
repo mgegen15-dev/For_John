@@ -1,6 +1,6 @@
 # For John: one-page summary
 
-*November 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
+*Updated December 8, 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
 
 ## Why this exists
 
@@ -16,7 +16,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 1. **Trials mostly fail to finish, not to work.** *Confirmed.*
    - Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
    - About four decades of ClinicalTrials.gov records hold 27 randomized trials devoted to osteosarcoma alone.
-   - A Children's Oncology Group preprint reports that, of 99 patients whose relapse was confined to the lungs and surgically removed and who then joined its phase 2 trials, only about 1 in 5 stayed free of a further relapse or other event a year later. This describes that trial group, not the outlook for any individual child. Its authors conclude that modest gains will need randomized trials.
+   - A Children's Oncology Group preprint of 99 patients whose lung-only relapse was surgically removed concludes that only randomized trials will be able to show modest gains in that setting. Its figures are in the [research landscape report](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md).
    - [Trials report](reports/Osteosarcoma%20clinical%20trials%20landscape.md)
 2. **Kinase-inhibitor pills: active, but briefly.** *Confirmed; who benefits is a Lead.*
    - In relapsed disease, VEGFR2-blocking pills keep about half of patients (41–53%, depending on how one trial is counted) free of progression at four months, against about 14% for the other drugs tested apart from standard relapse chemotherapy, but the effect fades within months. Standard relapse chemotherapy also reaches 42–66%.
@@ -33,7 +33,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 4. **FAK and DKK1 are the best-supported untested drug targets.** *Lead.*
    - Blocking either reduced lung metastasis in small mouse studies.
    - Dog programmes for both are listed or planned; their results are not yet public. In two groups of pet dogs (59 and 186), neither gene's tumour RNA marked faster relapse (cycles 13 and 21); this does not test whether blocking either helps.
-   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, which slowed every mouse model tested, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
+   - A screen of 2,400 approved and late-stage drugs adds two weaker ideas: AKT blockers, two of which slowed all six osteosarcoma mouse models tested but shrank none, and CXCR4 blockers, whose mouse results are mixed and whose patient studies disagree on direction.
    - [Brief](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) · [Approved drugs](reports/Approved%20drugs%20worth%20testing%20in%20osteosarcoma.md)
 5. **One antibody-drug conjugate slowed relapsed osteosarcoma in a randomized trial, and LRRC15 is now confirmed as protein.** *Lead.*
    - A B7-H3 conjugate beat chemotherapy in a randomized phase 3 in relapse (5.5 against 1.4 months without progression), with heavier side effects. It was one open-label trial in China; whether it helps people live longer is not yet known.
@@ -49,7 +49,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
    - The areas flagged above as gaps get the least.
    - [Funding report](reports/NIH%20funding%20for%20osteosarcoma.md)
 8. **Testing ideas against data.** *Results.*
-   - Since November 24 the project has run 22 research-engine cycles, each planned in writing and committed before its analysis was run. Most were inconclusive or refuted. Of the biological questions, three results met their "Supported" rule. One is MYC and chemotherapy response (cycle 15), modestly; a direct test of MYC copy number in 50 new patients (cycle 22) was inconclusive, so it is still unreplicated. The other two come from 186 pet dogs (cycle 21): tumours with more macrophage or T-cell signal went with slower relapse, a pattern the source paper had already reported, so these were not blind tests; this says nothing about treatment. In the same dogs, the tumour inflammation score linked to item 3 was refuted, though it measured the tumour, not inflammation after surgery. LRRC15 (cycle 11) met its "Maintained" rule on a measure that proved unstable. The trial counts (cycles 4, 7, 12 and 16–19) are listed in the Research Queue.
+   - Since November 24 the project has run 23 research-engine cycles (numbered to 24; cycle 23 is still being planned), each planned in writing and committed before its analysis was run. Most were inconclusive or refuted. Of the biological questions, three results met their "Supported" rule. One is MYC and chemotherapy response (cycle 15), modestly; a direct test of MYC copy number in 50 new patients (cycle 22) and a test of MYC RNA in 18 new patients (cycle 24) were both inconclusive, so it is still unreplicated. The other two come from 186 pet dogs (cycle 21): tumours with more macrophage or T-cell signal went with slower relapse, a pattern the source paper had already reported, so these were not blind tests; this says nothing about treatment. In the same dogs, the tumour inflammation score linked to item 3 was refuted, though it measured the tumour, not inflammation after surgery. LRRC15 (cycle 11) met its "Maintained" rule on a measure that proved unstable. The trial counts (cycles 4, 7, 12 and 16–19) are listed in the Research Queue.
    - Early trials of new cancer drugs rarely take teenagers: 78 of 1,434 early-phase solid-tumour trials recruiting or about to recruit accept 12- to 17-year-olds. Across trials of all statuses, those started in 2020–2024 took teenagers half as often as those started in 2014–2018.
    - None of the markers behind the leads was convincingly linked to survival in 89 young patients, in a small study that could miss modest links.
    - [Research Queue](RESEARCH_QUEUE.md) · [Survival test](reports/Do%20the%20leads%20predict%20survival.md)

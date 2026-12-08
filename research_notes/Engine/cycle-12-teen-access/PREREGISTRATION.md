@@ -64,3 +64,4 @@ Recorded November 26, 2026, after the run.
 
 1. **Phase filter.** The code kept any trial with an early phase among its phases, so 16 phase 2/3 trials entered Set B. Without them: 72 of 1,418 accept teenagers. Reported in the cycle report.
 2. **Full reading of Set A.** All 72 trials were classified by reading each record, beyond the planned sample of 30. One error found by an independent check was corrected (NCT07477457).
+3. **Second, blind reading of Set A (recorded December 8, 2026).** A different frontier AI model read all 72 records blind. Its 8 disagreements with the first reading were adjudicated against the saved records (`data/engine/cycle12/second_reading_2026-12-08.csv`). Two trials were wrongly counted as open to relapsed osteosarcoma and are corrected (NCT04616560, NCT07602049): the full reading now gives 56 trials, 42 accepting teenagers, 31 with a US site (was 58, 44, 32). The pre-registered text-rule results and P35 to P37 are unchanged.

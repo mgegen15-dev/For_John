@@ -53,10 +53,11 @@ Each was planned in writing, with its rules, and committed before its analysis w
 - [Cycle 16: Since the FDA guidance, are new trials more open to teenagers?](reports/engine-cycle-16-since-the-fda-guidance-are-new-trials-more-open-to-teenagers.html) No sign of it; 2.4% of new company-led early trials take teenagers.
 - [Cycle 17: Before and after the FDA guidance, across all trials](reports/engine-cycle-17-before-and-after-the-fda-guidance-across-all-trials.html) The share of early trials taking teenagers fell from 11% to 5%.
 - [Cycle 18: Do sarcoma trials take teenagers, and who leaves them out?](reports/engine-cycle-18-do-sarcoma-trials-take-teenagers-and-who-leaves-them-out.html) Ewing and rhabdomyosarcoma trials usually do; company-led trials less often.
-- [Cycle 19: Where in the US can a teenager with relapsed osteosarcoma reach a trial?](reports/engine-cycle-19-where-in-the-us-can-a-teenager-with-relapsed-osteosarcoma-reach-a-trial.html) Sites in 33 states and DC (34 of 51); 17 states have none; 20 of the 32 trials are in only one or two states.
+- [Cycle 19: Where in the US can a teenager with relapsed osteosarcoma reach a trial?](reports/engine-cycle-19-where-in-the-us-can-a-teenager-with-relapsed-osteosarcoma-reach-a-trial.html) Sites in 33 states and DC (34 of 51); 17 states have none; 20 of the 31 trials are in only one or two states (corrected December 8, 2026).
 - [Cycle 20: Does tumour immune signal go with better chemotherapy response?](reports/engine-cycle-20-does-tumour-immune-signal-go-with-better-chemotherapy-response.html) Inconclusive; macrophage signal leans towards better response.
 - [Cycle 21: In 186 more pet dogs, do the leads go with faster relapse?](reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html) The inflammation score, IL1B and FAK refuted; DKK1 inconclusive; more macrophage and T-cell signal went with slower relapse (not a blind test).
 - [Cycle 22: Does MYC copy number go with poor chemotherapy response?](reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html) Inconclusive for MYC, CCNE1 and 9p21 loss; cycle 15's MYC result is still unreplicated.
+- [Cycle 24: In new patients, does more MYC RNA go with poor chemotherapy response?](reports/engine-cycle-24-in-new-patients-does-more-myc-rna-go-with-poor-chemotherapy-response.html) Inconclusive in 18 new patients; cycle 15's MYC result is still unreplicated.
 
 ## The literature and its funding
 

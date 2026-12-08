@@ -1,0 +1,236 @@
+{
+ "preregistration": "research_notes/Engine/cycle-24-myc-rna-replication/PREREGISTRATION.md",
+ "preregistration_commit": "8944af5",
+ "data": {
+  "arrays": 21,
+  "probes_in_matrix": 54675,
+  "missing_values": 0,
+  "excluded_as_cycle15_patients": {
+   "itcc0486": "GSM2331347",
+   "itcc0078": "GSM2331338",
+   "itcc0503": "GSM2331353"
+  },
+  "main_test_patients": 18,
+  "main_poor_by_huvos": 10,
+  "main_good_by_huvos": 8,
+  "main_poor_by_label": 9,
+  "main_huvos_grade_counts": {
+   "1": 4,
+   "2": 6,
+   "3": 7,
+   "4": 1
+  },
+  "all21_poor_by_huvos": 12,
+  "all21_poor_by_label": 11,
+  "grade_label_disagree_count": 1,
+  "probes_chosen": {
+   "MYC": "202431_s_at",
+   "CCNE1": "213523_at",
+   "CDKN2A": "209644_x_at",
+   "MTAP": "231984_at"
+  },
+  "candidate_probes": {
+   "MYC": [
+    "202431_s_at"
+   ],
+   "CCNE1": [
+    "213523_at",
+    "242105_at"
+   ],
+   "CDKN2A": [
+    "207039_at",
+    "209644_x_at",
+    "211156_at"
+   ],
+   "MTAP": [
+    "204956_at",
+    "211363_s_at",
+    "211364_at",
+    "216685_s_at",
+    "217134_at",
+    "231984_at"
+   ]
+  },
+  "sd_log2_signal_main18": {
+   "MYC": 1.2293824454157098,
+   "CCNE1": 1.6575457840552914,
+   "CDKN2A": 1.6309202363561104,
+   "MTAP": 0.5329737716415108
+  }
+ },
+ "primary": {
+  "H1": {
+   "measure": "MYC RNA",
+   "beta": 0.2928431614978809,
+   "se": 0.5217469402234199,
+   "or": 1.3402325738777094,
+   "lo": 0.4820146161927167,
+   "hi": 3.7264914625840166,
+   "p": 0.574610541909754,
+   "n": 18,
+   "poor": 10,
+   "converged": true,
+   "method": "maximum likelihood (cycle 15's logistic)",
+   "verdict": "Inconclusive"
+  },
+  "H1_per_doubling_of_MYC_signal": {
+   "or": 1.2689673602960159,
+   "lo": 0.5523265685387879,
+   "hi": 2.9154457765027013
+  }
+ },
+ "secondary": {
+  "1_all21_not_independent": {
+   "beta": 0.5136189240802762,
+   "se": 0.5296360537043108,
+   "or": 1.6713286753543553,
+   "lo": 0.5918703087354391,
+   "hi": 4.719512872726891,
+   "p": 0.33216701582419017,
+   "n": 21,
+   "poor": 12,
+   "converged": true,
+   "method": "maximum likelihood (cycle 15's logistic)"
+  },
+  "2_label_outcome": {
+   "beta": 0.2275317884988739,
+   "se": 0.4983589617586582,
+   "or": 1.2554973494958703,
+   "lo": 0.4727201207311064,
+   "hi": 3.334475359655306,
+   "p": 0.6479858627257871,
+   "n": 18,
+   "poor": 9,
+   "converged": true,
+   "method": "maximum likelihood (cycle 15's logistic)"
+  },
+  "3_without_discordant_tumour": {
+   "beta": 0.2688165354188751,
+   "se": 0.5251166682525016,
+   "or": 1.3084150712020077,
+   "lo": 0.4674737253203986,
+   "hi": 3.662130951584955,
+   "p": 0.6087085854354068,
+   "n": 17,
+   "poor": 9,
+   "converged": true,
+   "method": "maximum likelihood (cycle 15's logistic)"
+  },
+  "4_spearman_with_huvos_grade": {
+   "rho": 0.0839593319000116,
+   "p": 0.7404767648780992,
+   "n": 18,
+   "note": "negative = poorer response (lower grade) with more MYC"
+  },
+  "5_firth": {
+   "beta": 0.20760308269162414,
+   "se": 0.5050602266215889,
+   "or": 1.2307245767034665,
+   "lo": 0.4573460464061109,
+   "hi": 3.3118969664316937,
+   "p": 0.681038664451698,
+   "n": 18,
+   "poor": 10,
+   "method": "Firth penalised likelihood"
+  },
+  "6_rank_based": {
+   "beta": -0.018237769361478053,
+   "se": 0.48813916753295716,
+   "or": 0.9819275323174461,
+   "lo": 0.37719592267741503,
+   "hi": 2.55618266464565,
+   "p": 0.9701965119346725,
+   "n": 18,
+   "poor": 10,
+   "converged": true,
+   "method": "maximum likelihood (cycle 15's logistic)"
+  },
+  "7_other_measures": {
+   "CCNE1 RNA": {
+    "beta": 0.2052076316352798,
+    "se": 0.49730078367834096,
+    "or": 1.227779964461447,
+    "lo": 0.463243750541346,
+    "hi": 3.2541046465739814,
+    "p": 0.679868274019119,
+    "n": 18,
+    "poor": 10,
+    "converged": true,
+    "method": "maximum likelihood (cycle 15's logistic)",
+    "cycle15_pooled": [
+     0.88,
+     0.59,
+     1.3
+    ]
+   },
+   "9p21 loss score, per SD": {
+    "beta": 0.2906552802022406,
+    "se": 0.5094258936790501,
+    "or": 1.3373035094885197,
+    "lo": 0.4927174113518289,
+    "hi": 3.6296275213487506,
+    "p": 0.5683016099177494,
+    "n": 18,
+    "poor": 10,
+    "converged": true,
+    "method": "maximum likelihood (cycle 15's logistic)",
+    "cycle15_pooled": [
+     1.29,
+     0.85,
+     1.97
+    ]
+   }
+  },
+  "8_meta_with_cycle15": {
+   "or": 1.5465294807606016,
+   "lo": 1.0530570155222059,
+   "hi": 2.2712478048262157,
+   "p": 0.02617166061538212,
+   "I2": 0.0,
+   "k": 4,
+   "random": {
+    "or": 1.5465294807606016,
+    "lo": 1.0530570155222059,
+    "hi": 2.2712478048262157
+   },
+   "n": 127,
+   "poor": 74,
+   "cycle15_weight_share": 0.8587641450977364,
+   "cochran_q_cycle15_vs_this_cycle": 0.0876822377796626,
+   "cochran_q_df": 1,
+   "cochran_q_p": 0.7671446516141134,
+   "inputs": "cycle 15's three cohort-level MYC RNA rows from data/engine/cycle15/results.csv, SE = (ln hi - ln lo)/3.92, plus this cycle's H1",
+   "caution": "Not evidence of replication: cycle 15 carries most of the weight. Must not appear in any summary or family-facing text."
+  }
+ },
+ "verdicts": {
+  "H1": "Inconclusive"
+ },
+ "replication_pool": {
+  "name": "new-patients-only MYC RNA replication pool",
+  "looks_so_far": 1,
+  "rule": "cycle 15's verdict rule applied to the fixed-effect pool (cycle 15's pool()) each time a cohort is added; every look reported",
+  "look_1": {
+   "or": 1.3402325738777094,
+   "lo": 0.4820146161927167,
+   "hi": 3.7264914625840166,
+   "p": 0.574610541909754,
+   "I2": 0.0,
+   "k": 1,
+   "random": {
+    "or": 1.3402325738777094,
+    "lo": 0.4820146161927167,
+    "hi": 3.7264914625840166
+   },
+   "n": 18,
+   "poor": 10,
+   "verdict": "Inconclusive",
+   "look": 1,
+   "cohorts": [
+    "GSE87437 (18 new patients)"
+   ]
+  }
+ },
+ "P62": "wrong",
+ "P63": "right"
+}

@@ -15,7 +15,7 @@ Two gene changes found in relapsed osteosarcoma now have drugs in clinical trial
 | **MTAP loss** (part of a 9p21 deletion) | About 1 in 7 (an estimate; about 1 in 5 have the wider 9p21 deletion) | Mostly PRMT5 or MAT2A inhibitors | 25 recruiting or about to; 12 with a US site | **1**, in China only |
 | **CCNE1 amplification** | About 1 in 10 on tumour gene tests | Mostly PKMYT1, CDK2 or WEE1 drugs | 8 recruiting or about to; 5 with a US site | **1**: lunresertib, from age 12 |
 
-Frequencies (our calculation) from 341 patients in two clinical sequencing cohorts, plus 49 from a European relapse trial; trial counts (registry). In 30 patients tested twice, the result usually matched between the first tumour and a later sample, but few of them had either change (7 with the 9p21 deletion, 3 with CCNE1 amplification), so a test at diagnosis is a guide, not a guarantee. A trial may accept an earlier report or ask for a new test.
+Frequencies (our calculation) from 179 relapsed or metastatic patients: 130 in two clinical sequencing cohorts of 341 patients, plus 49 in a European relapse trial; trial counts (registry). In 30 patients tested twice, the result usually matched between the first tumour and a later sample, but few of them had either change (7 with the 9p21 deletion, 3 with CCNE1 amplification), so a test at diagnosis is a guide, not a guarantee. A trial may accept an earlier report or ask for a new test.
 
 ## What is open now
 
@@ -28,14 +28,14 @@ Frequencies (our calculation) from 341 patients in two clinical sequencing cohor
 
 - **The reasons are real.** The first trials of a new drug look for a safe dose and its side effects, and there is no dosing information for children yet. Thirty-one of the 33 trials counted here are at that early stage (phase 1 or 1/2), so starting in adults is a normal, cautious choice (our calculation).
 - **Regulators have addressed it.** In 2019 the US Food and Drug Administration issued guidance, *Considerations for the Inclusion of Adolescent Patients in Adult Oncology Clinical Trials*, recommending that patients aged 12 to 17 be eligible for adult cancer trials relevant to their disease or the drug's target. For first-in-human and dose-finding trials it suggests including adolescents once some adult dosing and side-effect data exist; for trials that measure whether a drug works, at the same time as adults. It is guidance, not a requirement (FDA guidance).
-- **The pattern is wider, and not improving.** Of 1,434 early-phase "solid tumour" drug trials recruiting or about to on November 26, 2026, 78 (5%) accepted 12- to 17-year-olds; of 58 relapse trials that list osteosarcoma (many are wider sarcoma or childhood-cancer trials), 44 do. Of all such trials started in 2014–2018, 11% accepted teenagers; of those started in 2020–2024, after the guidance, 5% ([engine cycles 12](../reports/engine-cycle-12-how-often-can-a-teenager-with-osteosarcoma-get-into-a-drug-trial.html) and [17](../reports/engine-cycle-17-before-and-after-the-fda-guidance-across-all-trials.html); our calculation).
+- **The pattern is wider, and not improving.** Of 1,434 early-phase "solid tumour" drug trials recruiting or about to on November 26, 2026, 78 (5%) accepted 12- to 17-year-olds; of 56 relapse trials that list osteosarcoma (many are wider sarcoma or childhood-cancer trials), 42 do. Of all such trials started in 2014–2018, 11% accepted teenagers; of those started in 2020–2024, after the guidance, 5% ([engine cycles 12](../reports/engine-cycle-12-how-often-can-a-teenager-with-osteosarcoma-get-into-a-drug-trial.html) and [17](../reports/engine-cycle-17-before-and-after-the-fda-guidance-across-all-trials.html); our calculation).
 
 ## Some trials of these drugs already include adolescents
 
 - **Lunresertib**, above, from age 12 in five countries (registry).
 - **An investigator-led, single-centre US trial of navlimetostat** for malignant peripheral nerve sheath tumour, another sarcoma, takes patients with MTAP loss from age 12 (NCT07549022; registry).
 - **AstraZeneca's AZD3470 trial in lymphoma** admits patients from age 12 (at least 40 kg) in one Hodgkin lymphoma part (NCT06137144; registry).
-- **The opposite also happens:** one closed CDK2-inhibitor study had a group for "Other tumor indications excluding bone cancers" (NCT05238922), with no reason given (registry).
+- **The opposite also happens:** one CDK2-inhibitor study, now closed to new patients, has a group for "Other tumor indications excluding bone cancers" (NCT05238922), with no reason given (registry).
 
 ## What we are asking
 
@@ -46,12 +46,14 @@ Frequencies (our calculation) from 341 patients in two clinical sequencing cohor
 
 ## Limits
 
-These are registry records on one day; trials open and close, and "any solid tumour" can hide limits. Most of these trials also require disease that can be measured on scans, which rules out patients whose tumours have all been removed. No osteosarcoma result has been reported for any of these drugs that we found, and our laboratory-data checks (cycles 5 and 6) could not confirm in osteosarcoma cell lines the weaknesses the drugs aim at, because too few lines carry the changes. This brief argues for access to trials, not for any treatment. Corrections are welcome and will be published.
+These are registry records on one day; trials open and close, and "any solid tumour" can hide limits. Most of these trials also require disease that can be measured on scans, which rules out patients whose tumours have all been removed. No osteosarcoma result has been reported for any of these drugs that we found, and our laboratory-data checks could not confirm in osteosarcoma cell lines the weaknesses the drugs aim at: too few lines have lost MTAP (cycle 5), and the CCNE1 trend could be chance (cycle 6). A check with real drugs across many cancer types (cycle 10) was also inconclusive. This brief argues for access to trials, not for any treatment. Corrections are welcome and will be published.
 
 **Contact:** Michael Gegen, For John · https://mgegen15-dev.github.io/For_John/
 
 ## Change log
 
+- 2026-12-08: the osteosarcoma count corrected to 42 of 56 relapse trials (was 44 of 58), after a blind second reading of engine cycle 12's trials by a different frontier AI model found two trials whose entry rules take other cancers only.
+- 2026-12-08: second-model re-check, research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md: the patient count under the table now gives the 179 relapsed or metastatic patients the frequencies rest on; the CDK2-inhibitor study is described as closed to new patients, not closed; the Limits now name the reason for each laboratory check and add cycle 10.
 - 2026-11-27: corrected after a second independent check: the CCNE1 trial count is 8, not 9 (one trial did not meet the rule), so the total is 33, not 34, and 5 have a US site; frequencies described as relapsed or metastatic on tumour gene tests; record dates for cycles 12 and 17 added.
 - 2026-11-26: corrected the osteosarcoma count (58 and 44) and the wording of the solid-tumour count after an independent check.
 - 2026-11-26: added the registry-wide count from engine cycle 12 and the before-and-after trend from engine cycle 17.

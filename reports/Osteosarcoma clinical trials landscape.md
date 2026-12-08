@@ -1,6 +1,6 @@
 # Osteosarcoma clinical trials: what 40 years of registrations show
 
-*Step 1 of the For John dot-connecting plan. Built from every study on ClinicalTrials.gov that lists osteosarcoma as a condition (758 studies, 603 of them interventional trials), a Europe PMC search of each finished trial's registry number, and a one-by-one follow-up search of nine trials whose results looked missing. Last revised November 14, 2026, after an independent audit; JCOG0905 note added November 19, 2026. Data: `data/osteosarcoma_trials.csv`, `data/osteosarcoma_trials_flags.csv`, `data/osteosarcoma_trials_publications.csv`. Scripts: `tools/trial_miner.py`, `tools/retag_trial_scope.py`, `tools/trial_analysis.py`, `tools/trial_publication_check.py`. Follow-up search log: `research_notes/Lost trial results/lost_trials_search.md`.*
+*Step 1 of the For John dot-connecting plan. Built from every study on ClinicalTrials.gov that lists osteosarcoma as a condition (758 studies, 603 of them interventional trials), a Europe PMC search of each finished trial's registry number, and a one-by-one follow-up search of nine trials whose results looked missing. Last revised November 14, 2026, after an independent audit; JCOG0905 note added November 19, 2026; updated December 2 and 8, 2026 (see the change log). Data: `data/osteosarcoma_trials.csv`, `data/osteosarcoma_trials_flags.csv`, `data/osteosarcoma_trials_publications.csv`. Scripts: `tools/trial_miner.py`, `tools/retag_trial_scope.py`, `tools/trial_analysis.py`, `tools/trial_publication_check.py`. Follow-up search log: `research_notes/Lost trial results/lost_trials_search.md`.*
 
 ## Summary
 
@@ -130,7 +130,7 @@ That leaves 21 trials and about 810 patients with no results found (our calculat
 
 1. Contact the sponsors of the four unreported randomized trials (Lee's Pharmaceutical, Sun Yat-sen University, Simcere, GRAACC), and search CNKI, Wanfang and the Chinese trial registry for the three Chinese trials.
 2. Read the GLU 1 thesis and the EU trials register results page for NCT02022358 when access allows.
-3. Step 2 of the plan: extract claims from the osteosarcoma literature and link them to these trials and to the NIH grants.
+3. Step 2 of the plan is done: `reports/Osteosarcoma literature map.md`.
 
 ## Change log
 
@@ -162,3 +162,7 @@ That leaves 21 trials and about 810 patients with no results found (our calculat
 - "The five largest" randomized trials became "the five largest whose status is unknown"; the largest overall include recently updated trials.
 - The 23 unpublished trials: 6 have unknown status, so "ended" became "ended, or were due to end".
 - After a further independent check (December 2): NCT01258634 stopped after its lead investigator left, so poor recruitment in osteosarcoma-only trials is "10 or 11"; AOST2032, counted here as suspended, is listed as recruiting again (registry update submitted November 23, 2026).
+
+**December 8, 2026 (second-model re-check, `research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md`).**
+- Next steps: step 2 of the plan (the literature map) is marked done.
+- Header now gives the December update dates.

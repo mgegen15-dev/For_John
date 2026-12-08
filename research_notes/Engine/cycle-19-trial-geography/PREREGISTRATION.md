@@ -35,4 +35,4 @@ In `PREDICTIONS.md`:
 
 ## Deviations
 
-*None yet.*
+1. **Corrected input (recorded December 8, 2026).** A blind second reading of cycle 12's classification by a different frontier AI model, adjudicated against the saved records, found that NCT04616560 does not take osteosarcoma (its entry rules require Wilms tumour or desmoplastic small round cell tumour). The trial list therefore has 31 trials, not the 32 stated above. The analysis was re-run unchanged on the corrected list. P52 stays wrong; P53 changes from right to wrong, since no remaining trial has sites in 20 or more states.

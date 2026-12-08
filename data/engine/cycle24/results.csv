@@ -1,0 +1,12 @@
+section,measure,variant,patients,poor_response,odds_ratio_per_sd,lo_95,hi_95,p,method,verdict_or_note
+primary,MYC RNA,"18 new patients, Huvos 1-2 = poor, per SD",18,10,1.340,0.482,3.726,0.5746,maximum likelihood (cycle 15's logistic),Inconclusive
+replication pool,MYC RNA,look 1 of the new-patients-only pool (1 cohort: GSE87437),18,10,1.340,0.482,3.726,0.5746,,Inconclusive
+secondary 1,MYC RNA,"all 21 tumours, Huvos coding (not independent of cycle 15)",21,12,1.671,0.592,4.720,0.3322,maximum likelihood (cycle 15's logistic),
+secondary 2,MYC RNA,"18 new patients, GOOD/POOR label as outcome",18,9,1.255,0.473,3.334,0.6480,maximum likelihood (cycle 15's logistic),
+secondary 3,MYC RNA,"17 patients, the tumour whose label and grade disagree left out",17,9,1.308,0.467,3.662,0.6087,maximum likelihood (cycle 15's logistic),
+secondary 4,MYC RNA,Spearman correlation with Huvos grade 1-4 (18),18,10,0.084,,,0.7405,Spearman rho (not an odds ratio),negative = poorer response with more MYC
+secondary 5,MYC RNA,"18 new patients, Firth penalised logistic",18,10,1.231,0.457,3.312,0.6810,Firth penalised likelihood,
+secondary 6,MYC RNA,"18 new patients, per SD of rank-based normal scores (Blom)",18,10,0.982,0.377,2.556,0.9702,maximum likelihood (cycle 15's logistic),
+secondary 7,CCNE1 RNA,"18 new patients, per SD (no verdict)",18,10,1.228,0.463,3.254,0.6799,maximum likelihood (cycle 15's logistic),cycle 15 pooled 0.88 (0.59-1.30)
+secondary 7,"9p21 loss score, per SD","18 new patients, per SD (no verdict)",18,10,1.337,0.493,3.630,0.5683,maximum likelihood (cycle 15's logistic),cycle 15 pooled 1.29 (0.85-1.97)
+secondary 8,MYC RNA,"fixed-effect meta-analysis, cycle 15's 3 cohorts + this cycle (NOT evidence of replication)",127,74,1.547,1.053,2.271,0.0262,,"cycle 15 weight 0.86; Cochran's Q (this cycle vs cycle 15) 0.09, df 1, p 0.77"

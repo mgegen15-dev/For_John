@@ -1,10 +1,10 @@
 # Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard
 
-*Built from trial papers (full text where open access), ClinicalTrials.gov records and preclinical studies. Last revised November 14, 2026, after an independent audit; updated November 19, 2026 (MYC, CabOSTar results, new resected-relapse benchmark; see the change log). Working notes with every source: `research_notes/Kinase inhibitors/notes.md`. Uses the same figures as the pooled control dataset (`reports/Osteosarcoma pooled control dataset.md`) and the trials landscape report.*
+*Built from trial papers (full text where open access), ClinicalTrials.gov records and preclinical studies. Last revised December 8, 2026 (see the change log). Working notes with every source: `research_notes/Kinase inhibitors/notes.md`. Uses the same figures as the pooled control dataset (`reports/Osteosarcoma pooled control dataset.md`) and the trials landscape report.*
 
 ## Summary
 
-Oral kinase inhibitors that block VEGFR2, the main receptor for the blood-vessel growth signal VEGF, are the most consistently active drugs in relapsed osteosarcoma, with the best evidence for regorafenib, cabozantinib, sorafenib, apatinib and lenvatinib; kinase inhibitors that do not block VEGFR2, such as imatinib, dasatinib and alisertib, have not worked. Separately, a B7-H3 antibody-drug conjugate has beaten chemotherapy in one randomized relapse trial (ARTEMIS-011; see `reports/Osteosarcoma research landscape and gaps.md`). The effect looks mainly anti-vascular: lung metastases turn necrotic and hollow out, and PET scans dim within four weeks. The benefit is real but brief: in the cabozantinib trial CABONE, 33% of patients were free of progression at 6 months by the trial's own primary endpoint, and only 9.5% at 12 months by Kaplan–Meier estimate. No randomized trial has shown longer survival, and no test can yet say who will benefit. Between about one tumour in four (23.5%) and nearly half (46.9%) carry extra copies of VEGF-pathway genes, depending on the definition (81 TARGET-OS tumours at diagnosis; our calculation), and a US cancer-centre cohort reports at least 40%; but no clinical study we found has checked whether those patients respond better. That check can be done with samples that already exist, and it is the single most useful next step.
+Oral kinase inhibitors that block VEGFR2, the main receptor for the blood-vessel growth signal VEGF, are the most consistently active drugs in relapsed osteosarcoma, with the best evidence for regorafenib, cabozantinib, sorafenib and apatinib, and weaker evidence for lenvatinib; kinase inhibitors that do not block VEGFR2, such as imatinib, dasatinib and alisertib, have not worked. Separately, a B7-H3 antibody-drug conjugate has beaten chemotherapy in one randomized relapse trial (ARTEMIS-011; see `reports/Osteosarcoma research landscape and gaps.md`). The effect looks mainly anti-vascular: lung metastases turn necrotic and hollow out, and PET scans dim within four weeks. The benefit is real but brief: in the cabozantinib trial CABONE, 33% of patients were free of progression at 6 months by the trial's own primary endpoint, and only 9.5% at 12 months by Kaplan–Meier estimate. No randomized trial has shown longer survival, and no test can yet say who will benefit. Between about one tumour in four (23.5%) and nearly half (46.9%) carry extra copies of VEGF-pathway genes, depending on the definition (81 TARGET-OS tumours at diagnosis; our calculation), and a US cancer-centre cohort reports at least 40%; but no clinical study we found has checked whether those patients respond better. That check can be done with samples that already exist, and it is the single most useful next step.
 
 **How to read the labels.** After each key number we say where it comes from:
 
@@ -29,7 +29,7 @@ Relapsed, measurable osteosarcoma. "PFS" means progression-free survival; "OS" m
 | Cabozantinib, ages 2–30 | COG ADVL1622 | 29 | Response or disease control over six cycles 35%; PFS at 1 year 14.7%; OS at 1 year 35.9% (registry). We found no peer-reviewed paper | NCT02867592 |
 | Apatinib | Peking University phase 2, ages 16 and older, one centre | 37 | 4-month PFS 57%; response rate 43%, investigator-assessed and including unconfirmed responses; median PFS 4.5 months (paper, abstract only) | PMID 30559126 |
 | Sorafenib | Italian Sarcoma Group | 35 | 4-month PFS 46%; median PFS 4 months (paper, abstract only) | PMID 21527590 |
-| Lenvatinib | ITCC-050 | 31 | 4-month PFS 29% by simple count, 38% by Kaplan–Meier (paper, full text); 32% in 28 patients in the registry; median PFS 3.0 months | PMID 34562750 |
+| Lenvatinib | ITCC-050 | 31 | 4-month PFS 29% by simple count, 38% by Kaplan–Meier (paper, full text); 32% in 28 patients in the registry; median PFS 3.0 months; the trial did not reject its null hypothesis (paper, abstract only) | PMID 34562750 |
 | Anlotinib | Chinese bone-tumour trial, osteosarcoma subgroup | 29 | 3-month PFS 76%; median PFS 4.8 months (paper, full text) | PMID 35692789 |
 | Lenvatinib + IE vs IE | OLIE (randomized) | 81 | PFS 6.5 vs 5.5 months, HR 0.54, not significant. OS 11.9 vs 17.4 months (HR 1.28) at the primary analysis; HR 0.93 at the final analysis (paper, full text) | PMC11581622 |
 | Apatinib + IE vs IE | OAIE (randomized 2:1, China) | 81 | PFS 5.5 vs 3.4 months, HR 0.60; OS 18.1 vs 22.9 months, HR 1.48 (paper, full text). The control arm received more chemotherapy (see below) | PMC12647724 |
@@ -54,11 +54,11 @@ Relapsed, measurable osteosarcoma. "PFS" means progression-free survival; "OS" m
 
 ## 1. Why they work: which kinase matters
 
-**What the tumours carry.** Osteosarcoma has few point mutations but many extra gene copies. Two of the commonly amplified regions hold the pills' targets. In one US cohort they rarely occurred together, but in open TARGET-OS data they overlapped in 4 of 81 tumours, more often than chance, though weakly (p = 0.0496; copy-number report):
+**What the tumours carry.** Osteosarcoma has few point mutations but many extra gene copies. Two of the commonly amplified regions hold the pills' targets. In one US cohort they rarely occurred together, but in open TARGET-OS data they did not exclude each other: 4 of 81 tumours carried both, a borderline excess over chance (p = 0.0496) that is not seen at a stricter cut-off (copy-number report):
 
 | Gene region | Genes | How often | Source |
 |---|---|---|---|
-| 6p21 | VEGFA (the vessel growth signal) | 24% of 59 evaluable patients (MSK cohort of 66) (paper, full text); 23% (Sayles, whole genomes) (paper, full text; the audit could not re-open it) | PMID 31175097 (PMC6825534); PMC7134333 |
+| 6p21 | VEGFA (the vessel growth signal) | 24% of 59 evaluable patients (MSK cohort of 66) (paper, full text); 23% (Sayles, whole genomes) (paper, full text) | PMID 31175097 (PMC6825534); PMC7134333 |
 | 4q12 | KDR (= VEGFR2), PDGFRA, KIT | 20% of 66 (MSK), with strong PDGFRA protein (paper, full text) | PMID 31175097 (PMC6825534) |
 | 8p11 | FGFR1 | 8.7% overall (24 of 275), and 18.5% of poor chemotherapy responders against none of the good responders (paper, full text) | PMID 24861215 (PMC4303166) |
 | MET | MET receptor (cabozantinib target) | First cloned from an osteosarcoma cell line; drives bone-cell transformation in models; not often amplified | reviewed in PMC8763616 |
@@ -75,7 +75,7 @@ Together, at least 40% of patients have VEGFA or PDGFRA amplification in that co
 
 - **Tumours die from the inside rather than shrink.** In CABONE, which treated both osteosarcoma and Ewing sarcoma, 12 of 90 patients had a collapsed lung: 4 with osteosarcoma and 8 with Ewing sarcoma. All had metastases near the lung surface, and seven showed hollowed-out (cavitated) metastases from drug-induced necrosis. One responder had lung metastases removed, and no live tumour was left (paper, full text; PMC8763616).
 - **PET scans respond fast.** 65% (20 of 31) of evaluable CABONE osteosarcoma patients had a partial metabolic response after one 4-week cycle. They stayed progression-free longer: median 7.2 months, against 1.8 months for those whose PET worsened (paper, full text; PMC8763616).
-- **Signs of strong VEGFR blockade go with benefit.** With apatinib, patients who got high blood pressure, poor appetite or an underactive thyroid did better (PMID 32021426, abstract only).
+- **Some side effects may go with benefit.** With apatinib, in 37 patients, poor appetite went with longer progression-free survival and an underactive thyroid with clinical benefit; the links with high blood pressure and collapsed lung did not reach statistical significance (P = 0.07) (PMID 32021426, abstract only).
 - **The most selective drug is among the most active.** Apatinib, the most VEGFR2-selective of these drugs, reported a 43% response rate (PMID 30559126). That figure comes from a single centre, was investigator-assessed and includes unconfirmed responses. It is not directly comparable with CABONE's centrally reviewed 12%. *Our reading: VEGFR2 blockade may be enough for most of the effect, and the extra targets (MET, FGFR, PDGFR, RAF) may add to it. This rests on cross-trial comparison, not a head-to-head test.*
 
 **Immune effect: unproven.** Adding a PD-1 antibody to apatinib (APFAO) did not reach its 6-month target (paper, full text; PMC7223462). A retrospective series of cabozantinib with or without checkpoint inhibitors, across all sarcomas, found no difference (PMID 43020951, abstract only). Lab work shows apatinib lowers PD-L1 on osteosarcoma cells (PMID 29225166), but no clinical immune benefit has been shown.
@@ -86,13 +86,13 @@ No marker has been validated. A 2024 European paper on tissue sampling states it
 
 | Lead | What was seen | Strength | Source |
 |---|---|---|---|
-| **Lung-only disease** | Apatinib + PD-1 antibody: median PFS 6.9 months with lung-only disease vs 2.1 months with bone or soft-tissue lesions only; lesion site was the only independent factor (paper, full text) | Moderate, consistent across reports | PMC7223462; OAIE authors' comment, PMC12647724; PMID 39030807 |
+| **Lung-only disease** | Apatinib + PD-1 antibody: median PFS 6.9 months with lung-only disease vs 2.1 months with bone or soft-tissue lesions only; lesion site was the only independent factor (paper, full text) | Moderate (one trial plus the same group's later comment) | PMC7223462; OAIE authors' comment, PMC12647724 |
 | **Early PET response** | CABONE: response after one cycle predicted PFS (p<0.0001) (paper, full text) | Moderate, but it is an early-response marker, not a selection test | PMC8763616 |
 | Blood VEGF-A and soluble MET | CABONE: low VEGF-A went with longer survival (13.2 vs 8.2 months); high soluble MET went with longer PFS (7.8 vs 5.4) (paper, full text) | Weak (36 patients, many tests) | PMC8763616 |
 | Tumour PD-L1 ≥5% | Longer PFS on apatinib + PD-1 antibody (p=0.004); only 6 of 28 positive (paper, full text) | Weak | PMC7223462 |
-| Side effects | High blood pressure, anorexia and thyroid changes linked to benefit (paper, abstract only) | Weak, and only known after treatment starts | PMID 32021426 |
+| Side effects | Poor appetite linked to longer PFS and an underactive thyroid to clinical benefit, in 37 patients; links with high blood pressure and collapsed lung did not reach statistical significance (paper, abstract only) | Weak, and only known after treatment starts | PMID 32021426 |
 | Inherited VEGFR2 variant | One genotype linked to longer PFS (5.0 vs 3.1 months) on apatinib (paper, abstract only) | Weak, retrospective | PMID 32215805 |
-| Earlier use | OLIE: larger gap in patients with no prior ifosfamide or one prior line (paper, full text). French real-world data: disease stays controlled longer when pills are used earlier, 7.6 months as first treatment for metastatic disease vs 4.8 as third (paper, abstract only) | Weak | PMC11581622; PMID 41017203 |
+| Earlier use | OLIE: median PFS 8.2 vs 6.0 months in patients with no prior ifosfamide and 6.9 vs 5.5 with one prior line; the authors call these outcomes similar to the overall result; they suggest earlier use may help but call the subgroup analyses exploratory and limited by small numbers (paper, full text). French real-world data: time to next treatment on a pill was 7.6 months as first treatment for metastatic disease, 6 as second and 4.8 as third, but all treatments in the same series fell in a similar way (8.2, 5.7, 3.7 months), so this does not show that earlier use helps the pills in particular (paper, abstract only) | None shown | PMC11581622; PMID 41017203 |
 | Tumour VEGFA, KDR, PDGFRA, FGFR1 or MET amplification | **Not tested in patients in any study we found.** Only lab and liver-cancer evidence | None in patients | — |
 
 **Age.** A Canadian real-world series found no link between age and benefit (PMID 37724607, abstract only). Children and young adults benefit in a similar range to adults: ITCC-050, ADVL1622, and a Japanese series in patients with a median age of 17 (PMID 37073613, abstract only).
@@ -125,7 +125,7 @@ Pooling patient-level data from the two trials could tell these apart.
 | Bone lesions resist; lung lesions respond | APFAO, OAIE commentary | Clinical observation |
 | Progression after chemotherapy stops | Almost all progressions in ITCC-050 came after IE ended, as reported by the OAIE authors | Clinical observation |
 | mTORC2 switched on after sorafenib | Basis for adding everolimus, which then missed its trial target (6-month PFS 45%, target 50%) | Lab, then clinical (PMID 23434734, 25498219) |
-| FGFR–ERK signalling switched on at the tumour–lung border when nearby tumour cells die | Live lung-metastasis models; blocked by an FGFR inhibitor or pazopanib | Lab, preprint (bioRxiv 2026, not peer reviewed; indexed in PubMed as PMID 42856637; abstract only) |
+| FGFR–ERK signalling switched on at the tumour–lung border after an MCL1 inhibitor killed nearby tumour cells | Live lung-metastasis models; blocked by an FGFR inhibitor or by pazopanib. This is escape from a different drug, not from a VEGFR2-blocking pill | Lab, preprint (bioRxiv 2026, not peer reviewed; indexed in PubMed as PMID 42856637; abstract only) |
 | PTEN loss and MAPK reactivation; IL-6/STAT3; others | Anlotinib-resistant cell lines | Lab only (PMID 35318116, 37404767, 38532893) |
 | Resistant clones with MYC, CCNE1, VEGFA, IGF1R amplification | Whole genomes of relapses (8 patients) | Clinical genomics, not specific to pills (PMID 37812025) |
 | MYC-driven tumour cells resist cabozantinib | Cell lines from MYC-hyperactivated mouse osteosarcomas needed about 8 times more cabozantinib to be inhibited than p53-driven lines (mean IC50 5.51 against 0.65 µM; fold change our calculation). In mice, cabozantinib-containing regimens still delayed progression of MYC-driven tumours compared with no treatment | Lab, preprint (Kappa et al., bioRxiv, September 2026, [doi 10.64898/2026.09.21.753033](https://doi.org/10.64898/2026.09.21.753033); preprint, abstract only) |
@@ -145,7 +145,7 @@ Pooling patient-level data from the two trials could tell these apart.
 | Sunitinib + nivolumab (IMMUNOSARC) | Median PFS 3.5 months in 17 osteosarcoma patients (paper, full text) | PMID 39540661 |
 | Cabozantinib + topotecan/cyclophosphamide | Too toxic when given at the same time; cabozantinib tolerated only on days 8–21 (paper, abstract only) | PMID 37715723 |
 
-**Running, no results yet** (registry, 14 November 2026):
+**Running, no results yet** (registry, December 8, 2026):
 
 - regorafenib + nivolumab (SARC038, NCT04803877, active, not recruiting);
 - cabozantinib + atezolizumab (NCT05019703);
@@ -157,7 +157,7 @@ Pooling patient-level data from the two trials could tell these apart.
 
 **Rational combinations not yet tried in patients.** Based on ClinicalTrials.gov searches on 14 November 2026; other registries were not searched.
 
-- **Pill + selective FGFR blocker.** No trial found. Supported by the FGFR–ERK escape preprint and by FGFR1 amplification in 18.5% of poor chemotherapy responders.
+- **Pill + selective FGFR blocker.** No trial found. The only support is indirect: FGFR1 amplification in 18.5% of poor chemotherapy responders.
 - **Pill + selective MET blocker** (capmatinib, tepotinib, savolitinib). No trial found. Pazopanib + crizotinib was synergistic in cell and mouse models (PMID 38423639).
 - **Pill + FAK blocker** (defactinib). No osteosarcoma trial found outside a basket study.
 - **Pill + PI3K or IL-6 receptor blockers**, from the anlotinib-resistance work. No trial found.
@@ -189,13 +189,13 @@ Pooling patient-level data from the two trials could tell these apart.
 | Blood pressure, kidney, skin | Dose-limiting in children at higher cabozantinib doses; side effects at every dose level (paper, abstract only) | PMID 29693796 |
 | Formulation | Cabozantinib comes only as tablets (no liquid found); lenvatinib capsules can be dispersed in water or apple juice ([label summary](https://drugs.com/dosage/lenvima.html)) | — |
 
-**Front-line and maintenance trials, status on 14 November 2026** (registry):
+**Front-line and maintenance trials, status on December 8, 2026** (registry):
 
 | Trial | Question | Status |
 |---|---|---|
-| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Listed as recruiting again in a registry update submitted November 23, 2026**, although on December 2 most of its sites (201 of 205) were still listed as suspended. It was listed as suspended in an October 27, 2026 registry update, with the reason "Extend the observation period for current patients". The dose-finding part closed in May 2025. We found no public explanation for the pause |
+| COG AOST2032 (NCT05691478) | Cabozantinib added to MAP chemotherapy, then 6 months of cabozantinib alone, in newly diagnosed patients; 1,122 planned | **Listed as recruiting again in a registry update submitted November 23, 2026**, although on December 8 most of its sites (201 of 205) were still listed as suspended. It was listed as suspended in an October 27, 2026 registry update, with the reason "Extend the observation period for current patients". The dose-finding part closed in May 2025. We found no public explanation for the pause |
 | Ipsen CabOSTar (NCT06341712) | Cabozantinib vs supportive care for residual disease after first-line treatment | **Terminated** after 10 patients (November 2024 – February 2026) for recruitment problems. Results posted 29 October 2026 contain **no efficacy data**: every efficacy outcome says the planned analyses "were not performed as the study was terminated early"; only adverse events are reported, for 5 patients on cabozantinib and 3 on supportive care alone (registry, 19 November 2026) |
-| FOSTER-CabOS, part of the FOSTER platform (NCT07871864) | 12 cycles (about 12 months) of cabozantinib vs supportive care after first-line treatment, 8 European countries. The 530 planned patients are for the whole FOSTER platform, not FOSTER-CabOS alone | **Recruiting** since 7 October 2026 |
+| FOSTER-CabOS, part of the FOSTER platform (NCT07871864) | 12 cycles (about 12 months) of cabozantinib vs supportive care after first-line treatment, 8 European countries. The 530 planned patients are for the whole FOSTER platform, not FOSTER-CabOS alone | **Recruiting** since 7 October 2026 (1 of 77 listed sites open on December 8) |
 | Léon Bérard (NCT04055220) | Regorafenib maintenance vs observation after first-line treatment, bone sarcomas, 168 planned | Recruiting since 2020 |
 | Peking University (NCT04351308) | Apatinib or PD-1 antibody added for poor responders at diagnosis | Status unknown since 2020 |
 
@@ -237,7 +237,6 @@ Pooling patient-level data from the two trials could tell these apart.
 
 - **Site, not genes, explains benefit.** Compare lung and bone lesions *within the same patients* on existing trial scans.
 - **Pill maintenance after lung relapse surgery.** A randomized trial of pill maintenance after complete surgical removal of a lung relapse, judged against the resected-relapse arms in the pooled control dataset.
-- **Pill plus an FGFR blocker**, to stop the FGFR–ERK escape seen at the tumour–lung border.
 
 ## Limits
 
@@ -257,6 +256,13 @@ Pooling patient-level data from the two trials could tell these apart.
 4. **Read the SARC024 full text** (free on PMC, PMC7799443) **and the REGOBONE full text** when access allows, for subgroup data.
 
 ## Change log
+
+**December 8, 2026.** Updated after the second-model re-check (`research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md`).
+
+- **FGFR–ERK preprint (PMID 42856637):** it studied escape from an MCL1 inhibitor, not from a pill, and pazopanib blocked that escape. The resistance-table row now says so; it is no longer cited as support for a pill + FGFR blocker, and that runner-up idea was removed.
+- **Who responds:** the "earlier use" lead now reports OLIE's subgroups as the authors do (similar, exploratory) and the French time-to-next-treatment figures with their all-treatment comparison; its strength is now "None shown". The fruquintinib study (PMID 39030807) was removed from the lung-only row, which it does not support. The apatinib side-effect links now say which reached statistical significance.
+- **Lenvatinib:** ITCC-050 did not reject its null hypothesis; the summary now calls its evidence weaker.
+- **Wording and dates:** the 6p21 × 4q12 overlap described as borderline; registry statuses re-checked on December 8, 2026 (FOSTER: 1 of 77 sites open); the whole-genome paper caveat removed after re-reading PMC7134333.
 
 **December 2, 2026.** Updated after the deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).
 
