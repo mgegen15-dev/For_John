@@ -22,9 +22,7 @@
   },
   "all21_poor_by_huvos": 12,
   "all21_poor_by_label": 11,
-  "grade_label_disagree": [
-   "itcc0500"
-  ],
+  "grade_label_disagree_count": 1,
   "probes_chosen": {
    "MYC": "202431_s_at",
    "CCNE1": "213523_at",

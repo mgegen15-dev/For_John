@@ -283,3 +283,5 @@ In `PREDICTIONS.md`:
 - **The fetch step** is also reachable as `python3 tools/engine_cycle24_myc_rna_replication.py fetch`, which runs `tools/engine_cycle24_fetch.py`. All four files matched the sha256 values recorded when the plan was written.
 
 Also: `array_qc.py`, listed under "Files for the run" as committed with this plan, was left out of commit `8944af5`. It is added unchanged from the planning folder with the results. It reads only the expression table (no sample characteristics), so it could not have shown response; but git cannot show that it predates the run.
+
+**2026-12-08 (after the independent check).** The report also gives the main result per doubling of MYC signal (1.27, 0.55–2.92), a descriptive rescale not named in this plan. The summary file stores the count of tumours whose Huvos grade and label disagree, not the sample ID. The cycle 24 script and outputs were first committed in `4885f39`, a work-in-progress commit whose message does not name them.

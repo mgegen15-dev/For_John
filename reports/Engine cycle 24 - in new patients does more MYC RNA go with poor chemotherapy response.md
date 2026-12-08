@@ -36,7 +36,7 @@ Engine cycle 15 found that tumours with more MYC RNA responded worse to chemothe
 | Replication pool, look 1 (this cohort only) | 18 (10) | 1.34 | 0.48–3.73 | 0.57 | Inconclusive |
 | For comparison: cycle 15, MYC RNA, three cohorts | 109 (64) | 1.58 | 1.05–2.40 | 0.03 | Supported |
 
-- **Per doubling of MYC signal instead of per SD:** 1.27 (0.55–2.92). The same result on another scale.
+- **Per doubling of MYC signal instead of per SD:** 1.27 (0.55–2.92). The same result on another scale; a descriptive rescale not named in the plan (see Deviations).
 - **Not refuted:** the upper end, 3.73, is far above the 1.5 that would rule out cycle 15's size of effect.
 
 ## Secondary analyses (not used for the verdict)
@@ -45,7 +45,7 @@ Engine cycle 15 found that tumours with more MYC RNA responded worse to chemothe
 |---|---|---|---|---|
 | 1 | All 21 tumours, the 3 likely also in cycle 15 included (**not independent of cycle 15**) | 21 (12) | 1.67 (0.59–4.72) | 0.33 |
 | 2 | The GOOD/POOR label as the outcome | 18 (9) | 1.26 (0.47–3.33) | 0.65 |
-| 3 | Without itcc0500, whose Huvos grade (2) and label (GOOD) disagree | 17 (9) | 1.31 (0.47–3.66) | 0.61 |
+| 3 | Without the one tumour whose Huvos grade and response label disagree | 17 (9) | 1.31 (0.47–3.66) | 0.61 |
 | 4 | Spearman correlation of MYC with Huvos grade 1–4 (negative = poorer response with more MYC) | 18 | ρ = +0.08 | 0.74 |
 | 5 | Firth's penalised model | 18 (10) | 1.23 (0.46–3.31) | 0.68 |
 | 6 | Rank-based normal scores | 18 (10) | 0.98 (0.38–2.56) | 0.97 |
@@ -72,14 +72,9 @@ Engine cycle 15 found that tumours with more MYC RNA responded worse to chemothe
 - No built-in check was possible.
 - The model was unadjusted, as planned. The dataset records no sex or survival.
 
-## Predictions
-
-- **P62: wrong.** MYC RNA was not supported: 1.34 per SD (95% CI 0.48–3.73). Given 5%.
-- **P63: right.** The odds ratio was above 1 (1.34), the same direction as cycle 15. Given 65%. This is weak evidence: the plan put the chance of this at 50% if there were no effect, and the rank-based estimate was 0.98.
-
 ## Deviations
 
-None in the analysis. Details the plan left open (the annotation file used, how convergence was checked, how Cochran's Q was computed, z-scoring the rank-based scores) were fixed in the script before it was first run, and are recorded in the plan's Deviations section. The planning script `array_qc.py`, listed in the plan but left out of its commit, is added unchanged beside the plan.
+None that affects a verdict. One descriptive rescale not named in the plan is reported: the main result per doubling of MYC signal. Details the plan left open (the annotation file used, how convergence was checked, how Cochran's Q was computed, z-scoring the rank-based scores) were fixed in the script before it was first run, and are recorded in the plan's Deviations section. The planning script `array_qc.py`, listed in the plan but left out of its commit, is added unchanged beside the plan.
 
 ## Re-running
 
@@ -97,4 +92,5 @@ None in the analysis. Details the plan left open (the annotation file used, how 
 
 ## Change log
 
+- 2026-12-08: after an independent check on the second model, the per-doubling result is declared as unplanned, the tumour with discordant grade and label is no longer identified, and a section repeating the summary was removed.
 - 2026-12-08: cycle run and reported. H1 (MYC RNA, 18 new patients) inconclusive: 1.34 per SD (95% CI 0.48–3.73). Replication pool look 1 inconclusive. No built-in check. P62 wrong, P63 right. No deviations in the analysis.

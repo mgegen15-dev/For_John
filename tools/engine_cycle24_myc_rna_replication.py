@@ -197,7 +197,7 @@ def main():
                   "main_poor_by_label": int(yl[new].sum()),
                   "main_huvos_grade_counts": {str(k): int((hv[new] == k).sum()) for k in (1, 2, 3, 4)},
                   "all21_poor_by_huvos": int(yg.sum()), "all21_poor_by_label": int(yl.sum()),
-                  "grade_label_disagree": disc,
+                  "grade_label_disagree_count": len(disc),
                   "probes_chosen": D["probes"], "candidate_probes": D["candidates"],
                   "sd_log2_signal_main18": {g: float(np.std(vals[g][new], ddof=1)) for g in GENES}},
          "primary": {}, "secondary": {}, "verdicts": {}}
