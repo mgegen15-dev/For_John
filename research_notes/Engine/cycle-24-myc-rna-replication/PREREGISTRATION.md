@@ -275,4 +275,11 @@ In `PREDICTIONS.md`:
 
 ## Deviations
 
-None yet.
+**2026-12-08 (run).** No departure from the analysis above. Details the plan left open, fixed in `tools/engine_cycle24_myc_rna_replication.py` before it was first run:
+- **Annotation file:** cycle 15's `gpl570_map` is pointed at `data/engine/cycle24/raw/GPL570.annot.gz`, which is byte-identical to cycle 1's copy (same sha256).
+- **Convergence check for the Firth fallback:** cycle 15's `logistic` does not report convergence, so the script checks that the likelihood's gradient is zero at the returned estimate. Every maximum-likelihood fit converged and no estimate came near separation, so the fallback was not used.
+- **Cochran's Q (row 8):** computed between this cycle's estimate and cycle 15's fixed-effect pooled estimate (1 degree of freedom).
+- **Rank-based scores (row 6):** the Blom normal scores are z-scored before the model, so the effect is per SD.
+- **The fetch step** is also reachable as `python3 tools/engine_cycle24_myc_rna_replication.py fetch`, which runs `tools/engine_cycle24_fetch.py`. All four files matched the sha256 values recorded when the plan was written.
+
+Also: `array_qc.py`, listed under "Files for the run" as committed with this plan, was left out of commit `8944af5`. It is added unchanged from the planning folder with the results. It reads only the expression table (no sample characteristics), so it could not have shown response; but git cannot show that it predates the run.
