@@ -6,6 +6,7 @@
 
 | Page | Latest change-log entry | Dated entries |
 |---|---|---|
+| [Engine cycle 1: does RAMP1 predict relapse?](reports/Engine%20cycle%201%20-%20does%20RAMP1%20predict%20relapse.md) | December 8, 2026 | 3 |
 | [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 7, 2026 | 4 |
 | [Research Queue](RESEARCH_QUEUE.md) | December 7, 2026 | 18 |
 | [For John: the best leads, and who could test them](reports/Ranked%20leads%20and%20research%20partners.md) | December 7, 2026 | 9 |
@@ -40,7 +41,6 @@
 | [Engine cycle 5: do osteosarcoma cells without MTAP depend more on PRMT5?](reports/Engine%20cycle%205%20-%20do%20osteosarcoma%20cells%20without%20MTAP%20depend%20on%20PRMT5.md) | November 27, 2026 | 4 |
 | [Engine cycle 3: is 9p21 deletion more common at relapse?](reports/Engine%20cycle%203%20-%20is%209p21%20deletion%20more%20common%20at%20relapse.md) | November 27, 2026 | 3 |
 | [Engine cycle 2: do lung metastases carry more CXCR4?](reports/Engine%20cycle%202%20-%20do%20lung%20metastases%20carry%20more%20CXCR4.md) | November 27, 2026 | 2 |
-| [Engine cycle 1: does RAMP1 predict relapse?](reports/Engine%20cycle%201%20-%20does%20RAMP1%20predict%20relapse.md) | November 27, 2026 | 2 |
 | [Engine cycle 18: do trials for Ewing sarcoma, rhabdomyosarcoma and other sarcomas take teenagers, and who leaves them out?](reports/Engine%20cycle%2018%20-%20do%20sarcoma%20trials%20take%20teenagers%20and%20who%20leaves%20them%20out.md) | November 27, 2026 | 2 |
 | [Engine cycle 17: before and after the FDA's 2019 guidance, across all trials](reports/Engine%20cycle%2017%20-%20before%20and%20after%20the%20FDA%20guidance%20across%20all%20trials.md) | November 26, 2026 | 2 |
 | [Engine cycle 16: since the FDA's 2019 guidance, are new early-phase cancer trials more likely to take teenagers?](reports/Engine%20cycle%2016%20-%20since%20the%20FDA%20guidance%20are%20new%20trials%20more%20open%20to%20teenagers.md) | November 26, 2026 | 1 |
@@ -67,6 +67,7 @@
 
 | Date | Record |
 |---|---|
+| December 7, 2026 | [Weekly independent audit, 2026-12-07](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_weekly_2026-12-07.md) |
 | December 7, 2026 | [Audit Q: the second-model protocol, December 7, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Q_second_model_protocol_2026-12-07.md) |
 | December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |
 | December 3, 2026 | [Audit O: home-page layout fix, December 3, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_O_homepage_layout_2026-12-03.md) |

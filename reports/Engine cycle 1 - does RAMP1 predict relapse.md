@@ -20,7 +20,7 @@ In the US TARGET-OS study, tumours with more RAMP1, part of the receptor that mi
 | GSE16091 | Affymetrix U133A | 34 | Overall survival (the only outcome recorded) | 15 |
 | GSE39055 | Illumina DASL | 37 | Recurrence-free survival | 18 |
 
-GSE39055 is one of the cohorts used by a 2023 paper reporting RAMP1 as a poor-prognosis marker (paper, abstract only; PMID 37796823). It is independent of TARGET-OS, so the plan includes it, and results are shown with and without it.
+GSE39055 is the mRNA series of GSE39058, one of the two datasets used by a 2023 paper reporting RAMP1 as a poor-prognosis marker (paper, abstract only; PMID 37796823). It is independent of TARGET-OS, so the plan includes it, and results are shown with and without it.
 
 ## Results
 
@@ -68,5 +68,6 @@ GSE39055 is one of the cohorts used by a 2023 paper reporting RAMP1 as a poor-pr
 
 ## Change log
 
+- 2026-12-08: after the weekly audit of December 7, the 2023 paper's cohort is described exactly: its abstract names GSE39058, the series that includes GSE39055.
 - 2026-11-27: probe percentiles and one p-value corrected to match a recomputation.
 - 2026-11-24: cycle run and reported. Verdict inconclusive under the pre-registered rules; discovery-size effect excluded.

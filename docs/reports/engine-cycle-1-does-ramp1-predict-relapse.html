@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#checks">Checks</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#files-and-reproduction">Files and Reproduction</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Report · Updated November 27, 2026 · 5 min read</p>
-    <p class="crumb reviewed">Last independently checked November 28, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_H_final_verification_2026-11-28.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Report · Updated December 8, 2026 · 5 min read</p>
+    <p class="crumb reviewed">Last independently checked December 8, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_weekly_2026-12-07.md">record</a>). Not yet reviewed by a human expert.</p>
     <h1>Engine Cycle 1: Does RAMP1 Predict Relapse?</h1>
     <p><em>Run November 24, 2026. The first cycle of the For John research engine: an idea generated from our own data, written down with its success and failure rules before new data were examined, then tested on patients it had never seen. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-01-ramp1/PREREGISTRATION.md"><code>research_notes/Engine/cycle-01-ramp1/PREREGISTRATION.md</code></a>, committed at 06:17 UTC (commit <code>ca12d5c</code>), with cohort choices recorded at 06:26 UTC (<code>2a24d3d</code>), both before any expression value was read. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle01_ramp1.py"><code>tools/engine_cycle01_ramp1.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle01/results.csv"><code>data/engine/cycle01/results.csv</code></a>.</em></p>
     <h2 id="summary">Summary</h2>
@@ -92,7 +92,7 @@
     </tr>
     </tbody>
     </table></div>
-    <p>GSE39055 is one of the cohorts used by a 2023 paper reporting RAMP1 as a poor-prognosis marker (paper, abstract only; PMID 37796823). It is independent of TARGET-OS, so the plan includes it, and results are shown with and without it.</p>
+    <p>GSE39055 is the mRNA series of GSE39058, one of the two datasets used by a 2023 paper reporting RAMP1 as a poor-prognosis marker (paper, abstract only; PMID 37796823). It is independent of TARGET-OS, so the plan includes it, and results are shown with and without it.</p>
     <h2 id="results">Results</h2>
     <p><img src="../figures/engine01_ramp1_forest.svg" alt="Forest plot of RAMP1 hazard ratios in the discovery cohort and three independent cohorts" /></p>
     <div class="tablewrap"><table>
@@ -184,6 +184,7 @@
     </ul>
     <h2 id="change-log">Change Log</h2>
     <ul>
+    <li>2026-12-08: after the weekly audit of December 7, the 2023 paper's cohort is described exactly: its abstract names GSE39058, the series that includes GSE39055.</li>
     <li>2026-11-27: probe percentiles and one p-value corrected to match a recomputation.</li>
     <li>2026-11-24: cycle run and reported. Verdict inconclusive under the pre-registered rules; discovery-size effect excluded.</li>
     </ul>
