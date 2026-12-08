@@ -3,7 +3,7 @@
 found mainly in the malignant cells or in the normal cells around them?
 
 Pre-registered in research_notes/Engine/cycle-25-single-cell-target-location/PREREGISTRATION.md (commit 4167efc),
-with the second-model consultation in consultation.md and the cell-calling code (pipeline/) beside it. The code in
+with the record of the plan's reviews before the commit in consultation.md and the cell-calling code (pipeline/) beside it. The code in
 pipeline/ is used unchanged; this script only drives it and adds the statistics stage.
 
   python3 tools/engine_cycle25_single_cell_targets.py fetch      # the count matrices, GENCODE v32 and the GEO text
