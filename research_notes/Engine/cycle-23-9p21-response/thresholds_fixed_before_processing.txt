@@ -1,0 +1,31 @@
+Engine cycle 23: processing and QC thresholds, written December 8, 2026, before the full set of arrays was processed
+and before any copy-number value was compared with response.
+
+What had been processed when these were written (feasibility only, no response label loaded):
+  tumour arrays GSM820994, GSM820995 (Leiden), OS_005, OS_011, OS_016 (Munich);
+  normal controls GSM566679, GSM566716, GSM566745 (GSE22984), used as the quantile target and, in the feasibility
+  run only, as the reference.
+  No gene-window value (MYC, 9p21, CDKN2A, MTAP, CDK4) was computed or looked at for any array.
+
+Fixed thresholds
+- Gene window: gene (or region) +/-100 kb, GRCh37, the same as cycle 22. Gene value = median of the re-centred
+  log2 ratios of all SNP and CN markers whose position lies in the window.
+- Re-centring: subtract the array's median log2 ratio over all autosomal markers (chromosomes 1-22).
+- Reference: per cohort, the per-marker median of theta over all of that cohort's tumour arrays (32 Leiden, 44 Munich),
+  whether or not a response is recorded.
+- Noise (technical QC, sensitivity analysis only): derivative log-ratio spread (DLRS) = IQR of successive differences
+  of autosomal markers (genome order) / 1.349 / sqrt(2). An array is "noisy" if its DLRS is more than 1.5 times its
+  cohort's median DLRS.
+- Tumour signal ("flat" arrays, sensitivity analysis only): SD of the medians of autosomal 1-Mb bins with at least
+  50 markers. "Flat" if below 0.08. (Feasibility: flat arrays 0.031 and 0.039; arrays with visible changes 0.157-0.171,
+  against 3 normals.)
+- Arrays that cannot be read, or whose DLRS is above 0.80, fail and are excluded from everything (reported by name).
+- Binary calls (secondary): relative loss < -0.621; likely deep deletion <= -1.0; amplification >= 1.0; lenient gain
+  >= 0.585 (cycle 22's definitions, applied unchanged).
+
+Added December 8, 2026, after the second-model consultation (still before any full processing or outcome comparison):
+- The "flat" rule (SD of 1-Mb bin medians below 0.08) is also used in the verdict: "Refuted" must hold with flat arrays left out.
+- Gate: Spearman correlation across the 32 Leiden arrays between our 9p21 window value (before re-centring) and the median of
+  the authors' GEO Log2Ratio in the same window must be 0.8 or more, or H1 is capped at "Inconclusive".
+- Focal measure: minimum of the 25-marker running median of re-centred log2 ratios within CDKN2A +/-100 kb (156 markers),
+  negated (secondary only).

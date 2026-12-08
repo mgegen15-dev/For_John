@@ -57,6 +57,7 @@ Each was planned in writing, with its rules, and committed before its analysis w
 - [Cycle 20: Does tumour immune signal go with better chemotherapy response?](reports/engine-cycle-20-does-tumour-immune-signal-go-with-better-chemotherapy-response.html) Inconclusive; macrophage signal leans towards better response.
 - [Cycle 21: In 186 more pet dogs, do the leads go with faster relapse?](reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html) The inflammation score, IL1B and FAK refuted; DKK1 inconclusive; more macrophage and T-cell signal went with slower relapse (not a blind test).
 - [Cycle 22: Does MYC copy number go with poor chemotherapy response?](reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html) Inconclusive for MYC, CCNE1 and 9p21 loss; cycle 15's MYC result is still unreplicated.
+- [Cycle 23: In two European cohorts, does 9p21 loss go with poor chemotherapy response?](reports/engine-cycle-23-in-two-european-cohorts-does-9p21-loss-go-with-poor-chemotherapy-response.html) Inconclusive in 66 patients; the two cohorts disagreed.
 - [Cycle 24: In new patients, does more MYC RNA go with poor chemotherapy response?](reports/engine-cycle-24-in-new-patients-does-more-myc-rna-go-with-poor-chemotherapy-response.html) Inconclusive in 18 new patients; cycle 15's MYC result is still unreplicated.
 
 ## The literature and its funding

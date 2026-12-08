@@ -61,6 +61,8 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle24/summary.json` |  | 5 | 2026-12-08 | `a4901b33239ee0e7f122c4e8149c1d4ed52d653a0fc0eed8bb230bfe517c7aca` |
 | `data/engine/cycle15/results.csv` | 28 | 1 | 2026-11-26 | `156e1f8ef5fba9e5c5523e7a8ae93c69d12c49a4b857308d338f9056a7b407f2` |
 | `data/engine/cycle15/summary.json` |  | 3 | 2026-11-26 | `d3ddbc245197bec77489f8b310e338e47fe7dd352da04da5a04e674b289536e9` |
+| `data/engine/cycle23/results.csv` | 63 | 9 | 2026-12-08 | `0b9f6f65e7d06ed3c7c2d4727274a30da6ea5ca66d3e40a8c0a935ac26713c45` |
+| `data/engine/cycle23/summary.json` |  | 17 | 2026-12-08 | `180130322384b6da3d8990f65204956cce1d6124cd9459ad25dcb2b4d413d61e` |
 | `data/engine/cycle19/results.json` |  | 0 | 2026-11-27 | `4c0d3aa4407e5688504e03e54eebd97a57b1bc864a7aad9fe3453e79b4b7b45f` |
 | `data/engine/cycle19/states.csv` | 51 | 0 | 2026-11-27 | `84e57b7e9763c51f38518fdd5007ebdb819b75d4caeaf3474f7c98fdf198dfc9` |
 | `data/engine/cycle19/trials.csv` | 31 | 5 | 2026-11-27 | `bf42f6912a9bb166d401b62070b7da09e4ab20f9407b2481ee1c54c0ded6239e` |
@@ -134,6 +136,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/survival_raw` | NCI GDC TARGET-OS clinical records and open clinical spreadsheets, and the per-patient table built from them, via tools/survival_analysis.py fetch and build; retrieved 2026-11-22; not in git because they hold one row per patient | not present on this machine | | |
 | `data/engine/cycle21/raw` | NCBI GEO GSE238110 counts and series matrix, Mannheimer et al. 2023 Supplementary Data 1 (publisher file host) and Garg et al. 2026 Table S2 (Europe PMC) (engine cycle 21), via tools/engine_cycle21_dog_replication.py fetch; retrieved 2026-12-07 | 4 | 6 | `95768ca4e0534c824cbe72e339ca147d9d0f0ae526055c1fa75bf1fdeab998cb` |
 | `data/engine/cycle22/raw` | NCBI GEO GSE154540 series matrix and GPL5477 platform table (engine cycle 22), via tools/engine_cycle22_copy_number_response.py fetch; retrieved 2026-12-07 | 2 | 19 | `9e6596d7a6b8e7303e5d4404a1439103cf6320a80d4f0d7a23fb824e35dd9904` |
+| `data/engine/cycle23/raw` | GEO GSE33153 series matrix, ArrayExpress E-MTAB-3034 IDF and SDRF, the SNP 6.0 CDF (A-AFFY-142), GPL6801 marker positions (reduced) and the Leiden authors' GEO Log2Ratio in the check windows (engine cycle 23), via tools/engine_cycle23_9p21_response.py fetch; the 79 CEL files are streamed to a RAM disk by the analysis and not kept; retrieved 2026-12-08 | 6 | 86 | `0352a7d2ba46e7a468354e2d4f6b5ced405969382075595d69fbb6fc62a850bb` |
 | `data/engine/cycle24/raw` | NCBI GEO GSE87437 series matrix and GPL570 annotation, plus the GSE21257 series matrix and GPL10295 platform table used only for the overlap check (engine cycle 24), via tools/engine_cycle24_fetch.py; retrieved 2026-12-08 | 4 | 31 | `77bcc93eff99dba986dc021e7abe7f9798facf8486597dd2d8379082583935c2` |
 | `data/engine/depmap/raw` | DepMap 24Q4 Public and DEMETER2, from Figshare (engine cycles 5, 6, 8, 9), via tools/engine_cycle05_06_depmap.py fetch; retrieved 2026-11-24 | 13 | 2643 | `0e4c001879378c706bd87f6ec346cfddb456dc419a9138994a226847d5e22c7f` |
 
