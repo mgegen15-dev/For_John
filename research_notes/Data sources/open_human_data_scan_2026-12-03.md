@@ -109,3 +109,5 @@ Not proxy-blocked but unusable:
 - cbioportal-datahub.s3.amazonaws.com returned 403 from S3.
 - GitHub API organisation and search endpoints are restricted to this session's repos.
 - E-utilities `db=gap` esummary returned 429.
+
+**Note, December 8, 2026 (engine cycle 24 planning).** GSE87437 is not fully independent of data already used. An outcome-blind check during cycle 24's planning compared characteristics and cross-platform expression (`research_notes/Engine/cycle-24-myc-rna-replication/identity_check.py`). It found that 3 of its 21 tumours are very likely the same patients as GSE21257's Rizzoli biopsies IOR-001, IOR-008 and IOR-015, all used in engine cycle 15: itcc0486 (GSM2331347), itcc0078 (GSM2331338) and itcc0503 (GSM2331353). The third is a weaker match. Cycle 24 excludes all three, leaving 18 new patients (10 poor and 8 good responders by Huvos grade). The other four Rizzoli samples in GSE21257 have no match in GSE87437.
