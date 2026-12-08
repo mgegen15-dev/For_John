@@ -1,6 +1,6 @@
 # For John: one-page summary
 
-*Updated December 8, 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
+*Updated December 8, 2026. An open, independent analysis of osteosarcoma research, built from public data by a family member working with frontier AI models, then checked claim by claim by separate frontier-AI review passes. The AI models were mainly Claude Opus 5.5 and Claude Fable 5.2, made by Anthropic; each has done both work and checks, and a check may run on the same model that did the work. No human expert has reviewed it yet; it is not peer-reviewed, and not medical advice. Methods and limits: [HOW_THIS_WAS_MADE.md](HOW_THIS_WAS_MADE.md).*
 
 ## Why this exists
 
