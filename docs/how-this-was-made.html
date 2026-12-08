@@ -45,7 +45,7 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#who">Who</a></li><li class="l1"><a href="#which-ai-models-did-the-work-and-the-checks">Which AI Models Did the Work and the Checks</a></li><li class="l1"><a href="#from-what">From What</a></li><li class="l1"><a href="#how-claims-were-checked">How Claims Were Checked</a></li><li class="l1"><a href="#what-the-ai-did-well-and-where-it-went-wrong">What the AI Did Well, and Where It Went Wrong</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#re-running-the-analyses">Re-Running the Analyses</a></li><li class="l1"><a href="#contact-and-corrections">Contact and Corrections</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 8, 2026 · 12 min read</p>
+    <p class="crumb">Project document · Updated December 8, 2026 · 13 min read</p>
     <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>How This Was Made</h1>
     <p><em>For John is an open, independent project. This page explains who built it, how, from what, how claims were checked, and what its limits are, so that anyone can judge how much to trust it.</em></p>
@@ -57,7 +57,7 @@
     <p>By a rough count of the messages the models wrote, work and checks together, up to the last change published before this section was written (December 8, 2026), more than three quarters came from Claude Opus 5.5, and most of the rest from Claude Fable 5.2 and Claude Opus 5. Message counts are only a rough guide to who did how much. The count comes from the project's session logs, which are private; the count and its limits are set out in <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_U_model_names_2026-12-08.md"><code>research_notes/Audit/audit_U_model_names_2026-12-08.md</code></a>.</p>
     <p><strong>The work</strong></p>
     <ul>
-    <li>Claude Opus 5.5 planned, ran and wrote up research-engine cycles 1 and 9 to 24. Claude Fable 5.2 planned cycles 25 and 26, with the second opinions on those plans and the reviews of them before they were committed; Claude Opus 5.5 ran them and wrote them up. For cycles 23 and 24, Claude Fable 5.2 gave second opinions on the plans before they were committed, and the plans were changed to follow them. Claude Fable 5.2 planned, ran and wrote up cycles 3 to 8. Cycle 2 was shared: Claude Opus 5.5 wrote its plan; Claude Fable 5.2 added the dataset choices and predictions before reading the expression data, then ran it and wrote it up.</li>
+    <li>Claude Opus 5.5 planned, ran and wrote up research-engine cycles 1 and 9 to 24. Claude Opus 5.5 drafted the slate of ideas behind cycles 25 and 26, and Claude Fable 5.2 gave the second opinion on it. Claude Fable 5.2 then wrote the plans for cycles 25 and 26 and made the reviews of them before they were committed; the last two corrections to the cycle 25 plan, worded by a Claude Fable 5.2 re-check, were applied on Claude Opus 5.5 when the plans were committed. Claude Opus 5.5 ran both cycles and wrote them up. For cycles 23 and 24, Claude Fable 5.2 gave second opinions on the plans before they were committed, and the plans were changed to follow them. Claude Fable 5.2 planned, ran and wrote up cycles 3 to 8. Cycle 2 was shared: Claude Opus 5.5 wrote its plan; Claude Fable 5.2 added the dataset choices and predictions before reading the expression data, then ran it and wrote it up.</li>
     <li>Claude Opus 5, a different model from Claude Opus 5.5, did a smaller share. It was not chosen: the service switched to it automatically in some sessions. Its work included the first versions of the surface-targets and lung-metastasis reports, a redesign of the website on November 23, 2026, and part of the audit of older reports on December 2, 2026.</li>
     <li>Two other models from the same maker made very small contributions: Claude Opus 4.8 wrote part of one early set of research notes, and Claude Haiku 5.5 was used once to look up a public contact address.</li>
     </ul>
@@ -66,7 +66,7 @@
     <li>Each check runs in a separate session that does not share the author's conversation. It is given a written brief and the repository, and checks numbers against the data and claims against their sources.</li>
     <li>Until a rule change on December 7, 2026, most checks were made in separate sessions of the same model that did the work. That change required the checker to be a different model from the author; the requirement was dropped on December 8, 2026. Which model made the checks in each period, with the exceptions, is set out in <a href="process.html">How Work Is Checked Before It Is Published</a>, rule 2.</li>
     <li>The first weekly audit (November 30, 2026) ran on Claude Opus 5.5. The second (December 7, 2026) ran on Claude Fable 5.2. Each ran as a scheduled session separate from the working session.</li>
-    <li>Since December 8, 2026 (decided after engine cycles 23 and 24, which are also dated December 8, were published), new work may be checked by the same model that did it, in a separate session. For engine cycles 25 and 26, the plans were reviewed before they were committed by Claude Fable 5.2, the model that wrote them; the analyses and reports were first checked by Claude Opus 5.5, the model that wrote them; the check before publication is recorded, with its model, in <code>research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md</code>.</li>
+    <li>Since December 8, 2026 (decided after engine cycles 23 and 24, which are also dated December 8, were published), new work may be checked by the same model that did it, in a separate session. For engine cycles 25 and 26, the plans were reviewed before they were committed by Claude Fable 5.2, the model that wrote them; the analyses and reports were first checked by Claude Opus 5.5, the model that wrote them; the check before publication was also made by Claude Opus 5.5, in separate sessions, because Claude Fable 5.2 had reached its usage limit (<code>research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md</code>).</li>
     <li>These checks were run by AI models, not by people.</li>
     </ul>
     <h2 id="from-what">From What</h2>
@@ -429,14 +429,14 @@
     <td>seconds</td>
     </tr>
     <tr>
-    <td><code>tools/engine_cycle25_single_cell_targets.py</code> (<code>fetch</code>, then <code>stage1</code>, <code>controls</code>, <code>panel</code>, or no argument for all three)</td>
-    <td>engine cycle 25: <code>data/engine/cycle25/</code> controls, results and two figures</td>
+    <td><a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle25_single_cell_targets.py"><code>tools/engine_cycle25_single_cell_targets.py</code></a> (<code>fetch</code>, then <code>stage1</code>, <code>controls</code>, <code>panel</code>, or no argument for all three)</td>
+    <td>engine cycle 25: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle25"><code>data/engine/cycle25/</code></a> controls, results and two figures</td>
     <td>NCBI GEO GSE152048, GSE162454, GSE299023, GSE318840 and GSE270231 single-cell counts, GEO records and GENCODE v32 (about 2.4 GB); stage 1 needs infercnvpy 0.7.0 and runs the committed cell-calling code in the plan's <code>pipeline/</code> folder</td>
     <td>about 15 minutes on 4 cores, plus the download</td>
     </tr>
     <tr>
-    <td><code>tools/engine_cycle26_kinase_pill_cells.py</code> (<code>fetch</code>, then <code>step0</code> or no argument)</td>
-    <td>engine cycle 26: <code>data/engine/cycle26/</code> results, Step 0 record, reference percentiles, the osteosarcoma cell-line table and one figure</td>
+    <td><a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle26_kinase_pill_cells.py"><code>tools/engine_cycle26_kinase_pill_cells.py</code></a> (<code>fetch</code>, then <code>step0</code> or no argument)</td>
+    <td>engine cycle 26: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle26"><code>data/engine/cycle26/</code></a> results, Step 0 record, reference percentiles, the osteosarcoma cell-line table and one figure</td>
     <td>GDSC release 8.5, the Sanger model list, Project Score CRISPR release 2, PRISM's per-dose file and three DepMap 24Q4 files (about 1.05 GB, via <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle26_fetch.py"><code>tools/engine_cycle26_fetch.py</code></a>, which checks every file's SHA-256); needs the shared DepMap, DEMETER2 and PRISM files of cycles 5–10</td>
     <td>under three minutes</td>
     </tr>
