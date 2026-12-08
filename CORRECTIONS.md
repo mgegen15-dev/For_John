@@ -6,6 +6,8 @@
 
 | Page | Latest change-log entry | Dated entries |
 |---|---|---|
+| [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | December 8, 2026 | 6 |
+| [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Engine cycle 1: does RAMP1 predict relapse?](reports/Engine%20cycle%201%20-%20does%20RAMP1%20predict%20relapse.md) | December 8, 2026 | 3 |
 | [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 7, 2026 | 4 |
 | [Research Queue](RESEARCH_QUEUE.md) | December 7, 2026 | 18 |
@@ -17,10 +19,8 @@
 | [Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [What's new in osteosarcoma research](reports/Whats%20new%20in%20osteosarcoma%20research.md) | December 2, 2026 | 4 |
 | [The osteosarcoma literature map: what 33,000 papers say, and what they don't](reports/Osteosarcoma%20literature%20map.md) | December 2, 2026 | 4 |
-| [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [Osteosarcoma research landscape and gaps](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md) | December 2, 2026 | 6 |
 | [Osteosarcoma clinical trials: what 40 years of registrations show](reports/Osteosarcoma%20clinical%20trials%20landscape.md) | December 2, 2026 | 3 |
-| [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 2, 2026 | 5 |
 | [NIH funding for osteosarcoma, 2015–2025](reports/NIH%20funding%20for%20osteosarcoma.md) | December 2, 2026 | 3 |
 | [Evidence risk flags for osteosarcoma genes](reports/Evidence%20risk%20flags%20for%20osteosarcoma%20genes.md) | December 2, 2026 | 3 |
 | [Engine cycle 4: which MTAP-selected drug trials could an osteosarcoma patient join?](reports/Engine%20cycle%204%20-%20MTAP-selected%20trials%20open%20to%20osteosarcoma.md) | December 2, 2026 | 5 |
@@ -52,8 +52,8 @@
 
 | Page | Last changed | History |
 |---|---|---|
+| [How work is checked before it is published](PROCESS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [Predictions log](PREDICTIONS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
-| [How work is checked before it is published](PROCESS.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [How this was made](HOW_THIS_WAS_MADE.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
 | [Home page](index.html) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John: one-page summary](SUMMARY.md) | December 7, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
@@ -67,6 +67,7 @@
 
 | Date | Record |
 |---|---|
+| December 8, 2026 | [Audit R: the trial-status watch, December 8, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_R_trial_status_watch_2026-12-08.md) |
 | December 7, 2026 | [Weekly independent audit, 2026-12-07](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_weekly_2026-12-07.md) |
 | December 7, 2026 | [Audit Q: the second-model protocol, December 7, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Q_second_model_protocol_2026-12-07.md) |
 | December 7, 2026 | [Audit P: engine cycles 21 and 22, and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md) |

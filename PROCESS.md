@@ -25,7 +25,7 @@
    The gate cannot judge whether a sentence is true or reads as medical advice. Only the reviews do that.
 4. **Fix, log, re-check.** A correction is made in the source file and noted in that file's change log with the date and reason. If the correction changes a number or a claim, the file is checked again.
 5. **Periodic audits.**
-   - **Weekly:** a scheduled frontier-AI review session runs on Mondays. It is set up in the owner's account, not in this repository. It reviews every public file the gate reports as due, the three oldest "legacy" files, and five older claims chosen at random and checked from scratch. It saves its record on a separate branch and never edits public files.
+   - **Weekly:** a scheduled frontier-AI review session runs on Mondays. It is set up in the owner's account, not in this repository. It reviews every public file the gate reports as due, the three oldest "legacy" files, and five older claims chosen at random and checked from scratch. It also runs `python3 tools/check_trials.py`, which looks up the live registry status of every trial named in the text of a public page (the explorer's data file is not scanned) and lists any whose status has changed since the last recorded snapshot, so that those pages are re-read. It saves its record on a separate branch and never edits public files.
    - **Before every frozen release:** a full independent audit of every public file, split among separate reviewers, with all findings fixed before the release is tagged.
 6. **Family-facing text gets the most care.**
    - The For Families page and the briefs give no medical advice.

@@ -423,7 +423,7 @@ found) is a GPI-anchored TGF-β co-receptor. **ULBP2** is an NKG2D ligand with a
 against 6.7 TPM). It is interesting for NK-cell approaches rather than ADCs, but it is
 stress-induced and shed, so surface levels are unstable. **EPHB2** and **EPHA3** both score
 above EPHA2 (1.05 and 0.73 against −0.94). **ROBO1** has three CAR-NK trials (NCT03931720,
-NCT03941457, NCT03940820), all from one sponsor, started in 2019 and now of unknown status
+NCT03941457, NCT03940820), all from one sponsor, registered in 2019 and now of unknown status
 (registry), which is a reason for caution. In our own exploratory survival screen of the same
 TARGET-OS cohort, higher ROBO1 RNA went with worse survival (HR 1.80, 1.21–2.68, q = 0.08; our
 calculation, `reports/Do the leads predict survival.md`); it was not chosen in advance, so it
@@ -561,6 +561,7 @@ In rough order of value per unit effort:
 
 ## Change log
 
+- 2026-12-08: the three CAR-NK trials are described as registered, not started, in 2019 (the registry gives only estimated start dates).
 - **December 2, 2026.** Corrected after a deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`) and a ClinicalTrials.gov re-check:
   - **MRC2:** "no clinical programme" was wrong. The anti-uPARAP (MRC2) ADC ADCE-D01 is recruiting adults with soft-tissue sarcoma (NCT06797999); our search missed it because the record never says MRC2.
   - **Who can join:** added that the PTK7 trials, ZL-6201 and ADCE-D01 are adults only and do not name osteosarcoma, and that the LNTH-2403 osteosarcoma trial and SOT106 admit patients from age 12 only after a first adult group. LY4175408's record now names PTK7.
