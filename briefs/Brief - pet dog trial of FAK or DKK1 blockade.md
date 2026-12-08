@@ -65,7 +65,7 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 ## Why dogs
 
 - Pet dogs develop osteosarcoma far more often than people, about ten times as often by a commonly cited estimate (not re-checked against a primary source here), and the disease is biologically similar.
-- Most dogs die of lung metastases within a year or two even with chemotherapy (review, PMID 32165755). In a 324-dog randomized trial of standard care with or without sirolimus, median survival was about 282 days (paper, abstract only; PMID 33753454).
+- Most dogs die of metastatic disease within about a year even with chemotherapy (review, PMID 32165755). In a 324-dog randomized trial of standard care with or without sirolimus, median survival was about 282 days (paper, abstract only; PMID 33753454).
 - A post-amputation study can test anti-metastatic drugs, the gap that matters most for children, within one to two years.
 - NIH funds canine osteosarcoma studies through the NCI Comparative Oncology Program and cooperative agreements at UC Davis (U01 CA281905) and Tufts (U01 CA272268) (registry). Break Through Cancer's family-funded Defying Osteosarcoma TeamLab, launched in 2025, also includes comparative canine trials (press release only).
 
@@ -107,6 +107,7 @@ No published study has reported FAK, activated FAK or DKK1 protein in dog osteos
 
 ## Change log
 
+- **December 8, 2026 (second-model re-check).** Dog survival wording matched to its source: most dogs die of metastatic disease within about a year.
 - **December 7, 2026 (engine cycle 21).** Added the 186-dog result: FAK RNA refuted and DKK1 inconclusive as markers of faster relapse. Nothing else changed.
 - **December 2, 2026 (deep audit, `research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`).**
   - "The only randomized win in relapse" corrected: regorafenib, apatinib with chemotherapy and the B7-H3 conjugate all delayed progression in randomized relapse trials; none has been shown to extend survival.

@@ -69,6 +69,8 @@
 | P57 | In the same dogs, a tumour macrophage gene score (CD163, CD14, CD68) goes with slower relapse (hazard ratio per SD below 1, interval excluding 1) | The verdict is anything other than "Supported" | Same as P56 | 45% | **Right** (see Outcomes) |
 | P58 | In 50 pre-chemotherapy biopsies, tumours with more MYC copy number (array CGH, relative to the tumour's own typical copy number) respond worse to chemotherapy before surgery (odds ratio for poor response per SD above 1, with the whole 98.33% interval, Bonferroni for three genes, above 1) | The verdict is anything other than "Supported" | GEO GSE154540; engine cycle 22, pre-registered in `research_notes/Engine/cycle-22-copy-number-response/PREREGISTRATION.md`; result due within days | 10% | **Wrong** (see Outcomes) |
 | P59 | In the same biopsies, the odds ratio for poor response per SD of MYC copy number is above 1 (the same direction as cycle 15's MYC RNA result) | The point estimate is 1 or below | Same as P58 | 60% | **Right** (see Outcomes) |
+| P62 | In 18 new patients (Rizzoli biopsies at diagnosis, not in cycle 15), tumours with more MYC RNA respond worse to chemotherapy before surgery (odds ratio for poor response, Huvos grade 1–2, per SD above 1, with the whole 95% interval above 1) | The verdict is anything other than "Supported" | GEO GSE87437, the three patients also in GSE21257 excluded; engine cycle 24, pre-registered in `research_notes/Engine/cycle-24-myc-rna-replication/PREREGISTRATION.md`; result due within days | 5% | Unresolved |
+| P63 | In the same 18 patients, the odds ratio for poor response per SD of MYC RNA is above 1 (the same direction as cycle 15) | The point estimate is 1 or below | Same as P62 | 65% | Unresolved |
 
 ## Outcomes
 
@@ -124,7 +126,7 @@
 
 | Resolved | Right | Wrong | Unresolved |
 |---|---|---|---|
-| 34 | 21 | 13 | 25 |
+| 34 | 21 | 13 | 27 |
 
 *"Unresolved" counts predictions still open, those unresolved by their own rule, and those recorded as ambiguous and not scored.*
 
