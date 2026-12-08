@@ -1,6 +1,6 @@
 # A first pooled control dataset for osteosarcoma trials
 
-*Built from arm-level results that sponsors posted to ClinicalTrials.gov, then extended with published papers and with osteosarcoma cohorts pulled out of basket trials. Last revised November 14, 2026, after an independent audit; updated November 19, 2026 with a new COG benchmark (see the change log). Scripts: `tools/pooled_controls.py` (registry extract), `tools/pool_relapse_benchmarks.py` (class pooling). Raw extract: `data/osteosarcoma_posted_outcomes.csv`, with 2,783 efficacy rows from 117 trials. Curated tables:*
+*Built from arm-level results that sponsors posted to ClinicalTrials.gov, then extended with published papers and with osteosarcoma cohorts pulled out of basket trials. Last revised December 8, 2026 (see the change log). Scripts: `tools/pooled_controls.py` (registry extract), `tools/pool_relapse_benchmarks.py` (class pooling). Raw extract: `data/osteosarcoma_posted_outcomes.csv`, with 2,783 efficacy rows from 117 trials. Curated tables:*
 
 - *`data/osteosarcoma_relapse_benchmarks.csv`: registry results.*
 - *`data/osteosarcoma_relapse_benchmarks_published.csv`: 60 rows from published papers.*
@@ -24,8 +24,8 @@ Osteosarcoma has no shared, standardized set of control outcomes against which t
 ## What is in the dataset
 
 - **Registry.** 147 studies in the osteosarcoma trial file have posted results. 117 of them report efficacy outcomes, and 34 report them for osteosarcoma patients specifically: an arm named for osteosarcoma, or a trial that enrols only osteosarcoma (registry; our calculation).
-- **Published papers.** These add 26 trials not in the registry file (about 740 patients), plus paper figures for registry trials. The 26 are the seven COG trials pooled in Lagmay 2016, the AOST0221 resected-relapse trial and 18 others (our calculation). The Lagmay pooled row and its seven component trials describe the same 96 patients, so we count them once. Leaving out ARTEMIS-011, a phase 3 trial in patients with two or more earlier treatments, gives about 620.
-- **Basket trials.** We searched the 114 basket trials with posted results and their papers. This adds 16 basket trials with about 400 osteosarcoma patients in separate arms: 332 in measurable relapse and 68 in resected relapse (our calculation). It also adds one St Jude trial, wrongly tagged as basket, which is in fact osteosarcoma-only.
+- **Published papers.** These add 26 trials whose results were not in our registry-results table (about 740 patients); some are registered trials that posted no usable results. They also add paper figures for registry trials. The 26 are the seven COG trials pooled in Lagmay 2016, the AOST0221 resected-relapse trial and 18 others (our calculation). The Lagmay pooled row and its seven component trials describe the same 96 patients, so we count them once. Leaving out ARTEMIS-011, a phase 3 trial in patients with two or more earlier treatments, gives about 620.
+- **Basket trials.** We searched the 114 basket trials closed to enrolment that had posted results when the search was done (November 14, 2026; the trial file now lists 123 basket trials with posted results), and their papers. This adds 16 basket trials with about 400 osteosarcoma patients in separate arms: 332 in measurable relapse and 68 in resected relapse (our calculation). It also adds one St Jude trial, wrongly tagged as basket, which is in fact osteosarcoma-only.
 
 ## Measurable relapsed disease
 
@@ -66,7 +66,7 @@ OAIE showed a larger gap, 66% against 42% at four months (paper, full text). Thr
 
 ## Pooled 4-month rate in measurable relapse, by drug class
 
-One row per trial arm, weighted by patients. Paper values replace registry values where both exist. The table mixes Kaplan–Meier estimates and simple counts, so treat it as approximate. The ranges are rough normal approximations and ignore differences between trials (our calculation; `tools/pool_relapse_benchmarks.py`).
+One row per trial arm, chosen by hand from the three files (the list is in `tools/pool_relapse_benchmarks.py`), weighted by patients. Paper values replace registry values where both exist. The table mixes Kaplan–Meier estimates and simple counts, so treat it as approximate. The ranges are rough normal approximations and ignore differences between trials (our calculation; `tools/pool_relapse_benchmarks.py`).
 
 | Drug class | Trial arms | Patients | 4-month rate | Range across arms |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ One row per trial arm, weighted by patients. Paper values replace registry value
 
 - **CABONE primary endpoint.** Using CABONE's primary endpoint (33% at 6 months) instead of its 4-month Kaplan–Meier estimate (71%) lowers the pill-alone rate from 52.5% to **41.4%**. The class figure therefore lies roughly between 41% and 53%, depending on which CABONE figure is used.
 - **Adding ADVL1622.** Adding the second cabozantinib cohort, COG ADVL1622, gives 49.6% across 174 patients. Its 35% is a "response or disease control over six cycles" rate, not a 4-month progression-free rate, so it is left out of the main table.
-- **All arms without a VEGFR2 inhibitor or IE.** Pooling the 8 arms that contain neither a VEGFR2-blocking pill nor IE (271 patients) gives **14.2%**, close to the 12% benchmark. That pool includes the 96 benchmark patients themselves; without them it is 15.4% across 175 patients.
+- **All arms without a VEGFR2 inhibitor or IE.** Pooling the 8 selected arms that contain neither a VEGFR2-blocking pill nor IE (271 patients) gives **14.2%**, close to the 12% benchmark. That pool includes the 96 benchmark patients themselves; without them it is 15.4% across 175 patients. Adding two arms in the curated files with rates at 16–18 weeks that were left out (mycophenolate, 40% of 15; pembrolizumab, 0% of 12) gives 14.9% across 298.
 
 **What this shows.**
 
@@ -135,12 +135,12 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
   - pembrolizumab in a Norway/Italy trial: 0 of 12 had clinical benefit at 18 weeks (paper, abstract only).
 
   The one immunotherapy combination with a high rate so far pairs a VEGFR2-blocking pill with a PD-1 antibody (APFAO, 66% at 4 months, against 57% for apatinib alone in a separate trial), and it missed its own 6-month target. Because APFAO had no comparison arm, the rate cannot be credited to the PD-1 antibody.
-- **The ATR/PARP evidence in osteosarcoma is a single combination.** Olaparib + ceralasertib sits at the benchmark (15% at 4 months). No single-agent ATR or PARP inhibitor cohort in osteosarcoma has reported. This tempers the DNA-repair transfer ideas in the research report: if these drugs work, it may only be in a biomarker-selected group, which has not been tested.
+- **The ATR/PARP evidence in osteosarcoma is a single combination.** Olaparib + ceralasertib sits at the benchmark (15% at 4 months). We found no reported single-agent ATR or PARP inhibitor cohort in osteosarcoma. This tempers the DNA-repair transfer ideas in the research report: if these drugs work, it may only be in a biomarker-selected group, which has not been tested.
 - **No newer peer-reviewed COG pooled benchmark.** We found no newer peer-reviewed COG pooled benchmark for osteosarcoma; the one update, for resected lung-only relapse (99 patients, 22% at 12 months), is so far a preprint (preprint, abstract only; see above). COG has published such benchmarks for rhabdomyosarcoma and for non-rhabdomyosarcoma soft-tissue sarcoma.
 
 ## What this connects to
 
-- **Front-line testing of the pills in the US rests on one trial.** COG's front-line cabozantinib trial, AOST2032 (NCT05691478), was listed as suspended in October 2026. A registry update submitted on November 23, 2026 lists it as recruiting again, but only 3 of its 184 US sites are marked recruiting; 180 are still marked suspended, as are all its sites in Canada, Australia and New Zealand (registry, checked December 2, 2026). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). Apart from AOST2032, we found no randomized kinase-inhibitor trial open to osteosarcoma patients at a US site (registry, checked December 2, 2026; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are recruiting (registry).
+- **Front-line testing of the pills in the US rests on one trial.** COG's front-line cabozantinib trial, AOST2032 (NCT05691478), was listed as suspended in October 2026. A registry update submitted on November 23, 2026 lists it as recruiting again, but only 3 of its 184 US sites are marked recruiting; 180 are still marked suspended, as are all its sites in Canada, Australia and New Zealand (registry, checked December 2, 2026). Ipsen's maintenance trial CabOSTar closed after 10 patients (registry). Apart from AOST2032, we found no randomized kinase-inhibitor trial open to osteosarcoma patients at a US site (registry, checked December 2, 2026; our calculation). In Europe, FOSTER-CabOS (part of NCT07871864) and a French regorafenib maintenance trial (NCT04055220) are listed as recruiting (FOSTER at 1 of its 77 listed sites on December 8, 2026) (registry).
 - **Resected relapse.** Any new claim in this setting should be compared with these arms and with the AOST0221 benchmark (20%, 95% CI 10–34%, n = 42) and its larger COG update (22%, 95% CI 15–31%, n = 99; preprint, abstract only) before it is believed. That includes the OST-HER2 vaccine's reported results (press release only).
 - **The kinase-inhibitor report** (`reports/Why kinase-inhibitor pills work in osteosarcoma.md`) uses these same figures.
 
@@ -159,6 +159,12 @@ The four EURAMOS-1 arms are the best available controls for any new first-line t
 3. Ask COG for the ADVL1622 definition of "disease control", so it can enter the 4-month table.
 
 ## Change log
+
+**December 8, 2026.** Changes after the second-model re-check (`research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md`):
+
+- **Class pooling.** The text now says the arms were chosen by hand (listed in the script); adding two left-out arms with 16–18-week rates (mycophenolate, pembrolizumab) gives 14.9% across 298, against 14.2%.
+- **Counts explained.** The 26 published-paper trials are those whose results were not in our registry-results table; the 114 basket trials are those searched on November 14 (the trial file now lists 123).
+- **Wording and dates.** "No single-agent ATR or PARP cohort has reported" became "we found no…"; FOSTER-CabOS is listed as recruiting at 1 of 77 sites (registry, December 8, 2026).
 
 **December 2, 2026.** Changes after a deep audit (`research_notes/Audit/audit_M_legacy_reports_2026-12-02.md`):
 
