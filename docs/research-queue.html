@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</a></li><li class="l1"><a href="#tested">Tested</a></li><li class="l1"><a href="#next">Next</a></li><li class="l1"><a href="#needs-a-partner">Needs a Partner</a></li><li class="l1"><a href="#rules-the-engine-follows">Rules the Engine Follows</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 8, 2026 · 13 min read</p>
-    <p class="crumb reviewed">Last independently checked December 8, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 8, 2026 · 14 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>Research Queue</h1>
     <p><em>The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 8, 2026.</em></p>
     <h2 id="how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</h2>
@@ -229,6 +229,12 @@
     <td>Dec 7, 2026</td>
     </tr>
     <tr>
+    <td class="num">35</td>
+    <td>Does 9p21 (CDKN2A/MTAP) copy-number loss go with poor response to chemotherapy before surgery in an independent cohort?</td>
+    <td><strong>Inconclusive.</strong> In 66 patients from two European cohorts (Leiden and Munich; 31 poor responders), reprocessed together from raw SNP 6.0 files: 1.54 per within-cohort SD of loss (95% CI 0.89–2.68), the same direction as cycle 22 but weaker, and not refuted. The pipeline passed its gate against the Leiden authors' values (0.96). The cohorts disagreed (Munich 3.68, Leiden 0.90). Cycle 15's 9p21 RNA score tracks 9p21 copy number well (0.68). The question stays open; it needs a larger cohort. <a href="reports/engine-cycle-23-in-two-european-cohorts-does-9p21-loss-go-with-poor-chemotherapy-response.html">Full result</a></td>
+    <td>Dec 8, 2026</td>
+    </tr>
+    <tr>
     <td class="num">36</td>
     <td>In new patients not in cycle 15, do tumours with more MYC RNA respond worse to chemotherapy before surgery? (MYC replication pool, look 1)</td>
     <td><strong>Inconclusive.</strong> In 18 new patients from a Rizzoli Institute cohort (GEO GSE87437; 10 poor responders; three patients also in cycle 15 excluded): 1.34 per SD (95% CI 0.48–3.73), the same direction as cycle 15 but weak and not robust (rank-based 0.98). Power was very low, as planned. Cycle 15's MYC result is still unreplicated; the next pool candidate is GSE81892. <a href="reports/engine-cycle-24-in-new-patients-does-more-myc-rna-go-with-poor-chemotherapy-response.html">Full result</a></td>
@@ -248,13 +254,6 @@
     </tr>
     </thead>
     <tbody>
-    <tr>
-    <td class="num">35</td>
-    <td>Does 9p21 (CDKN2A/MTAP) copy-number loss go with poor response to chemotherapy before surgery in an independent cohort?</td>
-    <td>Cycle 22 found the strongest lean of its three tests here (2.56 per SD of loss, 98.33% CI 0.98–6.71), the same direction as cycle 15's RNA score, but in one cohort of 50 and just short of its rule. 9p21 loss is also the marker MTAP-selected drug trials use.</td>
-    <td>A second cohort with tumour copy number at diagnosis and histologic response, pre-registered with this as the single main test</td>
-    <td>Proposed; needs a cohort with both</td>
-    </tr>
     <tr>
     <td class="num">20</td>
     <td>Rerun the tumour-suppressor scan with structural-variant calls, so that osteosarcoma lines that lost TP53 or ATRX by rearrangement are counted</td>
@@ -361,6 +360,7 @@
     <li>2026-12-08: second-model re-check (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md"><code>research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md</code></a>). Question 32 notes that its widest trial, NCT04616560 (PEPN1924), did not go beyond its first stage in osteosarcoma. Question 2 gives both adjusted CXCR4 results (+0.06 and +0.60). Question 34 notes that the T-cell result is fragile in the planned adjusted model.</li>
     <li>2026-12-08: questions 23 and 32 corrected after a blind second reading of cycle 12's trial classification by a different frontier AI model found two trials counted in error as open to relapsed osteosarcoma: 56, 42 and 31 trials (was 58, 44 and 32); for question 32, 31 trials, 20 of them in one or two states, and the widest trial now reaches 18 states (was 21 states and DC). The state count is unchanged.</li>
     <li>2026-12-08: cycle 24 (MYC RNA in 18 new patients, GSE87437; look 1 of the new-patients-only MYC replication pool) run as question 36.</li>
+    <li>2026-12-08: cycle 23 (9p21 copy-number loss and chemotherapy response, two European SNP 6.0 cohorts) run as question 35: inconclusive.</li>
     </ul>
     <hr>
     <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/RESEARCH_QUEUE.md">RESEARCH_QUEUE.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>

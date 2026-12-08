@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine Cycle 23: In Pre-Chemotherapy Biopsies from Two European Cohorts, Processed Together, Does 9p21 (CDKN2A/MTAP) Copy-Number Loss Go with a Poor Response to Chemotherapy Before Surgery? · For John</title>
+<meta name="description" content="Run December 8, 2026. The twenty-third cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-23-9p21-response/PREREGISTRATION.md, committed at commit 67cdfeb…">
+<link rel="canonical" href="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-23-in-two-european-cohorts-does-9p21-loss-go-with-poor-chemotherapy-response.html">
+<meta name="theme-color" content="#14264a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="For John">
+<meta property="og:title" content="Engine Cycle 23: In Pre-Chemotherapy Biopsies from Two European Cohorts, Processed Together, Does 9p21 (CDKN2A/MTAP) Copy-Number Loss Go with a Poor Response to Chemotherapy Before Surgery? · For John">
+<meta property="og:description" content="Run December 8, 2026. The twenty-third cycle of the For John research engine. Pre-registration: research_notes/Engine/cycle-23-9p21-response/PREREGISTRATION.md, committed at commit 67cdfeb…">
+<meta property="og:url" content="https://mgegen15-dev.github.io/For_John/reports/engine-cycle-23-in-two-european-cohorts-does-9p21-loss-go-with-poor-chemotherapy-response.html">
+<meta property="og:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgegen15-dev.github.io/For_John/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../doc.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="wordmark" href="../index.html">For John</a>
+    <nav aria-label="Site">
+      <a href="../families.html">For Families</a>
+      <a href="../index.html#findings">Findings</a>
+      <a href="../research-queue.html">Research Engine</a>
+      <a href="../reports.html">All Reports</a>
+      <a href="../how-this-was-made.html">Methods</a>
+    </nav>
+    <a class="btn btn-gold" href="../audit-guide.html">Review This Work</a>
+  </div>
+</header>
+
+<div class="doclayout">
+  <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#summary">Summary</a></li><li class="l1"><a href="#what-was-tested">What Was Tested</a></li><li class="l1"><a href="#built-in-checks-reported-first">Built-In Checks (Reported First)</a></li><li class="l1"><a href="#outcome-free-calibration-no-outcome-used">Outcome-Free Calibration (No Outcome Used)</a></li><li class="l1"><a href="#results">Results</a></li><li class="l1"><a href="#secondary-analyses-not-used-for-the-verdict">Secondary Analyses (Not Used for the Verdict)</a></li><li class="l1"><a href="#what-this-means">What This Means</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#predictions">Predictions</a></li><li class="l1"><a href="#deviations">Deviations</a></li><li class="l1"><a href="#re-running">Re-Running</a></li><li class="l1"><a href="#data-sources-and-credit">Data Sources and Credit</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
+  <main id="main" class="doc">
+    <p class="crumb">Report · Updated December 8, 2026 · 12 min read</p>
+    <p class="crumb reviewed">Not yet independently checked. Not yet reviewed by a human expert.</p>
+    <h1>Engine Cycle 23: In Pre-Chemotherapy Biopsies from Two European Cohorts, Processed Together, Does 9p21 (CDKN2A/MTAP) Copy-Number Loss Go with a Poor Response to Chemotherapy Before Surgery?</h1>
+    <p><em>Run December 8, 2026. The twenty-third cycle of the For John research engine. Pre-registration: <a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Engine/cycle-23-9p21-response/PREREGISTRATION.md"><code>research_notes/Engine/cycle-23-9p21-response/PREREGISTRATION.md</code></a>, committed at commit <code>67cdfeb</code> before any copy-number value was compared with response, with the second-model consultation in <code>consultation.md</code> and the processing thresholds in <code>thresholds_fixed_before_processing.txt</code> beside it. Script: <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle23_9p21_response.py"><code>tools/engine_cycle23_9p21_response.py</code></a>. Results: <a href="https://github.com/mgegen15-dev/For_John/tree/main/data/engine/cycle23"><code>data/engine/cycle23/</code></a>. Research only; not about any patient's treatment.</em></p>
+    <h2 id="summary">Summary</h2>
+    <p>Engine cycle 22 found that, in 50 Japanese patients, tumours with more 9p21 loss leaned towards a poor response to chemotherapy before surgery (2.56 per standard deviation of loss), just short of its pre-set rule. Its stated next step was a new pre-registered test in independent patients (Research Queue question 35). This cycle is that test: 66 patients from two European cohorts (Leiden and Munich), 31 of whom had a poor response (less than 90% of the tumour killed), with copy number measured on a biopsy taken before treatment. Both cohorts' raw array files were reprocessed through one pipeline, so the measure is the same in both.</p>
+    <ul>
+    <li><strong>Built-in check (a gate): passed.</strong> Our 9p21 values matched the Leiden authors' own processed values closely (Spearman 0.96 across 32 arrays; MYC 0.98). The verdict was therefore not capped.</li>
+    <li><strong>9p21 loss: inconclusive.</strong>
+    <ul>
+    <li>Odds ratio for poor response 1.54 per within-cohort standard deviation of loss (95% CI 0.89–2.68; p = 0.12).</li>
+    <li>It points the same way as cycle 22, more weakly. Cycle 22's 2.56 lies just inside this interval, and so does no effect.</li>
+    <li>It is not refuted: the upper end, 2.68, is far above the 1.5 needed.</li>
+    <li><strong>The two cohorts disagree.</strong> Munich alone: 3.68 (1.07–12.60). Leiden alone: 0.90 (0.43–1.88), no sign of a link. The pooled lean rests on Munich.</li>
+    </ul>
+    </li>
+    <li><strong>Outcome-free calibration: cycle 15's 9p21 RNA score tracks 9p21 copy number well</strong> in the 29 Leiden patients with both (Spearman 0.68, 95% CI 0.38–0.85).</li>
+    <li><strong>Predictions:</strong> P60 (9p21 loss supported, given 25%) was wrong. P61 (the RNA score tracks copy number well, given 30%) was right.</li>
+    </ul>
+    <p><strong>How to read the labels.</strong> Every number here is <strong>(our calculation)</strong> from open data unless marked otherwise.</p>
+    <h2 id="what-was-tested">What Was Tested</h2>
+    <ul>
+    <li><strong>Data.</strong>
+    <ul>
+    <li><strong>Leiden:</strong> NCBI GEO GSE33153. 32 pre-chemotherapy biopsies of high-grade osteosarcoma, one per patient; 30 with a Huvos grade (13 poor, 17 good).</li>
+    <li><strong>Munich:</strong> ArrayExpress E-MTAB-3034. 44 biopsies taken before treatment, one per patient; 36 with a response label (18 poor, 18 good). The labels use Salzer-Kuntschik grades: grades 4–6 (more than 10% viable tumour) are poor.</li>
+    <li>Both on Affymetrix SNP 6.0 arrays. All 76 tumour arrays were processed; the 10 without a response were used only for the reference and the frequencies.</li>
+    </ul>
+    </li>
+    <li><strong>Outcome:</strong> poor response, meaning less than 90% of the tumour necrotic at surgery, as in cycles 15 and 22.</li>
+    <li><strong>Processing.</strong>
+    <ul>
+    <li>The standard SNP 6.0 tools could not be installed here, so the raw files were processed with a small pipeline written for this cycle (<a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/snp6_cel.py"><code>tools/snp6_cel.py</code></a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/snp6cn.py"><code>tools/snp6cn.py</code></a>).</li>
+    <li>Each array was normalised to a fixed target; the reference for each marker was the median of the tumours in the same cohort.</li>
+    <li>Each tumour was re-centred on its own median, so 0 means the tumour's typical copy number. There is no estimate of tumour-cell content or absolute copy number.</li>
+    <li>The 9p21 value is the median of the 269 markers from the start of MTAP to the end of CDKN2A, ±100 kb, as in cycle 22. The 9p21 loss score is its negative.</li>
+    </ul>
+    </li>
+    <li><strong>Measure:</strong> the loss score as a z-score <strong>within each cohort</strong>, so the effect is <strong>per within-cohort standard deviation</strong> of loss. One SD is 0.28 log2 units in Leiden and 0.29 in Munich. Cycle 22's SD, on another array type, was 0.63.</li>
+    <li><strong>Effect:</strong> odds ratio from a logistic model with a term for cohort. Every model converged, so the planned Firth fallback was not needed.</li>
+    <li><strong>Verdict rule, fixed in advance:</strong>
+    <ul>
+    <li>Supported: odds ratio above 1, whole 95% interval above 1.</li>
+    <li>Refuted: upper end below 1.5, and the same with the flat arrays (below) left out.</li>
+    <li>Inconclusive: anything else.</li>
+    <li>Capped at &quot;Inconclusive&quot; if the built-in check failed.</li>
+    </ul>
+    </li>
+    <li><strong>Power, stated in the plan:</strong> &quot;Supported&quot; was likely only if the true effect were near 2 per SD or more. At 1.5 the chance was about 1 in 3, so &quot;Inconclusive&quot; was a likely result.</li>
+    </ul>
+    <h2 id="built-in-checks-reported-first">Built-In Checks (Reported First)</h2>
+    <p><strong>Check 1, a gate: our processing against the Leiden authors' own values.</strong> For each Leiden array, our 9p21 and MYC values (before re-centring) were compared with the median of the authors' published values in the same window.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Window</th>
+    <th>Arrays</th>
+    <th>Spearman</th>
+    <th>Gate (0.8 or more)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>9p21 region ±100 kb</td>
+    <td class="num">32</td>
+    <td class="num">0.96</td>
+    <td><strong>Passed</strong></td>
+    </tr>
+    <tr>
+    <td>MYC ±100 kb</td>
+    <td class="num">32</td>
+    <td class="num">0.98</td>
+    <td>Passed</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p><strong>Check 2: sex chromosomes.</strong> Against a mostly male Leiden reference, the X chromosome should read higher in the arrays recorded as female.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Leiden arrays</th>
+    <th>Number</th>
+    <th>Median X value (log2)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Recorded male</td>
+    <td class="num">25</td>
+    <td class="num">−0.03</td>
+    </tr>
+    <tr>
+    <td>Recorded female</td>
+    <td class="num">4</td>
+    <td>+0.46 (all 4 above every male array)</td>
+    </tr>
+    <tr>
+    <td>Not recorded</td>
+    <td class="num">3</td>
+    <td class="num">−0.09</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>Munich has no recorded sex and no published processed values, so it has no built-in validation beyond the same pipeline, its noise and its X and Y behaviour (median X −0.05, range −0.35 to +0.48).</p>
+    <p><strong>Array quality.</strong> No array failed. Noise (DLRS) had a median of 0.22 in Leiden and 0.25 in Munich. One Munich array was noisy. Eight arrays were &quot;flat&quot;, with almost no copy-number change anywhere (most likely few tumour cells, our inference): 1 in Leiden (no response recorded) and 7 in Munich (5 with a response).</p>
+    <h2 id="outcome-free-calibration-no-outcome-used">Outcome-Free Calibration (No Outcome Used)</h2>
+    <p>How well do cycle 15's RNA stand-ins track the copy number they stood in for? Leiden patients with both this cycle's copy number and RNA (cycle 15's definitions). Spearman correlation with 95% CI.</p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>RNA measure against copy number</th>
+    <th>29 patients (GSE33382)</th>
+    <th>11 patients (GSE21257, as cycle 15 used them)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><strong>9p21 RNA loss score against 9p21 loss</strong></td>
+    <td><strong>0.68 (0.38–0.85): tracks well</strong></td>
+    <td>0.84 (0.38–0.97)</td>
+    </tr>
+    <tr>
+    <td>MYC RNA against MYC copy number</td>
+    <td>0.49 (0.12–0.73): moderately</td>
+    <td>0.37 (−0.31 to 0.80)</td>
+    </tr>
+    <tr>
+    <td>MTAP RNA against MTAP copy number</td>
+    <td>0.52 (0.17–0.76)</td>
+    <td>0.65 (0.02–0.91)</td>
+    </tr>
+    <tr>
+    <td>CDKN2A RNA against CDKN2A copy number</td>
+    <td>0.63 (0.31–0.82)</td>
+    <td>0.86 (0.46–0.97)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <p>So cycle 15's 9p21 RNA score was a fair stand-in for 9p21 copy number in these tumours. None of the 29 had a likely deep 9p21 deletion by cycle 22's cut-off, so this says nothing about how the RNA score behaves in such tumours.</p>
+    <h2 id="results">Results</h2>
+    <p><img src="../figures/engine23_9p21_response.svg" alt="Poor response to chemotherapy before surgery: odds ratio per within-cohort standard deviation of 9p21 copy-number loss" /></p>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>Measure</th>
+    <th>Patients (poor)</th>
+    <th>Odds ratio per within-cohort SD</th>
+    <th>95% CI</th>
+    <th>p</th>
+    <th>Verdict</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><strong>H1: 9p21 loss, two cohorts</strong></td>
+    <td><strong>66 (31)</strong></td>
+    <td class="num"><strong>1.54</strong></td>
+    <td><strong>0.89–2.68</strong></td>
+    <td class="num">0.12</td>
+    <td><strong>Inconclusive</strong></td>
+    </tr>
+    <tr>
+    <td>For comparison: cycle 22, 9p21 loss, Japan</td>
+    <td>50 (21)</td>
+    <td class="num">2.56</td>
+    <td>1.16–5.63</td>
+    <td class="num">0.020</td>
+    <td>Inconclusive (98.33% rule)</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>Per halving of the 9p21 signal instead of per SD:</strong> about 4.8 on Leiden's scale (95% CI 0.66–34.5) and 4.4 on Munich's (0.67–29.0). SNP 6.0 ratios are compressed, so a halving of the signal is a larger true change; this scale is not comparable with cycle 22's.</li>
+    <li><strong>Not refuted:</strong> the upper end, 2.68, is above 1.5, and so is the upper end without the flat arrays (2.56).</li>
+    </ul>
+    <h2 id="secondary-analyses-not-used-for-the-verdict">Secondary Analyses (Not Used for the Verdict)</h2>
+    <div class="tablewrap"><table>
+    <thead>
+    <tr>
+    <th>#</th>
+    <th>Analysis</th>
+    <th>Patients (poor)</th>
+    <th>Odds ratio (95% CI)</th>
+    <th>p</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td class="num">1</td>
+    <td>MYC copy number, per within-cohort SD</td>
+    <td>66 (31)</td>
+    <td>1.16 (0.71–1.92)</td>
+    <td class="num">0.55</td>
+    </tr>
+    <tr>
+    <td class="num">3</td>
+    <td>9p21 loss without the 11 Leiden patients also in GSE21257 (cycle 15)</td>
+    <td>55 (26)</td>
+    <td>1.44 (0.81–2.57)</td>
+    <td class="num">0.22</td>
+    </tr>
+    <tr>
+    <td class="num">4</td>
+    <td>Leiden alone</td>
+    <td>30 (13)</td>
+    <td>0.90 (0.43–1.88)</td>
+    <td class="num">0.77</td>
+    </tr>
+    <tr>
+    <td class="num">4</td>
+    <td>Munich alone</td>
+    <td>36 (18)</td>
+    <td>3.68 (1.07–12.60)</td>
+    <td class="num">0.038</td>
+    </tr>
+    <tr>
+    <td class="num">4</td>
+    <td>The two pooled by inverse variance (cycle 15's method)</td>
+    <td>66 (31)</td>
+    <td>1.30 (0.69–2.45)</td>
+    <td class="num">0.42</td>
+    </tr>
+    <tr>
+    <td class="num">5</td>
+    <td>Without the 5 flat arrays</td>
+    <td>61 (31)</td>
+    <td>1.45 (0.82–2.56)</td>
+    <td class="num">0.20</td>
+    </tr>
+    <tr>
+    <td class="num">5</td>
+    <td>Without the 1 noisy array</td>
+    <td>65 (30)</td>
+    <td>1.54 (0.89–2.67)</td>
+    <td class="num">0.13</td>
+    </tr>
+    <tr>
+    <td class="num">6</td>
+    <td>Rank-based normal scores</td>
+    <td>66 (31)</td>
+    <td>1.43 (0.86–2.39)</td>
+    <td class="num">0.17</td>
+    </tr>
+    <tr>
+    <td class="num">7</td>
+    <td>9p21 region without the ±100 kb flanks</td>
+    <td>66 (31)</td>
+    <td>1.52 (0.88–2.64)</td>
+    <td class="num">0.13</td>
+    </tr>
+    <tr>
+    <td class="num">7</td>
+    <td>CDKN2A loss alone</td>
+    <td>66 (31)</td>
+    <td>1.44 (0.84–2.45)</td>
+    <td class="num">0.18</td>
+    </tr>
+    <tr>
+    <td class="num">7</td>
+    <td>MTAP loss alone</td>
+    <td>66 (31)</td>
+    <td>1.55 (0.89–2.70)</td>
+    <td class="num">0.12</td>
+    </tr>
+    <tr>
+    <td class="num">7</td>
+    <td>Focal CDKN2A loss (smallest 25-marker running median)</td>
+    <td>66 (31)</td>
+    <td>1.26 (0.76–2.09)</td>
+    <td class="num">0.38</td>
+    </tr>
+    <tr>
+    <td class="num">8</td>
+    <td>9p21 loss adjusted for genome-wide copy-number spread</td>
+    <td>66 (31)</td>
+    <td>1.54 (0.89–2.68)</td>
+    <td class="num">0.12</td>
+    </tr>
+    <tr>
+    <td class="num">8</td>
+    <td>Genome-wide spread alone</td>
+    <td>66 (31)</td>
+    <td>1.03 (0.63–1.69)</td>
+    <td class="num">0.90</td>
+    </tr>
+    </tbody>
+    </table></div>
+    <ul>
+    <li><strong>The cohorts differ (analysis 4).</strong> I² was 73% (Cochran's Q 3.71, p = 0.054); the random-effects pooled estimate was 1.66 (0.42–6.54). With two cohorts this cannot be resolved. Leiden is the cohort whose processing could be checked against the authors' values.</li>
+    <li><strong>The lean holds across measures but stays inconclusive.</strong> Every 9p21 variant (analyses 3 and 5–8) gave 1.26–1.55, all with intervals including 1. The focal measure was weakest.</li>
+    <li><strong>Meta-analysis with cycle 22 (analysis 2, descriptive).</strong> 9p21 loss: 1.82 (1.16–2.86), I² 5%. MYC: 1.17 (0.81–1.71). This is not an independent test: cycle 22's result is what prompted this cycle, and one SD is not the same step on the two array types.</li>
+    <li><strong>Binary calls (analysis 9).</strong> With cycle 22's cut-offs, almost no tumour was called. 9p21 relative loss: 0 of 30 Leiden patients and 2 of 36 Munich patients, both poor responders (Fisher's p = 0.49). MYC amplification: 1 poor and 1 good responder. SNP 6.0 ratios are compressed and diluted by normal cells, so these cut-offs under-call here.</li>
+    <li><strong>Frequencies (analysis 10, all 76 arrays).</strong> 9p21 relative loss: 0 of 32 in Leiden (0–11%) and 2 of 44 in Munich (5%, 1–15%), against 22% in cycle 22. CDKN2A relative loss: 0 of 32 and 3 of 44, against 48% in TARGET-OS. MYC amplification: 0 of 32 and 2 of 44, against 32% in TARGET-OS. These reflect the array's compressed ratios, not true rarity.</li>
+    <li><strong>Flat arrays and response (analysis 11).</strong> All 5 flat Munich arrays with a response came from good responders (0 of 5 poor, against 18 of 31; Fisher's p = 0.046). This was an uncorrected check for bias, not a test. Leaving them out changed the estimate little (analysis 5).</li>
+    <li><strong>Noise floor (analysis 12).</strong> Across the 7 flat Munich arrays, the 9p21 value varied with an SD of 0.05 log2 units, against 0.29 across the other Munich arrays (focal measure: 0.07 against 0.37). So most of the measure's spread is likely copy-number change rather than noise (our inference). Leiden had only one flat array.</li>
+    <li><strong>An unplanned check.</strong> Defining flat arrays against the normal controls instead (see Deviations) marks 8 patients' arrays flat instead of 5. Leaving those out gave 1.48 (0.82–2.66).</li>
+    </ul>
+    <h2 id="what-this-means">What This Means</h2>
+    <ul>
+    <li><strong>For Research Queue question 35:</strong> the independent test did not settle it.
+    <ul>
+    <li>The estimate points the same way as cycle 22, more weakly, and its interval includes both no effect and cycle 22's estimate.</li>
+    <li>The lean comes from Munich; Leiden showed none. Two cohorts disagreeing this much leaves the question open.</li>
+    <li>The question stays open. It needs a larger independent cohort with copy number at diagnosis and histologic response.</li>
+    </ul>
+    </li>
+    <li><strong>For 9p21 loss:</strong> a link with poor response to chemotherapy is neither shown nor ruled out.
+    <ul>
+    <li>Of the three cohorts tested so far, two lean towards a poorer response with more loss (Japan 2.56 per SD, in cycle 22; Munich 3.68, a secondary analysis here) and one does not (Leiden 0.90). Neither pre-set test passed its rule.</li>
+    <li>The descriptive pool with cycle 22 (1.82) should not be read as confirmation, for the reasons given above.</li>
+    <li>As cycle 22 said, 9p21 loss is also the marker that MTAP-selected drug trials use. A link with poor response to standard chemotherapy, if it held, would not show that those drugs help.</li>
+    </ul>
+    </li>
+    <li><strong>For cycle 15:</strong> its 9p21 RNA score tracked 9p21 copy number well in Leiden (0.68). Its inconclusive RNA result (1.29 per SD) was therefore a reasonable, if indirect, test of the same idea.</li>
+    <li><strong>MYC copy number</strong> was again inconclusive (1.16), as in cycle 22.</li>
+    <li><strong>For families:</strong> nothing here changes care. Response to chemotherapy is measured on the removed tumour and used by care teams; no gene test replaces it. A poor response is a sign of risk; it does not mean a different treatment would help.</li>
+    </ul>
+    <h2 id="limits">Limits</h2>
+    <ul>
+    <li>66 patients, 31 poor responders, in two cohorts that disagree. Moderate effects can be missed, as the plan's power estimate said.</li>
+    <li>Copy number relative to the tumour's typical level, from a pipeline written here rather than the standard tools. There is no tumour-cell content or absolute copy-number estimate, and SNP 6.0 ratios are compressed, so true changes are understated.</li>
+    <li>The pipeline was checked against the authors' values in Leiden only. Munich has no such check; its arrays were checked only for noise and the behaviour of X and Y.</li>
+    <li>Eight arrays were flat, most likely from biopsies with few tumour cells (our inference). In Munich they all came from good responders, which could bias the comparison either way.</li>
+    <li>11 of the 30 Leiden patients with a response were in GSE21257, so their 9p21 RNA was already seen against response in cycle 15. Leaving them out gave a similar estimate (1.44).</li>
+    <li>The Munich paper's abstract names CDKN2A as possibly prognostic in this cohort (paper, abstract only), so 9p21 was not an unexamined gene there, though neither abstract reports copy number against chemotherapy response. The full texts were not read.</li>
+    <li>The model has a term for cohort only. Age, sex, site and treatment details were not adjusted for.</li>
+    </ul>
+    <h2 id="predictions">Predictions</h2>
+    <ul>
+    <li><strong>P60: wrong.</strong> 9p21 loss was not supported: 1.54 per within-cohort SD (95% CI 0.89–2.68), inconclusive, with the built-in check passed. Given 25%.</li>
+    <li><strong>P61: right.</strong> In the 29 Leiden patients with both measures, cycle 15's 9p21 RNA loss score tracked 9p21 copy-number loss well: Spearman 0.68 (95% CI 0.38–0.85). Given 30%.</li>
+    </ul>
+    <h2 id="deviations">Deviations</h2>
+    <p>None that affects the verdict. Details the plan left open, and two descriptive additions, are recorded in the plan's Deviations section:</p>
+    <ul>
+    <li><strong>Noise (DLRS)</strong> was computed in genome order within each chromosome, as the thresholds file says. The feasibility figures had been computed in array order, so the values here are lower (0.18–0.40). Both rules (failure above 0.80; noisy above 1.5 times the cohort median) were applied unchanged.</li>
+    <li><strong>Flat arrays.</strong> The plan's per-cohort reference was used, under a rule fixed in the script before any array was processed: keep it unless it misclassified one of the five arrays whose status the feasibility run had fixed. It did not. Against a tumour-median reference, a nearly normal array shows the mirror image of its cohort's common changes, so flat arrays read 0.07–0.08 rather than 0.03–0.04. The version against the normal controls is reported as an unplanned check.</li>
+    <li><strong>Calibration probes</strong> for GSE33382 were chosen by cycle 1's rule over the 84 tumour biopsies; they are the same probes cycle 15 used.</li>
+    <li><strong>Cochran's Q</strong> is reported beside the planned I².</li>
+    </ul>
+    <h2 id="re-running">Re-Running</h2>
+    <ul>
+    <li><code>python3 tools/engine_cycle23_9p21_response.py fetch</code> downloads the small files (annotations, the SNP 6.0 library file, marker positions and the Leiden authors' values in the check windows; about 90 MB) into <code>data/engine/cycle23/raw/</code> (not in git), and checks each against its SHA-256 in <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/engine_cycle23_manifest.json"><code>tools/engine_cycle23_manifest.json</code></a>.</li>
+    <li><code>python3 tools/engine_cycle23_9p21_response.py</code> then downloads the 79 raw array files (4.2 GB) one by one to <code>/dev/shm/c23</code> (a RAM disk; <code>--dest</code> to change), checks each, reduces it to its marker signal and deletes it. It runs the analysis and deletes the signal files at the end. It takes about an hour, almost all of it downloading the Munich files.</li>
+    <li>Outputs: <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle23/results.csv"><code>data/engine/cycle23/results.csv</code></a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle23/summary.json"><code>data/engine/cycle23/summary.json</code></a> and <a href="https://github.com/mgegen15-dev/For_John/blob/main/docs/figures/engine23_9p21_response.svg"><code>docs/figures/engine23_9p21_response.svg</code></a>. They hold aggregate results only; no per-patient copy-number table is kept.</li>
+    <li>The planning scripts (<code>power_sim.py</code>, <code>annotations_count.py</code>) are next to the plan.</li>
+    </ul>
+    <h2 id="data-sources-and-credit">Data Sources and Credit</h2>
+    <ul>
+    <li><strong>NCBI GEO GSE33153:</strong> SNP 6.0 arrays of pre-chemotherapy osteosarcoma biopsies, Leiden University Medical Center. Paper: &quot;Identification of osteosarcoma driver genes by integrative analysis of copy number and gene expression data&quot;, <em>Genes Chromosomes Cancer</em> 2012 (PubMed 22454324).</li>
+    <li><strong>ArrayExpress E-MTAB-3034:</strong> SNP 6.0 arrays of pre-treatment osteosarcoma biopsies, Munich. Paper: &quot;Genomic heterogeneity of osteosarcoma – shift from single candidates to functional modules&quot;, <em>PLoS One</em> 2015 (PubMed 25848766).</li>
+    <li><strong>NCBI GEO GSE22984:</strong> three normal control arrays, used only for the normalisation target.</li>
+    <li><strong>ArrayExpress A-AFFY-142 and NCBI GEO GPL6801:</strong> the SNP 6.0 library file and marker positions (GRCh37).</li>
+    <li><strong>NCBI GEO GSE33382 and GSE21257:</strong> Leiden RNA, used only for the outcome-free calibration.</li>
+    <li><strong>Cycle 22's results:</strong> <a href="https://github.com/mgegen15-dev/For_John/blob/main/data/engine/cycle22/summary.json"><code>data/engine/cycle22/summary.json</code></a> (our calculation). <strong>TARGET-OS frequencies:</strong> <a href="../reports/copy-number-changes-and-the-kinase-pill-biomarker.html"><code>reports/Copy-number changes and the kinase-pill biomarker.md</code></a>.</li>
+    </ul>
+    <h2 id="change-log">Change Log</h2>
+    <ul>
+    <li>2026-12-08: cycle run and reported. H1 (9p21 loss, 66 patients in two cohorts) inconclusive: 1.54 per within-cohort SD (95% CI 0.89–2.68). Built-in check 1 (the gate) passed: Spearman 0.96. Calibration: cycle 15's 9p21 RNA score tracks 9p21 copy number well (0.68). P60 wrong, P61 right. No deviation affecting the verdict.</li>
+    </ul>
+    <hr>
+    <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/reports/Engine%20cycle%2023%20-%20in%20two%20European%20cohorts%20does%209p21%20loss%20go%20with%20poor%20chemotherapy%20response.md">reports/Engine cycle 23 - in two European cohorts does 9p21 loss go with poor chemotherapy response.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
+  </main>
+</div>
+
+<footer class="site">
+ <div class="wrap">
+  <p>For John (2026). Open research on osteosarcoma. <a href="../corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
+  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+ </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById("themeToggle"), root = document.documentElement;
+  try { var s = localStorage.getItem("forjohn-theme"); if (s) root.setAttribute("data-theme", s); } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("forjohn-theme", next); } catch (e) {}
+    label();
+  });
+  function label() {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+    btn.textContent = dark ? "Light mode" : "Dark mode";
+  }
+  label();
+  var toc = document.getElementById("toc");
+  if (toc && "IntersectionObserver" in window) {
+    var links = Array.prototype.slice.call(toc.querySelectorAll("a"));
+    var secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+    var cur = null;
+    var io = new IntersectionObserver(function (es) {
+      var vis = es.filter(function (e) { return e.isIntersecting; })
+        .sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+      if (!vis.length) return;
+      var id = vis[0].target.id;
+      if (id === cur) return;
+      cur = id;
+      links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
+    }, { rootMargin: "-15% 0px -70% 0px" });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
