@@ -16,7 +16,7 @@ Survival for osteosarcoma that has spread or come back has barely changed since 
 1. **Trials mostly fail to finish, not to work.** *Confirmed.*
    - Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 did so mainly for poor recruitment and only 1 or 2 for lack of efficacy. Across all 99 stopped trials that include osteosarcoma, most of them testing drugs in several cancers, it was 44 against about 5–9.
    - About four decades of ClinicalTrials.gov records hold 27 randomized trials devoted to osteosarcoma alone.
-   - A Children's Oncology Group preprint reports that, of 99 patients whose relapse was confined to the lungs and surgically removed and who then joined its phase 2 trials, only about 1 in 5 stayed free of a further relapse or other event a year later. This describes that trial group, not the outlook for any individual child. Its authors conclude that modest gains will need randomized trials.
+   - A Children's Oncology Group preprint of 99 patients whose lung-only relapse was surgically removed concludes that only randomized trials will be able to show modest gains in that setting. Its figures are in the [research landscape report](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md).
    - [Trials report](reports/Osteosarcoma%20clinical%20trials%20landscape.md)
 2. **Kinase-inhibitor pills: active, but briefly.** *Confirmed; who benefits is a Lead.*
    - In relapsed disease, VEGFR2-blocking pills keep about half of patients (41–53%, depending on how one trial is counted) free of progression at four months, against about 14% for the other drugs tested apart from standard relapse chemotherapy, but the effect fades within months. Standard relapse chemotherapy also reaches 42–66%.
