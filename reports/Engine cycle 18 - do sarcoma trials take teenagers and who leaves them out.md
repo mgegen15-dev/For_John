@@ -2,6 +2,8 @@
 
 *Run November 26, 2026. The eighteenth cycle of the For John research engine. Pre-registration: `research_notes/Engine/cycle-18-sarcoma-teen-access/PREREGISTRATION.md`, committed at commit `ec7d1b6` before the registry was searched. Script: `tools/engine_cycle18_sarcoma_teen_access.py`. Results: `data/engine/cycle18/`. Based on ClinicalTrials.gov records read on November 26, 2026. Not medical advice.*
 
+> **Corrected December 8, 2026:** a blind second reading of cycle 12's osteosarcoma trials found two trials counted in error as open to relapsed osteosarcoma (their entry rules take other cancers only). The cycle 12 comparison row below now reads 56 trials, 42 accepting teenagers (75%) and 31 with a US site (was 58, 44 (76%) and 32), and the company-led share of those trials is 18% (was 17%). This cycle's own counts and its three predictions are unchanged.
+
 ## Summary
 
 Cycle 12 found that trials naming osteosarcoma usually take teenagers, while early trials of new drugs for "solid tumours" rarely do. This cycle looked at recruiting drug trials for the other sarcomas.
@@ -34,7 +36,7 @@ Cycle 12 found that trials naming osteosarcoma usually take teenagers, while ear
 | Ewing sarcoma | 51 | 45 (88%) | 29 | 14% |
 | Rhabdomyosarcoma | 41 | 36 (88%) | 23 | 5% |
 | Other sarcoma | 155 | 32 (21%) | 15 | 27% |
-| *Osteosarcoma, relapse trials (cycle 12, read record by record)* | *58* | *44 (76%)* | *32* | |
+| *Osteosarcoma, relapse trials (cycle 12, read record by record and double-read, as corrected December 8, 2026)* | *56* | *42 (75%)* | *31* | |
 
 | Comparison | Company-led | Others | Odds ratio (95% CI) |
 |---|---|---|---|
@@ -44,7 +46,7 @@ Cycle 12 found that trials naming osteosarcoma usually take teenagers, while ear
 
 ## What this means
 
-- **The pattern is the same across the sarcomas of the young.** Trials that list osteosarcoma, Ewing sarcoma or rhabdomyosarcoma usually take teenagers. Few of them are company-led (5% of rhabdomyosarcoma, 14% of Ewing and 17% of the cycle 12 osteosarcoma relapse trials).
+- **The pattern is the same across the sarcomas of the young.** Trials that list osteosarcoma, Ewing sarcoma or rhabdomyosarcoma usually take teenagers. Few of them are company-led (5% of rhabdomyosarcoma, 14% of Ewing and 18% of the cycle 12 osteosarcoma relapse trials).
 - **Where companies lead, teenagers are left out more often.** That matches cycles 12 and 17 and is the gap the brief addresses.
 - **A fair caveat:** "other sarcoma" includes many adult sarcomas, such as leiomyosarcoma and liposarcoma, which are rare in teenagers. So a low share there is partly expected. The company-against-others gap within that set is the more telling number.
 - **The brief's request** (open tumour-agnostic and sarcoma trials to 12- to 17-year-olds once adult dosing allows) applies across sarcoma, not only to osteosarcoma.
@@ -65,5 +67,6 @@ Cycle 12 found that trials naming osteosarcoma usually take teenagers, while ear
 
 ## Change log
 
+- 2026-12-08: the cycle 12 comparison row and the company-led share of its trials updated after cycle 12's correction (a blind second reading by a different frontier AI model, with disagreements adjudicated against the saved records, removed two trials whose entry rules exclude osteosarcoma): 56 trials, 42 (75%) accepting teenagers, 31 with a US site, 18% company-led (was 58, 44 (76%), 32, 17%). This cycle's own counts and P49 to P51 are unchanged.
 - 2026-11-27: after an independent check, the within-set result marked borderline (8 non-bone, non-soft-tissue "sarcoma" trials noted) and the company-led shares stated exactly.
 - 2026-11-26: cycle run and reported. H1 supported; P49 to P51 right. No deviations.

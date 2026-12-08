@@ -35,7 +35,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/osteosarcoma_trials_flags.csv` | 168 | 34 | 2026-11-14 | `d3c5fb8cf09d19e7b4a2061a74dd0522e41563cc0eff3ce59cef4c2b4bebf90b` |
 | `data/osteosarcoma_trials_publications.csv` | 387 | 88 | 2026-11-14 | `12890fc385cb3b8f682a81df1d465bc70a45450bbb4776c8b682625a3a539205` |
 | `data/review_log.csv` | 51 | 11 | 2026-11-28 | `3b9ee65e2808fe93dc0b9b093f6c3a7ed5db48ef1ac02fb81b4468003033b8dd` |
-| `data/trial_status_snapshot.csv` | 148 | 6 | not in git | `8cda960d78206ef27c4e7d1270a1689178052dfb720a1fc402c3071e7fc57d0f` |
+| `data/trial_status_snapshot.csv` | 148 | 6 | 2026-12-08 | `8cda960d78206ef27c4e7d1270a1689178052dfb720a1fc402c3071e7fc57d0f` |
 | `data/literature/osteosarcoma_retracted_pmids.txt` | 418 | 3 | 2026-11-14 | `62bddf36921d30de8c1be3c69fd14ef10352a2819a17cc4026ef057c260ee2ec` |
 | `data/literature/osteosarcoma_reviews_pmids.txt` | 3533 | 30 | 2026-11-14 | `155b2b30719c789a8718476cccc456c6cf94b4a382feaa6511c54a149595adaf` |
 | `data/engine/cycle03/results.csv` | 21 | 1 | 2026-11-24 | `3c677c34fc4c4e7a2be4306d9b6a44c0fa696ce0e0746148ae05c97da3c02e55` |
@@ -57,11 +57,13 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle06/summary.json` |  | 3 | 2026-11-24 | `be25324e3a9bdb43fd53a705dbe71f89d7e3bfd035d506efac1ad3dedef22e9d` |
 | `data/engine/cycle18/results.json` |  | 1 | 2026-11-26 | `da9ee2ec58382bf0e126adcec984f69cec66743c85f8fcd07ecd7b8a1e9c2926` |
 | `data/engine/cycle18/trials.csv` | 247 | 84 | 2026-11-26 | `8ca9fc644aaa6dad2be5ec314048a1b3818cd39240055995c06edc46d4fd6863` |
+| `data/engine/cycle24/results.csv` | 11 | 1 | 2026-12-08 | `58f58e603205b4914e43f1370f0a01ca65df79515669de9f012e52b7fd6e5fe0` |
+| `data/engine/cycle24/summary.json` |  | 5 | 2026-12-08 | `a4901b33239ee0e7f122c4e8149c1d4ed52d653a0fc0eed8bb230bfe517c7aca` |
 | `data/engine/cycle15/results.csv` | 28 | 1 | 2026-11-26 | `156e1f8ef5fba9e5c5523e7a8ae93c69d12c49a4b857308d338f9056a7b407f2` |
 | `data/engine/cycle15/summary.json` |  | 3 | 2026-11-26 | `d3ddbc245197bec77489f8b310e338e47fe7dd352da04da5a04e674b289536e9` |
-| `data/engine/cycle19/results.json` |  | 0 | 2026-11-27 | `a30ffe4b280d2d4f1c01c195a4efb513326249f8dd3fc01e7b078987167b7ed8` |
-| `data/engine/cycle19/states.csv` | 51 | 0 | 2026-11-27 | `fedd854efb4cfc3229f9e69727c29b264e315ecf90cdda5530525499d0e503b2` |
-| `data/engine/cycle19/trials.csv` | 32 | 5 | 2026-11-27 | `bc445efb72f3010197a7968e80eb81c8556946bad9b2b817dee0622144d655b8` |
+| `data/engine/cycle19/results.json` |  | 0 | 2026-11-27 | `4c0d3aa4407e5688504e03e54eebd97a57b1bc864a7aad9fe3453e79b4b7b45f` |
+| `data/engine/cycle19/states.csv` | 51 | 0 | 2026-11-27 | `84e57b7e9763c51f38518fdd5007ebdb819b75d4caeaf3474f7c98fdf198dfc9` |
+| `data/engine/cycle19/trials.csv` | 31 | 5 | 2026-11-27 | `bf42f6912a9bb166d401b62070b7da09e4ab20f9407b2481ee1c54c0ded6239e` |
 | `data/engine/cycle20/results.csv` | 35 | 2 | 2026-11-27 | `ff81e97ab0c1cb2456f6af3f26845e91718db77b26313caf26930d9286db662a` |
 | `data/engine/cycle20/summary.json` |  | 9 | 2026-11-27 | `e0528f1732009c9ee750edae7c46ebe9d3566f54666be938333b19267fa7cdac` |
 | `data/engine/cycle09/controls.csv` | 4 | 0 | 2026-11-24 | `ecf9396f4f8847320ce2a86727a8e6b7983d7011cdf4321ffb062ada5b8cbdd3` |
@@ -103,7 +105,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle21/results.csv` | 63 | 7 | 2026-12-07 | `ba2ed39341010a7bfab090268d8c48c7214fb9266fd852862797331a273a9fd3` |
 | `data/engine/cycle21/summary.json` |  | 19 | 2026-12-07 | `a40502010fe2b1f212ee64e5f9356d262a5c91191e4d5964674c8aa58d65711f` |
 | `data/engine/cycle12/hand_check_sample.csv` | 30 | 7 | 2026-11-26 | `7e50860f7e0cacea48efd03b3fbf3b86081cb315538890cfa072c160d9554f13` |
-| `data/engine/cycle12/hand_classification.csv` | 72 | 2 | 2026-11-26 | `c69884a8584cb2f7d5ba62772092222b49000372eff7b1822dc5a26a6f472838` |
+| `data/engine/cycle12/hand_classification.csv` | 72 | 3 | 2026-11-26 | `8ee67628dc841fab8ab4dc6d8567fcf489f745fff7569ffeff36d3acd3f81aa0` |
 | `data/engine/cycle12/set_a.csv` | 72 | 23 | 2026-11-26 | `e34cd2ee14d82263dc976dda1689654e12cfcbed34052ce89e33c3313765f271` |
 | `data/engine/cycle12/set_b.csv` | 1434 | 390 | 2026-11-26 | `b5521bb06b2477661a72565612769d4bab0f74b14cfc1563db764b0b213bc9e5` |
 | `data/engine/cycle12/summary.json` |  | 1 | 2026-11-26 | `ccfc1d89958b2997e5f2384f192cafc3f8320228e73d02ba5a36a7de510cc252` |
@@ -131,6 +133,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/survival_raw` | NCI GDC TARGET-OS clinical records and open clinical spreadsheets, and the per-patient table built from them, via tools/survival_analysis.py fetch and build; retrieved 2026-11-22; not in git because they hold one row per patient | not present on this machine | | |
 | `data/engine/cycle21/raw` | NCBI GEO GSE238110 counts and series matrix, Mannheimer et al. 2023 Supplementary Data 1 (publisher file host) and Garg et al. 2026 Table S2 (Europe PMC) (engine cycle 21), via tools/engine_cycle21_dog_replication.py fetch; retrieved 2026-12-07 | 4 | 6 | `95768ca4e0534c824cbe72e339ca147d9d0f0ae526055c1fa75bf1fdeab998cb` |
 | `data/engine/cycle22/raw` | NCBI GEO GSE154540 series matrix and GPL5477 platform table (engine cycle 22), via tools/engine_cycle22_copy_number_response.py fetch; retrieved 2026-12-07 | 2 | 19 | `9e6596d7a6b8e7303e5d4404a1439103cf6320a80d4f0d7a23fb824e35dd9904` |
+| `data/engine/cycle24/raw` | NCBI GEO GSE87437 series matrix and GPL570 annotation, plus the GSE21257 series matrix and GPL10295 platform table used only for the overlap check (engine cycle 24), via tools/engine_cycle24_fetch.py; retrieved 2026-12-08 | 4 | 31 | `77bcc93eff99dba986dc021e7abe7f9798facf8486597dd2d8379082583935c2` |
 | `data/engine/depmap/raw` | DepMap 24Q4 Public and DEMETER2, from Figshare (engine cycles 5, 6, 8, 9), via tools/engine_cycle05_06_depmap.py fetch; retrieved 2026-11-24 | 13 | 2643 | `0e4c001879378c706bd87f6ec346cfddb456dc419a9138994a226847d5e22c7f` |
 
 **Other retrieval dates:** ClinicalTrials.gov trial list 2026-11-14 (individual records re-checked through 2026-11-20); NIH RePORTER 2026-11-14; NCBI SRA dog genome metadata 2026-11-14; Europe PMC publication checks 2026-11-14.

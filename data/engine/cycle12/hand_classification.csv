@@ -7,7 +7,7 @@ NCT03721068,yes,yes,,True
 NCT03900793,yes,yes,,True
 NCT04040205,yes,yes,,True
 NCT04055220,no,yes,maintenance after first-line treatment,True
-NCT04616560,yes,yes,,True
+NCT04616560,no,yes,"corrected 2026-12-08 after a blind second reading: eligibility requires histologic verification of Wilms tumor or desmoplastic small round cell tumor, so osteosarcoma is not eligible despite the title (already so in the 2026-11-26 record)",True
 NCT04698785,yes,yes,,True
 NCT04758000,yes,yes,,True
 NCT04851119,yes,yes,,True
@@ -42,7 +42,7 @@ NCT06625190,yes,yes,,True
 NCT06645808,yes,no,"imaging agent, phase 0",False
 NCT06699576,yes,yes,,True
 NCT06709495,yes,yes,,True
-NCT06714383,no,yes,"neoadjuvant, newly diagnosed",False
+NCT06714383,no,no,"neoadjuvant, newly diagnosed; treatment_trial corrected 2026-12-08 after a blind second reading: trilaciclib is given to protect the bone marrow during chemotherapy (supportive care); no count changes",False
 NCT06778603,no,no,imaging agent during first surgery,True
 NCT06892678,yes,yes,,True
 NCT07066982,yes,yes,,True
@@ -59,9 +59,9 @@ NCT07444918,yes,yes,,True
 NCT07477457,yes,yes,cohort 2 takes relapsed metastatic osteosarcoma (corrected 2026-11-26 after independent check),True
 NCT07479732,yes,yes,,True
 NCT07560410,yes,yes,,True
-NCT07560826,no,yes,newly diagnosed,True
+NCT07560826,no,no,newly diagnosed; treatment_trial corrected 2026-12-08 after a blind second reading: supportive-care study of methotrexate discharge thresholds; no count changes,True
 NCT07596693,yes,yes,,True
-NCT07602049,yes,yes,,True
+NCT07602049,no,yes,"corrected 2026-12-08 after a blind second reading: eligibility requires a pathological diagnosis of soft tissue sarcoma, so osteosarcoma is not eligible",True
 NCT07619950,yes,yes,,True
 NCT07648069,yes,yes,,True
 NCT07725380,yes,yes,,True

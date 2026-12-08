@@ -45,10 +45,10 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</a></li><li class="l1"><a href="#tested">Tested</a></li><li class="l1"><a href="#next">Next</a></li><li class="l1"><a href="#needs-a-partner">Needs a Partner</a></li><li class="l1"><a href="#rules-the-engine-follows">Rules the Engine Follows</a></li><li class="l1"><a href="#change-log">Change Log</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 7, 2026 · 12 min read</p>
-    <p class="crumb reviewed">Last independently checked December 7, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_P_cycles_21_22_2026-12-07.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 8, 2026 · 13 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>Research Queue</h1>
-    <p><em>The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 7, 2026.</em></p>
+    <p><em>The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 8, 2026.</em></p>
     <h2 id="how-a-question-moves-through-the-queue">How a Question Moves Through the Queue</h2>
     <div class="tablewrap"><table>
     <thead>
@@ -105,7 +105,7 @@
     <tr>
     <td class="num">2</td>
     <td>Do lung metastases carry more CXCR4 and less CXCL12 than primary tumours?</td>
-    <td><strong>Inconclusive, both.</strong> Across six datasets (29 lung metastases, 51 primaries) CXCR4 leaned higher in lung metastases, +0.43 standard deviations (−0.05 to +0.91), but the lean disappeared once immune cells were accounted for (+0.06). CXCL12 was not lower (−0.08, −0.55 to +0.39). Lead 14 gains no support. <a href="reports/engine-cycle-2-do-lung-metastases-carry-more-cxcr4.html">Full result</a></td>
+    <td><strong>Inconclusive, both.</strong> Across six datasets (29 lung metastases, 51 primaries) CXCR4 leaned higher in lung metastases, +0.43 standard deviations (−0.05 to +0.91), but it was not firm after adjustment: +0.06 (−0.36 to +0.47) for immune cells alone, +0.60 (−0.20 to +1.40) for lung and immune tissue together. CXCL12 was not lower (−0.08, −0.55 to +0.39). Lead 14 gains no support. <a href="reports/engine-cycle-2-do-lung-metastases-carry-more-cxcr4.html">Full result</a></td>
     <td>Nov 24, 2026</td>
     </tr>
     <tr>
@@ -165,7 +165,7 @@
     <tr>
     <td class="num">23</td>
     <td>Across the whole registry, how often can a teenager with osteosarcoma get into a drug trial?</td>
-    <td><strong>Answered (a count, not a test).</strong> Of 58 recruiting drug trials listing osteosarcoma that take relapsed disease, 44 accept 12- to 17-year-olds (32 with a US site). Of 1,434 early-phase &quot;solid tumour&quot; drug trials, where new drugs first enter people, 78 (5%) do, and companies lead fewer of those. <a href="reports/engine-cycle-12-how-often-can-a-teenager-with-osteosarcoma-get-into-a-drug-trial.html">Full result</a></td>
+    <td><strong>Answered (a count, not a test).</strong> Of 56 recruiting drug trials listing osteosarcoma that take relapsed disease, 42 accept 12- to 17-year-olds (31 with a US site). Corrected December 8, 2026: a blind second reading found two trials counted in error (was 58, 44 and 32). Of 1,434 early-phase &quot;solid tumour&quot; drug trials, where new drugs first enter people, 78 (5%) do, and companies lead fewer of those. <a href="reports/engine-cycle-12-how-often-can-a-teenager-with-osteosarcoma-get-into-a-drug-trial.html">Full result</a></td>
     <td>Nov 26, 2026</td>
     </tr>
     <tr>
@@ -207,7 +207,7 @@
     <tr>
     <td class="num">32</td>
     <td>Where in the United States can a teenager with relapsed osteosarcoma reach a trial?</td>
-    <td><strong>Answered (a count).</strong> The 32 relapse trials that list osteosarcoma, accept 12- to 17-year-olds and have a US site reach 33 states and DC (34 of 51) (66 cities), counting sites the registry marks as suspended. 17 states have none. 20 of the 32 trials are in only one or two states. <a href="reports/engine-cycle-19-where-in-the-us-can-a-teenager-with-relapsed-osteosarcoma-reach-a-trial.html">Full result</a></td>
+    <td><strong>Answered (a count).</strong> The 31 relapse trials that list osteosarcoma, accept 12- to 17-year-olds and have a US site reach 33 states and DC (34 of 51) (66 cities), counting sites the registry marks as suspended. 17 states have none. 20 of the 31 trials are in only one or two states. No trial has sites in 20 or more states; the widest reaches 18. Corrected December 8, 2026: a trial counted in error (NCT04616560, whose entry rules take Wilms tumour or desmoplastic small round cell tumour, not osteosarcoma) was removed; it had been the widest, in 21 states and DC. <a href="reports/engine-cycle-19-where-in-the-us-can-a-teenager-with-relapsed-osteosarcoma-reach-a-trial.html">Full result</a></td>
     <td>Nov 27, 2026</td>
     </tr>
     <tr>
@@ -219,7 +219,7 @@
     <tr>
     <td class="num">34</td>
     <td>In 186 more pet dogs with osteosarcoma (COTC021/022), do tumour inflammation (IL6, IL1B, CXCL8), DKK1, FAK, macrophage or T-cell RNA go with faster relapse?</td>
-    <td><strong>Inflammation refuted; FAK refuted; DKK1 inconclusive; macrophage and T-cell supported.</strong> In 186 dogs with 143 relapses, the inflammation score did not go with faster relapse (hazard ratio 1.03, 0.89–1.18), nor did IL1B alone (0.97, 0.83–1.14, which answers question 25, now closed), so cycle 13's lean and pointer did not replicate and lead 1 loses its support from dog tumour data (an indirect test: tumour RNA before surgery, not inflammation after it). FAK was refuted (1.03, 0.88–1.21) and DKK1 was inconclusive (1.10, 0.93–1.31). More macrophage signal went with slower relapse (0.81, 0.69–0.94), as did more T-cell signal (0.83, 0.69–0.98); not a blind test, since the source paper reported a similar pattern. <a href="reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html">Full result</a></td>
+    <td><strong>Inflammation refuted; FAK refuted; DKK1 inconclusive; macrophage and T-cell supported.</strong> In 186 dogs with 143 relapses, the inflammation score did not go with faster relapse (hazard ratio 1.03, 0.89–1.18), nor did IL1B alone (0.97, 0.83–1.14, which answers question 25, now closed), so cycle 13's lean and pointer did not replicate and lead 1 loses its support from dog tumour data (an indirect test: tumour RNA before surgery, not inflammation after it). FAK was refuted (1.03, 0.88–1.21) and DKK1 was inconclusive (1.10, 0.93–1.31). More macrophage signal went with slower relapse (0.81, 0.69–0.94), as did more T-cell signal (0.83, 0.69–0.98), though that one is fragile (0.88, 0.74–1.04 in the planned adjusted model); not a blind test, since the source paper reported a similar pattern. <a href="reports/engine-cycle-21-in-186-more-pet-dogs-do-the-leads-go-with-faster-relapse.html">Full result</a></td>
     <td>Dec 7, 2026</td>
     </tr>
     <tr>
@@ -227,6 +227,12 @@
     <td>Does MYC copy number (not RNA) go with poor response to chemotherapy before surgery in a new cohort?</td>
     <td><strong>Inconclusive, all three.</strong> In 50 pre-chemotherapy biopsies from one Japanese hospital (GEO GSE154540; 21 poor responders), with a correction for three tests fixed in advance: MYC 1.19 per SD (98.33% CI 0.59–2.37), the same direction as cycle 15 but weaker; CCNE1 0.86 (0.42–1.77); 9p21 loss 2.56 (0.98–6.71), just missing the rule. The built-in CDK4 check reproduced the paper's finding. Cycle 15's MYC result is still unreplicated. <a href="reports/engine-cycle-22-does-myc-copy-number-go-with-poor-chemotherapy-response.html">Full result</a></td>
     <td>Dec 7, 2026</td>
+    </tr>
+    <tr>
+    <td class="num">36</td>
+    <td>In new patients not in cycle 15, do tumours with more MYC RNA respond worse to chemotherapy before surgery? (MYC replication pool, look 1)</td>
+    <td><strong>Inconclusive.</strong> In 18 new patients from a Rizzoli Institute cohort (GEO GSE87437; 10 poor responders; three patients also in cycle 15 excluded): 1.34 per SD (95% CI 0.48–3.73), the same direction as cycle 15 but weak and not robust (rank-based 0.98). Power was very low, as planned. Cycle 15's MYC result is still unreplicated; the next pool candidate is GSE81892. <a href="reports/engine-cycle-24-in-new-patients-does-more-myc-rna-go-with-poor-chemotherapy-response.html">Full result</a></td>
+    <td>Dec 8, 2026</td>
     </tr>
     </tbody>
     </table></div>
@@ -352,6 +358,9 @@
     <li>2026-11-27: cycle 19 (US geography of teen-accessible relapse trials) run.</li>
     <li>2026-11-27: cycle 20 (immune signal and chemotherapy response) run.</li>
     <li>2026-12-07: cycle 21 (186-dog replication of cycle 13, plus macrophage and T-cell scores) run as question 34. Question 25 answered: IL1B refuted. Cycle 22 (MYC, CCNE1 and 9p21 copy number and chemotherapy response) run; question 28 tested, and question 35 added from its result. Question 24's inflammation upper limit corrected from 1.66 to 1.65 (rounding), with a pointer to question 34.</li>
+    <li>2026-12-08: second-model re-check (<code>research_notes/Audit/audit_S_second_model_recheck_2026-12-08.md</code>). Question 32 notes that its widest trial, NCT04616560 (PEPN1924), did not go beyond its first stage in osteosarcoma. Question 2 gives both adjusted CXCR4 results (+0.06 and +0.60). Question 34 notes that the T-cell result is fragile in the planned adjusted model.</li>
+    <li>2026-12-08: questions 23 and 32 corrected after a blind second reading of cycle 12's trial classification by a different frontier AI model found two trials counted in error as open to relapsed osteosarcoma: 56, 42 and 31 trials (was 58, 44 and 32); for question 32, 31 trials, 20 of them in one or two states, and the widest trial now reaches 18 states (was 21 states and DC). The state count is unchanged.</li>
+    <li>2026-12-08: cycle 24 (MYC RNA in 18 new patients, GSE87437; look 1 of the new-patients-only MYC replication pool) run as question 36.</li>
     </ul>
     <hr>
     <p class="srcnote">Source file: <a href="https://github.com/mgegen15-dev/For_John/blob/main/RESEARCH_QUEUE.md">RESEARCH_QUEUE.md</a>. Corrections welcome as a <a href="https://github.com/mgegen15-dev/For_John/issues">GitHub issue</a>. Not medical advice.</p>
