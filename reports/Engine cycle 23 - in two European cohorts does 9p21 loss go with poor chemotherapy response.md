@@ -171,3 +171,4 @@ None that affects the verdict. Details the plan left open, and two descriptive a
 ## Change log
 
 - 2026-12-08: cycle run and reported. H1 (9p21 loss, 66 patients in two cohorts) inconclusive: 1.54 per within-cohort SD (95% CI 0.89–2.68). Built-in check 1 (the gate) passed: Spearman 0.96. Calibration: cycle 15's 9p21 RNA score tracks 9p21 copy number well (0.68). P60 wrong, P61 right. No deviation affecting the verdict.
+- 2026-12-08: after an independent check by a different frontier AI model (`research_notes/Audit/audit_T_cycle_23_2026-12-08.md`), two upper limits corrected in the last digit (Leiden alone 1.88 to 1.87; without the flat arrays 2.56 to 2.55), the timing of the flat-array rule restated, and wording tightened on cycle 15, the call frequencies, the flat Munich arrays and re-running. No result, verdict or prediction score changed.

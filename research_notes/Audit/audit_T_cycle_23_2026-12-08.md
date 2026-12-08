@@ -143,3 +143,39 @@
 ## Verdict
 
 **Ready to publish after the three must-fix items (F1, F2, F3).** None changes a result, the verdict or a prediction score: F1 and F2 are last-digit rounding errors that disagree with the figure, and F3 is a statement about timing that the plan itself contradicts. The should-fix items (F4 to F11) are wording, completeness and re-run instructions; F4, F5 and F6 are worth making before the merge, because each currently says slightly more than the data support. F1 and F2 change numbers, so the corrected lines should be re-checked against `summary.json` before the files are stamped.
+
+## Re-check of fixes (2026-12-08)
+
+*The fixes in commit `f72b357` (branch `engine-cycle-23`) were read with `git show` and checked against this record, `summary.json` and `results.csv`. Read-only.*
+
+**1. F1 to F11: all applied as written, and correct.**
+- **F1:** "0.43–1.87" in the Summary bullet and the secondary table (value 1.8749). No "1.88" remains in the report, its built page or any integrated page.
+- **F2:** "2.55" in the Results bullet and the secondary table (value 2.5549). Every remaining "2.56" is cycle 22's estimate, which is correct.
+- **F3:** the report's flat-array bullet is replaced with the suggested text.
+- **F4, F5, F6, F11:** replaced with the suggested text.
+- **F7:** the calibration dependency and the new time are in "Re-running"; the `HOW_THIS_WAS_MADE.md` row is added.
+- **F8:** the sentence under the figure is added; 0.98–6.71 matches cycle 22's `summary.json` (0.9756–6.7075) and 12.60 matches Munich's upper limit (12.6013).
+- **F9, F10:** `RESEARCH_QUEUE.md` and `SUMMARY.md` carry the suggested text; the built pages match.
+
+**2. The plan.** The only change to the planning folder in `f72b357` is the added clause in the Deviations lead sentence ("(except the flat-rule reference, fixed before processing finished; see below)"). Since `67cdfeb`, the plan still differs only in its Deviations section.
+
+**3. The two new rows in `HOW_THIS_WAS_MADE.md`.**
+- **Cycle 23:** as suggested.
+- **Cycle 24:** correct. `tools/engine_cycle24_myc_rna_replication.py` takes `fetch` (which runs `tools/engine_cycle24_fetch.py`) and then no argument, imports cycle 1's and cycle 15's scripts, and writes one figure. The fetch script downloads the GSE87437 series matrix, the GPL570 annotation, and the GSE21257 series matrix and GPL10295 table for the overlap check only. `data/engine/cycle24/raw` holds those four files and is 30 MB.
+- Both rows have the same column count as the rows around them.
+
+**4. Nothing new introduced.** No overclaim, no site-rule breach and no broken markdown in the changed lines. Outputs and figure are unchanged by the commit.
+
+**One new finding.**
+
+**F12 (should-fix). The report's change log does not record the corrections.** Other reports add a dated line when numbers are corrected after an independent check (for example cycle 15's, 2026-11-28). Add to the report's change log:
+
+"- 2026-12-08: after an independent check by a different frontier AI model (`research_notes/Audit/audit_T_cycle_23_2026-12-08.md`), two upper limits corrected in the last digit (Leiden alone 1.88 to 1.87; without the flat arrays 2.56 to 2.55), the timing of the flat-array rule restated, and wording tightened on cycle 15, the call frequencies, the flat Munich arrays and re-running. No result, verdict or prediction score changed."
+
+**Verdict of the re-check: all eleven fixes confirmed; ready to publish.** F12 is a one-line record-keeping addition.
+
+*Clean-up: the ignored `data/engine/cycle23/raw/` folder in the scratch copy was deleted.*
+
+## Coordinator note (2026-12-08)
+
+F12 applied verbatim as the suggested change-log line. All findings F1–F12 applied; no open items.
