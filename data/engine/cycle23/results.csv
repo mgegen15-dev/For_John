@@ -1,0 +1,64 @@
+section,measure,variant,patients_or_arrays,poor_response,estimate,lo_95,hi_95,p,method,altered_poor,altered_good,unaltered_poor,unaltered_good,note
+quality,Leiden,arrays processed; noisy; flat (all arrays),,,,,,,,,,,,"32 processed, 0 failed, 0 noisy, 1 flat; DLRS median 0.223"
+quality,Munich,arrays processed; noisy; flat (all arrays),,,,,,,,,,,,"44 processed, 0 failed, 1 noisy, 7 flat; DLRS median 0.250"
+built-in check 1,9p21 region,"Spearman: our uncentred window value vs authors' GEO Log2Ratio, Leiden arrays",32,,0.964,,,9.3e-19,,,,,,gate passed
+built-in check 1,MYC,"Spearman: our uncentred window value vs authors' GEO Log2Ratio, Leiden arrays",32,,0.977,,,1.2e-21,,,,,,passed
+built-in check 2,X chromosome,"median re-centred log2 ratio on X, Leiden M",25,,-0.028,,,,,,,,,range -0.336 to 0.141
+built-in check 2,X chromosome,"median re-centred log2 ratio on X, Leiden F",4,,0.461,,,,,,,,,range 0.262 to 0.531
+built-in check 2,X chromosome,"median re-centred log2 ratio on X, Leiden unknown",3,,-0.090,,,,,,,,,range -0.141 to 0.027
+built-in check 2,X chromosome,"median re-centred log2 ratio on X, Munich (no recorded sex)",44,,-0.051,,,,,,,,,range -0.352 to 0.480
+calibration (outcome-free),9p21 RNA loss score vs 9p21 copy-number loss score,"Spearman, GSE33382 RNA vs this cycle's Leiden copy number",29,,0.680,0.382,0.850,5e-05,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+calibration (outcome-free),MYC RNA vs MYC copy number,"Spearman, GSE33382 RNA vs this cycle's Leiden copy number",29,,0.486,0.124,0.734,0.0075,"Fisher z, Bonett-Wright SE",,,,,tracks it moderately
+calibration (outcome-free),MTAP RNA vs MTAP copy number,"Spearman, GSE33382 RNA vs this cycle's Leiden copy number",29,,0.523,0.169,0.758,0.0036,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+calibration (outcome-free),CDKN2A RNA vs CDKN2A copy number,"Spearman, GSE33382 RNA vs this cycle's Leiden copy number",29,,0.627,0.306,0.820,0.00027,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+calibration (outcome-free),9p21 RNA loss score vs 9p21 copy-number loss score,"Spearman, GSE21257 RNA vs this cycle's Leiden copy number",11,,0.836,0.383,0.965,0.0013,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+calibration (outcome-free),MYC RNA vs MYC copy number,"Spearman, GSE21257 RNA vs this cycle's Leiden copy number",11,,0.373,-0.314,0.803,0.26,"Fisher z, Bonett-Wright SE",,,,,tracks it moderately
+calibration (outcome-free),MTAP RNA vs MTAP copy number,"Spearman, GSE21257 RNA vs this cycle's Leiden copy number",11,,0.655,0.020,0.913,0.029,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+calibration (outcome-free),CDKN2A RNA vs CDKN2A copy number,"Spearman, GSE21257 RNA vs this cycle's Leiden copy number",11,,0.864,0.459,0.972,0.00061,"Fisher z, Bonett-Wright SE",,,,,tracks copy number well
+primary,9p21 loss (region +/-100 kb),"per within-cohort SD of loss, cohort term",66,31,1.544,0.889,2.681,0.1230,maximum likelihood,,,,,verdict: Inconclusive
+secondary 1,MYC copy number,"per within-cohort SD, cohort term",66,31,1.164,0.706,1.919,0.5513,maximum likelihood,,,,,
+secondary 2,9p21 loss,fixed-effect meta-analysis with cycle 22 (descriptive; unlike SD scales),116,52,1.822,1.159,2.864,0.0093,inverse variance,,,,,random effects 1.831 (1.146-2.923); I2 0.05
+secondary 2,MYC,fixed-effect meta-analysis with cycle 22 (descriptive; unlike SD scales),116,52,1.174,0.807,1.708,0.4026,inverse variance,,,,,random effects 1.174 (0.807-1.708); I2 0.00
+secondary 3,9p21 loss,without the 11 Leiden patients also in GSE21257 (re-standardised),55,26,1.440,0.806,2.573,0.2184,maximum likelihood,,,,,
+secondary 4,9p21 loss,"Leiden alone, unadjusted, per SD",30,13,0.896,0.428,1.875,0.7698,maximum likelihood,,,,,SD 0.278 log2
+secondary 4,9p21 loss,"Munich alone, unadjusted, per SD",36,18,3.676,1.072,12.601,0.0384,maximum likelihood,,,,,SD 0.293 log2
+secondary 4,9p21 loss,two cohorts pooled by inverse variance (cycle 15's method),66,31,1.301,0.690,2.452,0.4156,inverse variance,,,,,I2 0.73
+secondary 5,9p21 loss,without the 5 flat arrays (re-standardised),61,31,1.447,0.820,2.555,0.2023,maximum likelihood,,,,,
+secondary 5 (unplanned),9p21 loss,without the 8 arrays flat against the normal controls (re-standardised; descriptive),58,29,1.477,0.821,2.659,0.1934,maximum likelihood,,,,,
+secondary 5,9p21 loss,without the 1 noisy arrays (re-standardised),65,30,1.539,0.886,2.672,0.1259,maximum likelihood,,,,,
+secondary 6,9p21 loss,per SD of within-cohort rank-based normal scores (Blom),66,31,1.431,0.858,2.386,0.1696,maximum likelihood,,,,,
+secondary 7,9p21 region without flanks,"per within-cohort SD, cohort term",66,31,1.522,0.879,2.636,0.1339,maximum likelihood,,,,,
+secondary 7,CDKN2A loss (+/-100 kb),"per within-cohort SD, cohort term",66,31,1.437,0.843,2.448,0.1824,maximum likelihood,,,,,
+secondary 7,MTAP loss (+/-100 kb),"per within-cohort SD, cohort term",66,31,1.553,0.893,2.700,0.1190,maximum likelihood,,,,,
+secondary 7,focal CDKN2A loss (minimum of 25-marker running median),"per within-cohort SD, cohort term",66,31,1.257,0.756,2.088,0.3777,maximum likelihood,,,,,
+secondary 8,9p21 loss,"adjusted for genome-wide spread (MAD, within-cohort z)",66,31,1.543,0.889,2.680,0.1234,maximum likelihood,,,,,
+secondary 8,genome-wide spread (MAD),"per within-cohort SD, cohort term, alone",66,31,1.031,0.630,1.686,0.9030,maximum likelihood,,,,,
+secondary 9,9p21 region relative loss (< -0.621),"Leiden: 2x2, Fisher's exact p",30,13,,,,1.0000,,0,0,13,17,
+secondary 9,9p21 region relative loss (< -0.621),"Munich: 2x2, Fisher's exact p",36,18,,,,0.4857,,2,0,16,18,
+secondary 9,9p21 region relative loss (< -0.621),Mantel-Haenszel odds ratio across cohorts (Robins-Breslow-Greenland 95% CI),66,31,inf,nan,nan,,,2,0,29,35,
+secondary 9,9p21 region likely deep deletion (<= -1.0),"Leiden: 2x2, Fisher's exact p",30,13,,,,1.0000,,0,0,13,17,
+secondary 9,9p21 region likely deep deletion (<= -1.0),"Munich: 2x2, Fisher's exact p",36,18,,,,1.0000,,1,0,17,18,
+secondary 9,9p21 region likely deep deletion (<= -1.0),Mantel-Haenszel odds ratio across cohorts (Robins-Breslow-Greenland 95% CI),66,31,inf,nan,nan,,,1,0,30,35,
+secondary 9,MYC amplification (>= 1.0),"Leiden: 2x2, Fisher's exact p",30,13,,,,1.0000,,0,0,13,17,
+secondary 9,MYC amplification (>= 1.0),"Munich: 2x2, Fisher's exact p",36,18,,,,1.0000,,1,1,17,17,
+secondary 9,MYC amplification (>= 1.0),Mantel-Haenszel odds ratio across cohorts (Robins-Breslow-Greenland 95% CI),66,31,1.000,0.058,17.325,,,1,1,30,34,
+secondary 9,MYC lenient gain (>= 0.585),"Leiden: 2x2, Fisher's exact p",30,13,,,,1.0000,,1,1,12,16,
+secondary 9,MYC lenient gain (>= 0.585),"Munich: 2x2, Fisher's exact p",36,18,,,,1.0000,,1,2,17,16,
+secondary 9,MYC lenient gain (>= 0.585),Mantel-Haenszel odds ratio across cohorts (Robins-Breslow-Greenland 95% CI),66,31,0.727,0.115,4.605,,,2,3,29,32,
+secondary 10,9p21 region relative loss,Leiden: share of all processed arrays (Wilson 95% CI),32,,0.000,0.000,0.107,,,,,,,cycle 22 0.220
+secondary 10,9p21 region relative loss,Munich: share of all processed arrays (Wilson 95% CI),44,,0.045,0.013,0.151,,,,,,,cycle 22 0.220
+secondary 10,9p21 region likely deep deletion,Leiden: share of all processed arrays (Wilson 95% CI),32,,0.000,0.000,0.107,,,,,,,cycle 22 0.120
+secondary 10,9p21 region likely deep deletion,Munich: share of all processed arrays (Wilson 95% CI),44,,0.023,0.004,0.118,,,,,,,cycle 22 0.120
+secondary 10,CDKN2A relative loss,Leiden: share of all processed arrays (Wilson 95% CI),32,,0.000,0.000,0.107,,,,,,,cycle 22 0.200; TARGET-OS 0.481
+secondary 10,CDKN2A relative loss,Munich: share of all processed arrays (Wilson 95% CI),44,,0.068,0.023,0.182,,,,,,,cycle 22 0.200; TARGET-OS 0.481
+secondary 10,CDKN2A likely deep deletion,Leiden: share of all processed arrays (Wilson 95% CI),32,,0.000,0.000,0.107,,,,,,,cycle 22 0.160; TARGET-OS 0.136
+secondary 10,CDKN2A likely deep deletion,Munich: share of all processed arrays (Wilson 95% CI),44,,0.023,0.004,0.118,,,,,,,cycle 22 0.160; TARGET-OS 0.136
+secondary 10,MYC amplification,Leiden: share of all processed arrays (Wilson 95% CI),32,,0.000,0.000,0.107,,,,,,,cycle 22 0.140; TARGET-OS 0.321
+secondary 10,MYC amplification,Munich: share of all processed arrays (Wilson 95% CI),44,,0.045,0.013,0.151,,,,,,,cycle 22 0.140; TARGET-OS 0.321
+secondary 11,flat array,"Leiden: 2x2 (flat poor, flat good, other poor, other good), Fisher's exact p",30,13,,,,1.0000,,0,0,13,17,
+secondary 11,flat array,"Munich: 2x2 (flat poor, flat good, other poor, other good), Fisher's exact p",36,18,,,,0.0455,,0,5,18,13,
+secondary 11,flat array,"Mantel-Haenszel odds ratio of poor response, flat vs other",66,31,0.000,nan,nan,,,0,5,31,30,
+secondary 12,9p21 region,Leiden: SD across flat arrays vs across the others (all processed arrays),32,,,,,,,,,,,estimate = SD across the 1 flat arrays; SD across the 31 others 0.275
+secondary 12,focal_loss,Leiden: SD across flat arrays vs across the others (all processed arrays),32,,,,,,,,,,,estimate = SD across the 1 flat arrays; SD across the 31 others 0.283
+secondary 12,9p21 region,Munich: SD across flat arrays vs across the others (all processed arrays),44,,0.047,,,,,,,,,estimate = SD across the 7 flat arrays; SD across the 37 others 0.290
+secondary 12,focal_loss,Munich: SD across flat arrays vs across the others (all processed arrays),44,,0.068,,,,,,,,,estimate = SD across the 7 flat arrays; SD across the 37 others 0.366

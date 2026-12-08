@@ -1,0 +1,802 @@
+{
+ "preregistration": "research_notes/Engine/cycle-23-9p21-response/PREREGISTRATION.md",
+ "preregistration_commit": "67cdfeb",
+ "markers": {
+  "total": 1851037,
+  "snp": 905422,
+  "cn": 945615,
+  "autosomal": 1756096,
+  "X": 85964,
+  "Y": 8870
+ },
+ "markers_in_windows": {
+  "9p21 region": 269,
+  "MYC": 152,
+  "CDKN2A": 156,
+  "MTAP": 233,
+  "CDK4": 92,
+  "9p21 region, no flanks": 99,
+  "focal markers": 156
+ },
+ "failed_arrays": [],
+ "qc": {
+  "Leiden": {
+   "arrays_processed": 32,
+   "failed": [],
+   "dlrs_min_median_max": [
+    0.17821109530940357,
+    0.22329863063792235,
+    0.31528839943620035
+   ],
+   "noisy": 0,
+   "flat": 1,
+   "profile_sd_min_median_max": [
+    0.07994491979495645,
+    0.15127745072763413,
+    0.23728016774927546
+   ],
+   "flat_with_response": 0,
+   "noisy_with_response": 0
+  },
+  "Munich": {
+   "arrays_processed": 44,
+   "failed": [],
+   "dlrs_min_median_max": [
+    0.17608872075971518,
+    0.24998044263041083,
+    0.4014071688365809
+   ],
+   "noisy": 1,
+   "flat": 7,
+   "profile_sd_min_median_max": [
+    0.06845639377645879,
+    0.14963003311185896,
+    0.2789736742860999
+   ],
+   "flat_with_response": 5,
+   "noisy_with_response": 1
+  },
+  "flat_rule": {
+   "flat_rule_reference": "per-cohort tumour median (as planned)",
+   "per_cohort_reference_matches_feasibility": true,
+   "feasibility_arrays": {
+    "GSM820994": {
+     "profile_sd_per_cohort_ref": 0.13596989798966996,
+     "profile_sd_normals_ref": 0.1571583948389403,
+     "flat_in_feasibility": false
+    },
+    "GSM820995": {
+     "profile_sd_per_cohort_ref": 0.16494168889134914,
+     "profile_sd_normals_ref": 0.17090491198035435,
+     "flat_in_feasibility": false
+    },
+    "OS_011": {
+     "profile_sd_per_cohort_ref": 0.15712451184099685,
+     "profile_sd_normals_ref": 0.16700160650327953,
+     "flat_in_feasibility": false
+    },
+    "OS_005": {
+     "profile_sd_per_cohort_ref": 0.07385253359665202,
+     "profile_sd_normals_ref": 0.03949362936963201,
+     "flat_in_feasibility": true
+    },
+    "OS_016": {
+     "profile_sd_per_cohort_ref": 0.07465164000176226,
+     "profile_sd_normals_ref": 0.03127198998406716,
+     "flat_in_feasibility": true
+    }
+   }
+  }
+ },
+ "built_in_check_1_authors_values": {
+  "9p21 region": {
+   "spearman": 0.9637030409408037,
+   "p": 9.310494093190862e-19,
+   "arrays": 32,
+   "authors_markers_per_array": [
+    259,
+    259
+   ],
+   "pearson": 0.989672261438506,
+   "passed": true
+  },
+  "MYC": {
+   "spearman": 0.9769061583577712,
+   "p": 1.1521119846645351e-21,
+   "arrays": 32,
+   "authors_markers_per_array": [
+    152,
+    152
+   ],
+   "pearson": 0.9890990401157269,
+   "passed": true
+  }
+ },
+ "gate_passed": true,
+ "built_in_check_2_sex": {
+  "Leiden M": {
+   "arrays": 25,
+   "median_of_X_medians": -0.027602860859483158,
+   "min": -0.3359375,
+   "max": 0.14066730582955778
+  },
+  "Leiden F": {
+   "arrays": 4,
+   "median_of_X_medians": 0.46092163533329966,
+   "min": 0.26175576692243574,
+   "max": 0.5311230849923874
+  },
+  "Leiden unknown": {
+   "arrays": 3,
+   "median_of_X_medians": -0.08958463914051684,
+   "min": -0.14070961103884017,
+   "max": 0.027264427248006484
+  },
+  "Munich (no recorded sex)": {
+   "arrays": 44,
+   "median_of_X_medians": -0.05130991786446426,
+   "min": -0.35164711103884017,
+   "max": 0.4801356139781987
+  },
+  "male_lower_than_female": true,
+  "male_vs_female_mann_whitney_p": 8.42069807587049e-05,
+  "female_arrays_above_every_male_array": 4
+ },
+ "calibration": {
+  "GSE33382": {
+   "patients": 29,
+   "probes": {
+    "MYC": "xTXtbUJIokAnT94Ioc",
+    "CDKN2A": "iQeVWUQVFWf2y.0.IA",
+    "MTAP": "cJ79Kl75Sc5f4gXajU"
+   },
+   "arrays_z_scored_across": 84,
+   "arrays_for_probe_choice": 84,
+   "9p21 RNA loss score vs 9p21 copy-number loss score": {
+    "rho": 0.6798029556650245,
+    "lo": 0.3818846687103427,
+    "hi": 0.8497439864621619,
+    "n": 29,
+    "p": 4.988085352228847e-05,
+    "band": "tracks copy number well"
+   },
+   "MYC RNA vs MYC copy number": {
+    "rho": 0.48620689655172405,
+    "lo": 0.12397690858653167,
+    "hi": 0.7340917013237944,
+    "n": 29,
+    "p": 0.0074899477904648995,
+    "band": "tracks it moderately"
+   },
+   "MTAP RNA vs MTAP copy number": {
+    "rho": 0.5231527093596058,
+    "lo": 0.16919025811796307,
+    "hi": 0.7575790155107235,
+    "n": 29,
+    "p": 0.003591037246108897,
+    "band": "tracks copy number well"
+   },
+   "CDKN2A RNA vs CDKN2A copy number": {
+    "rho": 0.6270935960591133,
+    "lo": 0.30600948455175736,
+    "hi": 0.8200881273186734,
+    "n": 29,
+    "p": 0.0002721472805439355,
+    "band": "tracks copy number well"
+   },
+   "deep_deletion_tumours": {
+    "count": 0,
+    "rna_loss_score_percentile_among_84": []
+   }
+  },
+  "GSE21257": {
+   "patients": 11,
+   "probes": {
+    "MYC": "xTXtbUJIokAnT94Ioc",
+    "CDKN2A": "iQeVWUQVFWf2y.0.IA",
+    "MTAP": "cJ79Kl75Sc5f4gXajU"
+   },
+   "arrays_z_scored_across": 47,
+   "arrays_for_probe_choice": 53,
+   "9p21 RNA loss score vs 9p21 copy-number loss score": {
+    "rho": 0.8363636363636365,
+    "lo": 0.3832678120807058,
+    "hi": 0.9650042408254822,
+    "n": 11,
+    "p": 0.0013331850799508565,
+    "band": "tracks copy number well"
+   },
+   "MYC RNA vs MYC copy number": {
+    "rho": 0.3727272727272728,
+    "lo": -0.3140465341131191,
+    "hi": 0.803425817087778,
+    "n": 11,
+    "p": 0.2589258736842221,
+    "band": "tracks it moderately"
+   },
+   "MTAP RNA vs MTAP copy number": {
+    "rho": 0.6545454545454547,
+    "lo": 0.01963419698797762,
+    "hi": 0.9132532685325403,
+    "n": 11,
+    "p": 0.028864598957001903,
+    "band": "tracks copy number well"
+   },
+   "CDKN2A RNA vs CDKN2A copy number": {
+    "rho": 0.8636363636363636,
+    "lo": 0.4585964277548968,
+    "hi": 0.9715619862061218,
+    "n": 11,
+    "p": 0.0006116938500931701,
+    "band": "tracks copy number well"
+   },
+   "deep_deletion_tumours": {
+    "count": 0
+   }
+  }
+ },
+ "data": {
+  "patients_with_response": 66,
+  "poor": 31,
+  "by_cohort": {
+   "Leiden": {
+    "patients": 30,
+    "poor": 13
+   },
+   "Munich": {
+    "patients": 36,
+    "poor": 18
+   }
+  }
+ },
+ "sd_log2_within_cohort": {
+  "Leiden": {
+   "9p21 loss": 0.27847938735384925,
+   "MYC": 0.2914995331661801
+  },
+  "Munich": {
+   "9p21 loss": 0.29295805494487126,
+   "MYC": 0.376047625917156
+  }
+ },
+ "primary": {
+  "n": 66,
+  "poor": 31,
+  "method": "maximum likelihood",
+  "beta": 0.4342734189113626,
+  "se": 0.28154590446429834,
+  "or": 1.5438409257198198,
+  "lo": 0.8890992442845496,
+  "hi": 2.680741007541141,
+  "p": 0.12296174476164046
+ },
+ "verdict_H1": "Inconclusive",
+ "verdict_before_gate": "Inconclusive",
+ "refuted_condition": {
+  "primary_upper_below_1.5": false,
+  "without_flat_upper_below_1.5": false
+ },
+ "primary_per_halving": {
+  "or": {
+   "Leiden": 4.756183064358451,
+   "Munich": 4.4033871508401985
+  },
+  "lo": {
+   "Leiden": 0.6556678466754092,
+   "Munich": 0.6694895382916668
+  },
+  "hi": {
+   "Leiden": 34.501123482556395,
+   "Munich": 28.962093193661364
+  }
+ },
+ "secondary": {
+  "1_MYC": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.15198511573408435,
+   "se": 0.2550666554319347,
+   "or": 1.164142908890539,
+   "lo": 0.7061438260851373,
+   "hi": 1.9191964331593983,
+   "p": 0.5512658798257857
+  },
+  "2_meta_with_cycle22": {
+   "9p21 loss": {
+    "or": 1.8222851227421506,
+    "lo": 1.1593358919231451,
+    "hi": 2.8643321505891173,
+    "p": 0.009301693533175105,
+    "I2": 0.053350143096723895,
+    "k": 2,
+    "random": {
+     "or": 1.830731031347257,
+     "lo": 1.1464722050064753,
+     "hi": 2.923381914103064
+    },
+    "n": 116,
+    "poor": 52,
+    "cycle22_input": {
+     "beta": 0.9392575814780342,
+     "se": 0.40266132325385684
+    }
+   },
+   "MYC": {
+    "or": 1.1737080815494478,
+    "lo": 0.806616460016441,
+    "hi": 1.7078633142031423,
+    "p": 0.40260522327432335,
+    "I2": 0.0,
+    "k": 2,
+    "random": {
+     "or": 1.1737080815494478,
+     "lo": 0.806616460016441,
+     "hi": 1.7078633142031423
+    },
+    "n": 116,
+    "poor": 52,
+    "cycle22_input": {
+     "beta": 0.1707052504834614,
+     "se": 0.28944254013503035
+    }
+   }
+  },
+  "3_without_GSE21257_patients": {
+   "n": 55,
+   "poor": 26,
+   "method": "maximum likelihood",
+   "beta": 0.3645549932415575,
+   "se": 0.29621122695347085,
+   "or": 1.4398731122920299,
+   "lo": 0.8057285793266531,
+   "hi": 2.57311783731705,
+   "p": 0.21842519021336781,
+   "left_out": 11
+  },
+  "4_each_cohort": {
+   "Leiden": {
+    "n": 30,
+    "poor": 13,
+    "method": "maximum likelihood",
+    "beta": -0.11031141356706402,
+    "se": 0.3769860394154939,
+    "or": 0.895555203826734,
+    "lo": 0.4277610757518056,
+    "hi": 1.8749231020881587,
+    "p": 0.7698171696581254
+   },
+   "Munich": {
+    "n": 36,
+    "poor": 18,
+    "method": "maximum likelihood",
+    "beta": 1.3017103604601068,
+    "se": 0.6286267499203424,
+    "or": 3.6755778575741984,
+    "lo": 1.0721056060445453,
+    "hi": 12.601251696587441,
+    "p": 0.03838491402873463
+   },
+   "pooled_inverse_variance": {
+    "or": 1.3010636830943738,
+    "lo": 0.6903907426534238,
+    "hi": 2.4518965896923475,
+    "p": 0.4156252998767068,
+    "I2": 0.7305203204443395,
+    "k": 2,
+    "random": {
+     "or": 1.6587972823250652,
+     "lo": 0.42042133672389526,
+     "hi": 6.54488291505551
+    },
+    "n": 66,
+    "poor": 31
+   },
+   "cochran_q": {
+    "q": 3.710854939596482,
+    "df": 1,
+    "p": 0.05405969453200799
+   }
+  },
+  "5_without_flat": {
+   "n": 61,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.36971272415451867,
+   "se": 0.28995926220739204,
+   "or": 1.4473187752110395,
+   "lo": 0.8198802493586969,
+   "hi": 2.5549238912839574,
+   "p": 0.20229134143927374,
+   "left_out": 5
+  },
+  "5_unplanned_without_flat_by_normal_reference": {
+   "n": 58,
+   "poor": 29,
+   "method": "maximum likelihood",
+   "beta": 0.3901194887984124,
+   "se": 0.2999663562118401,
+   "or": 1.4771572870872522,
+   "lo": 0.8205308534325476,
+   "hi": 2.659246317998868,
+   "p": 0.19341453579807688,
+   "left_out": 8
+  },
+  "5_without_noisy": {
+   "n": 65,
+   "poor": 30,
+   "method": "maximum likelihood",
+   "beta": 0.43092470143903255,
+   "se": 0.28156711440007637,
+   "or": 1.5386796852286087,
+   "lo": 0.8860900455313302,
+   "hi": 2.6718900473772442,
+   "p": 0.125905107365087,
+   "left_out": 1
+  },
+  "6_rank_based": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.3582601806359464,
+   "se": 0.26084782586412575,
+   "or": 1.4308378483558768,
+   "lo": 0.8581364465684628,
+   "hi": 2.385747577176633,
+   "p": 0.1696140026164662
+  },
+  "7_region_no_flanks": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.42001355966014753,
+   "se": 0.2802209862275472,
+   "or": 1.5219821930400035,
+   "lo": 0.8787898564335627,
+   "hi": 2.635931422025901,
+   "p": 0.13390853640039332
+  },
+  "7_CDKN2A": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.36246785928141867,
+   "se": 0.27181641041364496,
+   "or": 1.4368710381762784,
+   "lo": 0.8434265018436745,
+   "hi": 2.447869939866367,
+   "p": 0.18236695991280139
+  },
+  "7_MTAP": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.4400818630665382,
+   "se": 0.2823101310513765,
+   "or": 1.552834333088603,
+   "lo": 0.8929400565657097,
+   "hi": 2.700399033830647,
+   "p": 0.11902960987273711
+  },
+  "7_focal": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.2284666548016602,
+   "se": 0.25897842206630217,
+   "or": 1.2566716204688093,
+   "lo": 0.7564478188325119,
+   "hi": 2.087683409714961,
+   "p": 0.37767724083225696
+  },
+  "8_adjusted_for_spread": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.4338549614744534,
+   "se": 0.28158756195375323,
+   "or": 1.5431950291525836,
+   "lo": 0.8886547128138507,
+   "hi": 2.6798382585071527,
+   "p": 0.12337857182758627
+  },
+  "8_spread_alone": {
+   "n": 66,
+   "poor": 31,
+   "method": "maximum likelihood",
+   "beta": 0.030598145239613437,
+   "se": 0.2510495550845878,
+   "or": 1.031071079801239,
+   "lo": 0.6303689846905588,
+   "hi": 1.6864845787493188,
+   "p": 0.9029933439435596
+  },
+  "9_binary_calls": {
+   "9p21 region relative loss (< -0.621)": {
+    "Leiden": {
+     "altered_poor": 0,
+     "altered_good": 0,
+     "unaltered_poor": 13,
+     "unaltered_good": 17,
+     "fisher_p": 1.0
+    },
+    "Munich": {
+     "altered_poor": 2,
+     "altered_good": 0,
+     "unaltered_poor": 16,
+     "unaltered_good": 18,
+     "fisher_p": 0.4857142857142857
+    },
+    "mantel_haenszel": {
+     "or": "inf",
+     "lo": "nan",
+     "hi": "nan"
+    }
+   },
+   "9p21 region likely deep deletion (<= -1.0)": {
+    "Leiden": {
+     "altered_poor": 0,
+     "altered_good": 0,
+     "unaltered_poor": 13,
+     "unaltered_good": 17,
+     "fisher_p": 1.0
+    },
+    "Munich": {
+     "altered_poor": 1,
+     "altered_good": 0,
+     "unaltered_poor": 17,
+     "unaltered_good": 18,
+     "fisher_p": 1.0
+    },
+    "mantel_haenszel": {
+     "or": "inf",
+     "lo": "nan",
+     "hi": "nan"
+    }
+   },
+   "MYC amplification (>= 1.0)": {
+    "Leiden": {
+     "altered_poor": 0,
+     "altered_good": 0,
+     "unaltered_poor": 13,
+     "unaltered_good": 17,
+     "fisher_p": 1.0
+    },
+    "Munich": {
+     "altered_poor": 1,
+     "altered_good": 1,
+     "unaltered_poor": 17,
+     "unaltered_good": 17,
+     "fisher_p": 1.0
+    },
+    "mantel_haenszel": {
+     "or": 1.0,
+     "lo": 0.05771913448595365,
+     "hi": 17.325277118342044
+    }
+   },
+   "MYC lenient gain (>= 0.585)": {
+    "Leiden": {
+     "altered_poor": 1,
+     "altered_good": 1,
+     "unaltered_poor": 12,
+     "unaltered_good": 16,
+     "fisher_p": 1.0
+    },
+    "Munich": {
+     "altered_poor": 1,
+     "altered_good": 2,
+     "unaltered_poor": 17,
+     "unaltered_good": 16,
+     "fisher_p": 1.0
+    },
+    "mantel_haenszel": {
+     "or": 0.7272727272727272,
+     "lo": 0.11486871624329963,
+     "hi": 4.6046098287928166
+    }
+   }
+  },
+  "10_frequencies": {
+   "9p21 region relative loss": {
+    "Leiden": {
+     "k": 0,
+     "n": 32,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.1071791982550706
+    },
+    "Munich": {
+     "k": 2,
+     "n": 44,
+     "share": 0.045454545454545456,
+     "lo": 0.012555109949594967,
+     "hi": 0.15134998437629657
+    },
+    "cycle22_share": 0.22,
+    "target_os_share": null
+   },
+   "9p21 region likely deep deletion": {
+    "Leiden": {
+     "k": 0,
+     "n": 32,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.1071791982550706
+    },
+    "Munich": {
+     "k": 1,
+     "n": 44,
+     "share": 0.022727272727272728,
+     "lo": 0.004023252060053224,
+     "hi": 0.11807709698213287
+    },
+    "cycle22_share": 0.12,
+    "target_os_share": null
+   },
+   "CDKN2A relative loss": {
+    "Leiden": {
+     "k": 0,
+     "n": 32,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.1071791982550706
+    },
+    "Munich": {
+     "k": 3,
+     "n": 44,
+     "share": 0.06818181818181818,
+     "lo": 0.023459395907381622,
+     "hi": 0.18225044370221527
+    },
+    "cycle22_share": 0.2,
+    "target_os_share": 0.481
+   },
+   "CDKN2A likely deep deletion": {
+    "Leiden": {
+     "k": 0,
+     "n": 32,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.1071791982550706
+    },
+    "Munich": {
+     "k": 1,
+     "n": 44,
+     "share": 0.022727272727272728,
+     "lo": 0.004023252060053224,
+     "hi": 0.11807709698213287
+    },
+    "cycle22_share": 0.16,
+    "target_os_share": 0.136
+   },
+   "MYC amplification": {
+    "Leiden": {
+     "k": 0,
+     "n": 32,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.1071791982550706
+    },
+    "Munich": {
+     "k": 2,
+     "n": 44,
+     "share": 0.045454545454545456,
+     "lo": 0.012555109949594967,
+     "hi": 0.15134998437629657
+    },
+    "cycle22_share": 0.14,
+    "target_os_share": 0.321
+   }
+  },
+  "11_flat_vs_response": {
+   "Leiden": {
+    "altered_poor": 0,
+    "altered_good": 0,
+    "unaltered_poor": 13,
+    "unaltered_good": 17,
+    "fisher_p": 1.0
+   },
+   "Munich": {
+    "altered_poor": 0,
+    "altered_good": 5,
+    "unaltered_poor": 18,
+    "unaltered_good": 13,
+    "fisher_p": 0.04545454545454544
+   },
+   "mantel_haenszel": {
+    "or": 0.0,
+    "lo": "nan",
+    "hi": "nan"
+   }
+  },
+  "12_noise_floor": {
+   "Leiden": {
+    "9p21 region": {
+     "sd_flat": null,
+     "sd_other": 0.27454154791509794,
+     "flat_arrays": 1,
+     "other_arrays": 31
+    },
+    "focal_loss": {
+     "sd_flat": null,
+     "sd_other": 0.2832945907775742,
+     "flat_arrays": 1,
+     "other_arrays": 31
+    }
+   },
+   "Munich": {
+    "9p21 region": {
+     "sd_flat": 0.0468048047165512,
+     "sd_other": 0.2896704428404839,
+     "flat_arrays": 7,
+     "other_arrays": 37
+    },
+    "focal_loss": {
+     "sd_flat": 0.06841816170108064,
+     "sd_other": 0.3661591376742958,
+     "flat_arrays": 7,
+     "other_arrays": 37
+    }
+   }
+  }
+ },
+ "descriptive_window_values": {
+  "Leiden": {
+   "9p21 region": {
+    "median": 0.009741827941797787,
+    "min": -0.6055480727519935,
+    "max": 0.8320259617131534
+   },
+   "MYC": {
+    "median": -0.033253361670428916,
+    "min": -0.5214817308565767,
+    "max": 0.9609163475504303
+   },
+   "CDKN2A": {
+    "median": 0.021450001581325484,
+    "min": -0.6175047503113191,
+    "max": 0.8632759617131534
+   },
+   "MTAP": {
+    "median": 0.007801923465073912,
+    "min": -0.6171875,
+    "max": 0.8164009617131534
+   },
+   "CDK4": {
+    "median": -0.014538712932709696,
+    "min": -0.32619567159299123,
+    "max": 1.5605442308565767
+   }
+  },
+  "Munich": {
+   "9p21 region": {
+    "median": 0.050754809147280255,
+    "min": -1.0040384532944593,
+    "max": 0.40232788521699625
+   },
+   "MYC": {
+    "median": -0.016602884552328057,
+    "min": -0.3633235558295578,
+    "max": 1.5859375
+   },
+   "CDKN2A": {
+    "median": 0.034883942994285544,
+    "min": -1.0097762015349252,
+    "max": 0.3961908957027811
+   },
+   "MTAP": {
+    "median": 0.0486351120664521,
+    "min": -0.9921875,
+    "max": 0.40234903828684665
+   },
+   "CDK4": {
+    "median": 0.003914182391502763,
+    "min": -0.3827701944805799,
+    "max": 1.4490601143806012
+   }
+  }
+ },
+ "P60": "wrong",
+ "P61": "right"
+}

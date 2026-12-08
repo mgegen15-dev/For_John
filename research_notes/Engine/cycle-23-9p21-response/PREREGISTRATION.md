@@ -296,4 +296,14 @@ Under the model protocol, the second model reviewed this plan before it was comm
 
 ## Deviations
 
-None yet.
+**2026-12-08 (run).** No departure from the analysis above that affects the verdict. Details the plan left open, fixed in `tools/engine_cycle23_9p21_response.py` before any per-array value was computed:
+- **Files.** All six small files and all 79 CEL files matched the sizes and SHA-256 values in the manifest. The planning `fetch.py` and manifest are in `tools/` as `engine_cycle23_fetch.py` and `engine_cycle23_manifest.json` (the manifest unchanged). The planning folder's `pipeline/` scripts were not committed with this plan; the reader and processing code is now in `tools/snp6_cel.py` and `tools/snp6cn.py`, with the same steps, and the feasibility-only scripts are not kept.
+- **Noise (DLRS)** is computed in genome order within each chromosome, as `thresholds_fixed_before_processing.txt` says. The feasibility figures (0.35–0.45) had been computed in array (CDF) order against the normal controls; in genome order against the per-cohort reference the values are 0.18–0.40. Both rules (failure above 0.80; noisy above 1.5 times the cohort median) were applied unchanged: no array failed, one Munich array was noisy.
+- **Flat rule reference.** The 0.08 cut-off was calibrated against the three normal controls, but the plan's log2 ratios use the per-cohort tumour-median reference, against which a nearly normal array shows the mirror image of its cohort's common changes. Rule fixed in the script before processing finished: use the per-cohort reference unless it misclassifies one of the five feasibility arrays (OS_005 and OS_016 flat; GSM820994, GSM820995 and OS_011 not). It did not (OS_005 0.074, OS_016 0.075; the others 0.136–0.165), so the per-cohort reference was used: 8 flat arrays (1 Leiden, 7 Munich; 5 with a response). Against the normal controls 11 would be flat (8 with a response); leaving those 8 out is reported as an unplanned, descriptive check (1.48, 95% CI 0.82–2.66).
+- **Population SD** (as in the feasibility run) is used for the flat measure; ddof 1 everywhere else.
+- **Calibration probes (GSE33382)** were chosen by cycle 1's rule over the 84 tumour biopsies, the 3 osteoblast samples left out as for the z-scores. They are the same three probes as cycle 15's choice in GSE21257.
+- **Rank-based scores** are z-scored within cohort after Blom's transform, so the effect is per SD.
+- **Firth fallback:** every maximum-likelihood fit converged with all coefficients and SEs below 10, so it was not used.
+- **Cochran's Q** for the two cohorts (Q 3.71, p = 0.054) is reported beside the planned I² (73%), descriptively.
+- **Focal measure:** the running median uses only full 25-marker windows (132 windows over the 156 markers).
+- **Secondary 12:** Leiden has one flat array, so no SD across flat Leiden arrays exists; the Munich figures are reported.
