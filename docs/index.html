@@ -44,6 +44,13 @@ h2 { font-size: 34px; line-height: 42px; }
 .lede { font-size: 20px; line-height: 31px; color: var(--on-navy-2); margin: 24px 0 0; max-width: 620px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
 .status { color: var(--on-navy-2); margin: 24px 0 0; max-width: 620px; }
+.status.mono { font-size: 15px; line-height: 24px; }
+.label-key { max-width: 600px; margin: 20px 0 0; padding: 14px 18px; background: var(--band); border: 1px solid var(--line); border-radius: 4px; }
+.label-key p { margin: 0 0 8px; }
+.label-key ul { list-style: none; margin: 0; padding: 0; }
+.label-key li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px; margin: 4px 0; color: var(--ink-2); }
+.label-key .tag { font-family: var(--mono); font-size: 12.5px; color: var(--ink-2); }
+.label-key .t-confirmed { color: var(--ink-confirmed); } .label-key .t-lead { color: var(--ink-lead); } .label-key .t-hypothesis { color: var(--ink-hypothesis); }
 .nw { white-space: nowrap; }
 .hero-figure { margin: 0; }
 .hero-figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
@@ -163,7 +170,16 @@ h2 { font-size: 34px; line-height: 42px; }
 <section id="findings">
  <div class="wrap">
   <h2>What We Found</h2>
-  <p class="sec-intro">The short version. Each line links to the full report and its sources. <b>Confirmed</b> means checked against original sources and recomputed from data, not that a treatment is proven to help. A <b>Lead</b> needs a scientist to test it; a <b>Hypothesis</b> is a reasoned idea, not yet tested. <b>Our count</b> is a tally we made from public records.</p>
+  <p class="sec-intro">The short version. Each line links to the full report and its sources.</p>
+  <div class="label-key" aria-label="What the labels mean">
+    <p><b>What the labels mean.</b> None of them means a treatment is proven to help.</p>
+    <ul>
+      <li><span class="tag t-confirmed">Confirmed</span> checked against original sources and recomputed from data.</li>
+      <li><span class="tag t-lead">Lead</span> needs a scientist to test it.</li>
+      <li><span class="tag t-hypothesis">Hypothesis</span> a reasoned idea, not yet tested.</li>
+      <li><span class="tag">Our count</span> a tally we made from public records.</li>
+    </ul>
+  </div>
   <ul class="list">
     <li><span class="tag">Our count</span><p><b>New targeted-drug trials leave teenagers out.</b> Of 33 trials an osteosarcoma patient with MTAP or CCNE1 changes could join on paper, two accepted patients under 18 (both from age 12) when we checked the registry. <a href="briefs/brief-trial-access-for-teenagers-with-osteosarcoma.html">Brief</a></p></li>
     <li><span class="tag t-confirmed">Confirmed</span><p><b>Trials fail for lack of patients.</b> Of 14 osteosarcoma-only trials that had stopped or paused early by mid-November 2026, 10 or 11 could not recruit enough patients and only 1 or 2 stopped because the drug did not work. In trials of several cancers that include osteosarcoma, poor recruitment also far outnumbers lack of efficacy (31 against 4 to 7). <a href="reports/osteosarcoma-clinical-trials-landscape.html">Report</a></p></li>

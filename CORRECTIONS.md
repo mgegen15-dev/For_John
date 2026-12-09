@@ -56,15 +56,15 @@
 
 | Page | Last changed | History |
 |---|---|---|
+| [Home page](index.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
+| [For Families](FAMILIES.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
+| [All Reports](REPORTS.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
 | [Predictions log](PREDICTIONS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
 | [How work is checked before it is published](PROCESS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [How this was made](HOW_THIS_WAS_MADE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
-| [Home page](index.html) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John: one-page summary](SUMMARY.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
 | [For John](README.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
 | [Auditor's guide](AUDIT_GUIDE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
-| [All Reports](REPORTS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
-| [For Families](FAMILIES.md) | December 2, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
 | [Evidence Explorer](explorer.html) | November 28, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/explorer.html) |
 
 ## Audit records, newest first
