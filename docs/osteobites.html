@@ -113,7 +113,7 @@ section.about p, section.about li { font-size: 16px; line-height: 26px; }
       <button id="csv" type="button" title="Download every matching passage as a spreadsheet">Download CSV</button>
       <button id="copy" type="button" title="Copy every matching passage, ready to paste into a spreadsheet">Copy results</button>
     </div>
-    <div class="tabs" role="tablist"><button type="button" id="tab-search" class="on">Search</button><button type="button" id="tab-browse">All talks</button><button type="button" id="tab-help">How to search</button></div>
+    <div class="tabs"><button type="button" id="tab-search" class="on">Search</button><button type="button" id="tab-browse">All talks</button><button type="button" id="tab-help">How to search</button></div>
     <p class="meta" id="stats" style="margin:6px 0 0"></p>
   </div>
 </div>
@@ -144,6 +144,11 @@ const DATA_URL = "data/osteobites.json";
 // automatic spelling fixes are stored as {{fixed|caption said}}
 const FIX_RE = /\{\{([^|}]*)\|([^}]*)\}\}/g;
 let V = [], P = [];
+function hashQuery() {
+  const m = location.hash.match(/q=([^&]*)/);
+  if (!m) return "";
+  try { return decodeURIComponent(m[1]); } catch (e) { return ""; }
+}
 function init(DATA) {
 V = DATA.videos.map(v => ({num: v[0], id: v[1], title: v[2], date: v[3], dur: v[4], has: v[5], passages: []}));
 P = DATA.passages.map((p, i) => { const text = p[2].replace(FIX_RE, "$1");
@@ -151,10 +156,10 @@ P = DATA.passages.map((p, i) => { const text = p[2].replace(FIX_RE, "$1");
 const totalWords = P.reduce((n, p) => n + p.text.split(" ").length, 0);
 document.getElementById("stats").textContent =
   `${V.filter(v => v.has).length} talks · ${(totalWords / 1e6).toFixed(1)}M words · machine-made captions`;
-const initial = decodeURIComponent((location.hash.match(/q=([^&]*)/) || [])[1] || "");
+const initial = hashQuery();
 if (initial) { $("q").value = initial; search(); } else showHelp();
 window.addEventListener("hashchange", () => {
-  const q = decodeURIComponent((location.hash.match(/q=([^&]*)/) || [])[1] || "");
+  const q = hashQuery();
   if (q !== $("q").value.trim()) { $("q").value = q; setTab("search"); search(); }
 });
 }
@@ -245,11 +250,11 @@ function render(groups, terms) {
   h += `<div class="chips" id="sugg"></div>`;
   if (!groups.length) h += `<p class="summary">Nothing found. Auto-captions often misspell drug and gene names: try part of the word, or one of the spellings suggested above.</p>`;
   groups.slice(0, 150).forEach(([v, ps], gi) => {
-    h += `<div class="video"><div class="vhead"><a class="vtitle" data-open="${V.indexOf(v)}">${esc(v.title)}</a>
+    h += `<div class="video"><div class="vhead"><a href="#" class="vtitle" data-open="${V.indexOf(v)}">${esc(v.title)}</a>
       <span class="meta">#${v.num} · ${prettyDate(v.date)} · ${ps.length} match${ps.length === 1 ? "" : "es"}</span></div>${old(v)}`;
     ps.forEach((p, k) => {
       h += `<div class="hit"${k >= 3 ? ` data-g="${gi}" hidden` : ""}><a class="ts" href='${link(v, p.t)}' target="_blank" rel="noopener" title="Play on YouTube from here">▶ ${fmt(p.t)}</a>
-        <div class="txt">${hl(p.raw)} <a class="more" data-open="${V.indexOf(v)}" data-at="${p.i}">context</a></div></div>`;
+        <div class="txt">${hl(p.raw)} <a href="#" class="more" data-open="${V.indexOf(v)}" data-at="${p.i}">context</a></div></div>`;
     });
     if (ps.length > 3) h += `<button class="more" data-expand="${gi}">Show all ${ps.length} matches</button>`;
     h += `</div>`;
@@ -294,15 +299,15 @@ function suggest(terms) {
     const max = a.length >= 8 ? 3 : 2;
     const found = [];
     for (const [w, c] of words) {
-      if (t.alts.includes(w)) continue;
+      if (t.alts.includes(w) || c >= 200) continue;   // very common words are not misspellings
       const d = lev(a, w, max);
       if (d <= max) found.push([w, c, d]);
     }
     found.sort((x, y) => x[2] - y[2] || y[1] - x[1]);
     const top = found.slice(0, 10);
     if (top.length) h += `<div>Similar spellings of <b>${esc(a)}</b>: ` +
-      top.map(([w, c]) => `<span class="chip" data-term="${ti}" data-add="${esc(w)}" title="Add as an alternative spelling">${esc(w)} <span class="meta">${c}</span></span>`).join("") +
-      (top.length > 1 ? `<span class="chip" data-term="${ti}" data-add="${esc(top.map(x => x[0]).join("|"))}" title="Add all of these"><b>add all</b></span>` : "") + `</div>`;
+      top.map(([w, c]) => `<span class="chip" role="button" tabindex="0" data-term="${ti}" data-add="${esc(w)}" title="Add as an alternative spelling">${esc(w)} <span class="meta">${c}</span></span>`).join("") +
+      (top.length > 1 ? `<span class="chip" role="button" tabindex="0" data-term="${ti}" data-add="${esc(top.map(x => x[0]).join("|"))}" title="Add all of these"><b>add all</b></span>` : "") + `</div>`;
   });
   box.innerHTML = h;
 }
@@ -315,7 +320,10 @@ function addAlt(ti, word) {
 }
 
 // ---------- transcript viewer ----------
+let lastFocus = null;
+function closeModal() { $("modal").style.display = "none"; if (lastFocus) lastFocus.focus(); }
 function openVideo(vi, at) {
+  lastFocus = document.activeElement;
   const v = V[vi];
   $("mtitle").textContent = v.title; $("mtitle").href = `https://www.youtube.com/watch?v=${v.id}`;
   $("mmeta").textContent = `#${v.num} · ${prettyDate(v.date)} · ${Math.round(v.dur / 60)} min`;
@@ -334,9 +342,9 @@ document.addEventListener("click", e => {
   if (next && next.classList.contains("was")) { next.remove(); return; }
   u.insertAdjacentHTML("afterend", `<span class="was meta"> [caption: ${esc(u.title.replace(/^.*said: /, ""))}]</span>`);
 });
-$("mclose").onclick = () => $("modal").style.display = "none";
-$("modal").onclick = e => { if (e.target.id === "modal") $("modal").style.display = "none"; };
-document.addEventListener("keydown", e => { if (e.key === "Escape") $("modal").style.display = "none"; });
+$("mclose").onclick = closeModal;
+$("modal").onclick = e => { if (e.target.id === "modal") closeModal(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("modal").style.display === "block") closeModal(); });
 
 // ---------- other views ----------
 function setTab(id) { for (const t of ["search", "browse", "help"]) $("tab-" + t).classList.toggle("on", t === id); }
@@ -357,7 +365,7 @@ function showBrowse() {
   setTab("browse");
   const vs = [...V].sort((a, b) => (b.date > a.date ? 1 : -1));
   $("main").innerHTML = `<div class="summary">${V.length} talks in the playlist, newest first</div><div class="list">` + vs.map(v =>
-    `<div class="item"><span class="num">#${v.num}</span>${v.has ? `<a data-open="${V.indexOf(v)}">${esc(v.title)}</a>` : `<span class="missing" style="flex:1">${esc(v.title)} (no transcript yet)</span>`}<span class="meta">${prettyDate(v.date)} · ${Math.round(v.dur / 60)} min</span></div>`).join("") + `</div>`;
+    `<div class="item"><span class="num">#${v.num}</span>${v.has ? `<a href="#" data-open="${V.indexOf(v)}">${esc(v.title)}</a>` : `<span class="missing" style="flex:1">${esc(v.title)} (${v.title === "Private video" ? "no transcript" : "no transcript yet"})</span>`}<span class="meta">${prettyDate(v.date)} · ${Math.round(v.dur / 60)} min</span></div>`).join("") + `</div>`;
 }
 
 function downloadCSV() {
@@ -390,9 +398,12 @@ $("copy").onclick = async () => {
 $("tab-search").onclick = () => { setTab("search"); search(); };
 $("tab-browse").onclick = showBrowse;
 $("tab-help").onclick = showHelp;
+$("main").addEventListener("keydown", e => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches(".chip[data-add]")) { e.preventDefault(); e.target.click(); }
+});
 $("main").addEventListener("click", e => {
   const o = e.target.closest("[data-open]");
-  if (o) { openVideo(+o.dataset.open, o.dataset.at); return; }
+  if (o) { e.preventDefault(); openVideo(+o.dataset.open, o.dataset.at); return; }
   const x = e.target.closest("[data-expand]");
   if (x) { document.querySelectorAll(`[data-g="${x.dataset.expand}"]`).forEach(el => el.hidden = false); x.remove(); return; }
   const c = e.target.closest("[data-add]");
