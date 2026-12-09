@@ -47,12 +47,13 @@
 **The list:**
 - every file under `reports/` and `briefs/`;
 - `FAMILIES.md`, `SUMMARY.md`, `REPORTS.md`, `README.md`, `HOW_THIS_WAS_MADE.md`, `AUDIT_GUIDE.md`, `PREDICTIONS.md`, `RESEARCH_QUEUE.md` and this file;
-- `docs/index.html` and `docs/explorer.html`.
+- `docs/index.html`, `docs/explorer.html` and `docs/osteobites.html` (added December 9, 2026).
 - The one-page PDF of the teen-access brief (`docs/briefs/For-John-brief-trial-access-for-teenagers.pdf`) is re-exported and compared with the brief's Markdown whenever the brief changes; the gate does not check it.
 
 **How the website is made from them:**
 - Most pages under `docs/` are built from the Markdown files by `tools/build_site.py`.
-- `docs/index.html` and `docs/explorer.html` are maintained by hand.
+- `docs/index.html`, `docs/explorer.html` and `docs/osteobites.html` are maintained by hand.
+- The OsteoBites search data, `docs/data/osteobites.json`, is built by `tools/osteobites_build.py` from the transcript folder kept off the repository, with the spelling fixes in `data/osteobites_corrections.tsv`.
 - The explorer's data, `docs/data/explorer.json`, is built by `tools/build_explorer_data.py`. It was built on November 22, 2026, with its survival field names corrected by hand on November 28; the page says it covers what the project had gathered by November 22.
 
 ## Running the gate

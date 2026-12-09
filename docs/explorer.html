@@ -216,7 +216,7 @@ h2 { font-family: var(--serif); font-weight: 300; }
 <footer class="site">
  <div class="wrap">
   <p>For John (2026). Open research on osteosarcoma. <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
-  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+  <p>Reports and data: CC BY 4.0, except the <a href="osteobites.html#about">OsteoBites transcripts</a>. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
  </div>
 </footer>
 </div>
@@ -543,6 +543,9 @@ function openDetail(g) {
   links.push(["PubMed: " + term + " and osteosarcoma", "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(term + " AND osteosarcoma")]);
   links.push(["ClinicalTrials.gov: osteosarcoma studies mentioning " + term, "https://clinicaltrials.gov/search?cond=Osteosarcoma&term=" + encodeURIComponent(term)]);
   if (r && r.best_drug) links.push(["ClinicalTrials.gov: osteosarcoma studies of " + r.best_drug, "https://clinicaltrials.gov/search?cond=Osteosarcoma&intr=" + encodeURIComponent(r.best_drug)]);
+  // OsteoBites talk search on this site: a text search of machine-made captions, not a finding
+  links.push(["OsteoBites talks: search the transcripts for " + term, "osteobites.html#q=" + encodeURIComponent(term)]);
+  if (r && r.best_drug) links.push(["OsteoBites talks: search the transcripts for " + r.best_drug, "osteobites.html#q=" + encodeURIComponent(r.best_drug)]);
   body.appendChild(linkList(links));
 
   const det = el("details");
