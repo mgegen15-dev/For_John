@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="For John">
 <meta property="og:title" content="OsteoBites talk search · For John">
-<meta property="og:description" content="Search what researchers and clinicians said in the OsteoBites webinars, with links to each moment in the video.">
+<meta property="og:description" content="Search what researchers, clinicians, patients and families said in the OsteoBites webinars, with links to each moment in the video.">
 <meta property="og:url" content="https://mgegen15-dev.github.io/For_John/osteobites.html">
 <meta property="og:image" content="https://mgegen15-dev.github.io/For_John/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,8 +38,8 @@ button { cursor: pointer; }
 input[type=number] { width: 84px; }
 .row label { font-size: 14px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
 .tabs { display: flex; gap: 18px; margin-top: 10px; font-size: 15px; }
-.tabs a { color: var(--muted); text-decoration: none; cursor: pointer; padding-bottom: 3px; }
-.tabs a.on { color: var(--ink); border-bottom: 2px solid var(--accent); }
+.tabs button { font: inherit; font-size: 15px; color: var(--muted); background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; cursor: pointer; padding: 0 0 3px; min-height: 0; }
+.tabs button.on { color: var(--ink); border-bottom-color: var(--accent); }
 #main { padding: 14px 0 40px; min-height: 40vh; }
 .summary { color: var(--muted); font-size: 14px; margin: 2px 0 12px; }
 .meta { color: var(--muted); font-size: 13px; }
@@ -93,12 +93,13 @@ section.about p, section.about li { font-size: 16px; line-height: 26px; }
 <div class="wrap">
 <header class="hero">
   <h1>OsteoBites Talk Search</h1>
-  <p class="lede">Search what researchers and clinicians said in <a href="https://www.youtube.com/playlist?list=PLqwlJn9A19-AGbA5tApz1-NzpRCUymoxU">OsteoBites</a>, the osteosarcoma webinar series of <a href="https://www.mibagents.org/">MIB Agents Osteosarcoma Alliance</a>. Each result is a passage of about 30 seconds; its time link plays that moment on YouTube.</p>
+  <p class="lede">Search what researchers, clinicians, patients and families said in <a href="https://www.youtube.com/playlist?list=PLqwlJn9A19-AGbA5tApz1-NzpRCUymoxU">OsteoBites</a>, the osteosarcoma webinar series of <a href="https://www.mibagents.org/">MIB Agents Osteosarcoma Alliance</a>. Each result is a passage of about 30 seconds; its time link plays that moment on YouTube.</p>
   <p class="note"><strong>Not medical advice.</strong> Each talk gives its speakers' views at the time, and some are years old. The text comes from machine-made captions with automatic spelling fixes, so it contains errors: check the video before quoting anything.</p>
 </header>
 </div>
 <div class="controls">
   <div class="wrap">
+    
     <div class="row">
       <input id="q" type="search" aria-label="Search the talks" placeholder='e.g.  lung metastasis   or   "B7-H3" CAR   or   regorafenib|cabozantinib' autocomplete="off">
       <label><input type="checkbox" id="whole"> whole words</label>
@@ -112,7 +113,7 @@ section.about p, section.about li { font-size: 16px; line-height: 26px; }
       <button id="csv" type="button" title="Download every matching passage as a spreadsheet">Download CSV</button>
       <button id="copy" type="button" title="Copy every matching passage, ready to paste into a spreadsheet">Copy results</button>
     </div>
-    <div class="tabs"><a id="tab-search" class="on">Search</a><a id="tab-browse">All talks</a><a id="tab-help">How to search</a></div>
+    <div class="tabs" role="tablist"><button type="button" id="tab-search" class="on">Search</button><button type="button" id="tab-browse">All talks</button><button type="button" id="tab-help">How to search</button></div>
     <p class="meta" id="stats" style="margin:6px 0 0"></p>
   </div>
 </div>
@@ -121,7 +122,7 @@ section.about p, section.about li { font-size: 16px; line-height: 26px; }
 <section class="about" id="about">
   <h2>About These Transcripts</h2>
   <p><strong>Whose they are.</strong> OsteoBites is made by <a href="https://www.mibagents.org/">MIB Agents Osteosarcoma Alliance</a>. The talks, and what is said in them, belong to MIB Agents and the speakers. Please watch and cite the original videos on the <a href="https://www.youtube.com/playlist?list=PLqwlJn9A19-AGbA5tApz1-NzpRCUymoxU">OsteoBites playlist</a>. The transcripts are <strong>not</strong> covered by this site's CC BY 4.0 licence.</p>
-  <p><strong>How they were made.</strong> The text is YouTube's captions for each talk, almost all of them generated automatically. Words that are often misheard, such as drug and gene names, were then corrected automatically from a list of 391 fixes (<a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteobites_corrections.tsv">the list</a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/osteobites_build.py">the script</a>). Corrected words have a dotted underline; tap or point at one to see what the caption said. Many errors remain.</p>
+  <p><strong>How they were made.</strong> The text is YouTube's captions for each talk, almost all of them generated automatically. Words that are often misheard, such as drug and gene names, were then corrected automatically from a list of 380 fixes (<a href="https://github.com/mgegen15-dev/For_John/blob/main/data/osteobites_corrections.tsv">the list</a>, <a href="https://github.com/mgegen15-dev/For_John/blob/main/tools/osteobites_build.py">the script</a>). Corrected words have a dotted underline; tap or point at one to see what the caption said. Many errors remain.</p>
   <p><strong>What is missing.</strong> Talks without captions are not included: they are listed, greyed out, under <em>All talks</em>. New talks are added in batches, so the newest may not be here yet.</p>
   <p><strong>Privacy.</strong> Searching happens in your browser; what you type is not sent anywhere. No videos are embedded on this page. To ask for a passage to be removed, <a href="https://github.com/mgegen15-dev/For_John/issues">open an issue on GitHub</a>.</p>
 </section>
@@ -152,6 +153,10 @@ document.getElementById("stats").textContent =
   `${V.filter(v => v.has).length} talks · ${(totalWords / 1e6).toFixed(1)}M words · machine-made captions`;
 const initial = decodeURIComponent((location.hash.match(/q=([^&]*)/) || [])[1] || "");
 if (initial) { $("q").value = initial; search(); } else showHelp();
+window.addEventListener("hashchange", () => {
+  const q = decodeURIComponent((location.hash.match(/q=([^&]*)/) || [])[1] || "");
+  if (q !== $("q").value.trim()) { $("q").value = q; setTab("search"); search(); }
+});
 }
 
 const $ = id => document.getElementById(id);
@@ -215,10 +220,12 @@ function search() {
   render(groups, terms);
 }
 
+// one pass over the plain text, so a later term can never match inside an earlier highlight or an escape
 function hlPlain(text) {
-  let out = esc(text);
-  for (const t of lastTerms) out = out.replace(new RegExp(t.g.source.replace(/&/g, "&amp;"), "gi"), m => `<mark>${m}</mark>`);
-  return out.replace(/&gt;&gt;/g, '<span class="meta">¶</span>');
+  const pat = lastTerms.map(t => t.g.source).join("|");
+  const parts = pat ? text.split(new RegExp(`(${pat})`, "gi")) : [text];
+  return parts.map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join("")
+    .replace(/&gt;&gt;/g, '<span class="meta">¶</span>');
 }
 // highlight matches; underline words that were corrected automatically, with the caption's own words on hover
 function hl(raw) {
@@ -241,7 +248,7 @@ function render(groups, terms) {
     h += `<div class="video"><div class="vhead"><a class="vtitle" data-open="${V.indexOf(v)}">${esc(v.title)}</a>
       <span class="meta">#${v.num} · ${prettyDate(v.date)} · ${ps.length} match${ps.length === 1 ? "" : "es"}</span></div>${old(v)}`;
     ps.forEach((p, k) => {
-      h += `<div class="hit"${k >= 3 ? ` data-g="${gi}" hidden` : ""}><a class="ts" href="${link(v, p.t)}" target="_blank" rel="noopener" title="Play on YouTube from here">▶ ${fmt(p.t)}</a>
+      h += `<div class="hit"${k >= 3 ? ` data-g="${gi}" hidden` : ""}><a class="ts" href='${link(v, p.t)}' target="_blank" rel="noopener" title="Play on YouTube from here">▶ ${fmt(p.t)}</a>
         <div class="txt">${hl(p.raw)} <a class="more" data-open="${V.indexOf(v)}" data-at="${p.i}">context</a></div></div>`;
     });
     if (ps.length > 3) h += `<button class="more" data-expand="${gi}">Show all ${ps.length} matches</button>`;
@@ -281,6 +288,9 @@ function suggest(terms) {
     if (t.neg || t.phrase) return;
     const a = t.alts[0];
     if (a.length < 4 || /\s/.test(a)) return;
+    // only for rare words: a common word like "lung" is spelled right and its neighbours are other real words
+    const own = words.find(([w]) => w === a);
+    if (own && own[1] >= 30) return;
     const max = a.length >= 8 ? 3 : 2;
     const found = [];
     for (const [w, c] of words) {
@@ -310,9 +320,10 @@ function openVideo(vi, at) {
   $("mtitle").textContent = v.title; $("mtitle").href = `https://www.youtube.com/watch?v=${v.id}`;
   $("mmeta").textContent = `#${v.num} · ${prettyDate(v.date)} · ${Math.round(v.dur / 60)} min`;
   $("mbody").innerHTML = v.passages.length ? v.passages.map(p =>
-    `<div class="p${p.i == at ? " target" : ""}" id="p${p.i}"><a class="ts" href="${link(v, p.t)}" target="_blank" rel="noopener">▶ ${fmt(p.t)}</a><div class="txt">${hl(p.raw)}</div></div>`).join("")
+    `<div class="p${p.i == at ? " target" : ""}" id="p${p.i}"><a class="ts" href='${link(v, p.t)}' target="_blank" rel="noopener">▶ ${fmt(p.t)}</a><div class="txt">${hl(p.raw)}</div></div>`).join("")
     : '<p class="missing">No transcript for this talk yet.</p>';
   $("modal").style.display = "block";
+  $("mclose").focus();
   const el = at != null && document.getElementById("p" + at);
   if (el) el.scrollIntoView({block: "center"}); else $("mbody").scrollTop = 0;
 }
@@ -387,7 +398,6 @@ $("main").addEventListener("click", e => {
   const c = e.target.closest("[data-add]");
   if (c) addAlt(+c.dataset.term, c.dataset.add);
 });
-// downloads are blocked when the page runs inside claude.ai, so offer Copy there
 if (EMBEDDED) init(EMBEDDED);
 else {
   $("main").innerHTML = '<p class="summary">Loading transcripts…</p>';

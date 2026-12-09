@@ -2,7 +2,8 @@
 # One per line: wrong<TAB>right. Whole words, case-insensitive.
 # Lines starting with re: are regular expressions for multi-word fixes, applied after the word fixes.
 # Built 2026-12-09 from an osteosarcoma glossary (For John drug lists and trials, talk titles, clinical terms), each pair reviewed by hand.
-# The original caption text is kept in osteobites.db (passages.original_text).
+# The original caption text is kept in osteobites.db (passages.original_text) and, on the search page, in {{fixed|caption said}} marks.
+# Removed after the independent check of December 9, 2026: words that are real English words or whose fix was doubtful in context.
 pallative	palliative
 palative	palliative
 pulative	palliative
@@ -23,7 +24,6 @@ autologus	autologous
 autogus	autologous
 autologness	autologous
 biioarker	biomarker
-biomarket	biomarker
 cabosentinib	cabozantinib
 cavazantinib	cabozantinib
 capazantinib	cabozantinib
@@ -45,7 +45,6 @@ soralisertib	ceralasertib
 seralisertib	ceralasertib
 cheoresistant	chemoresistant
 chemobesistance	chemoresistance
-chemother	chemotherapy
 chemothera	chemotherapy
 condroastic	chondroblastic
 contrablastic	chondroblastic
@@ -63,7 +62,6 @@ sysplatin	cisplatin
 cysplatin	cisplatin
 cisplatine	cisplatin
 cisplatininduced	cisplatin-induced
-colonal	clonal
 cominatorial	combinatorial
 cardero	Cordero
 cordera	Cordero
@@ -83,7 +81,6 @@ cyclophosphamid	cyclophosphamide
 cyclophostomide	cyclophosphamide
 cyclophosamide	cyclophosphamide
 cytoine	cytokine
-cytopine	cytokine
 cytoines	cytokines
 dexamethazone	dexamethasone
 dinutexymab	dinutuximab
@@ -139,7 +136,6 @@ uwing	Ewing
 eoing	Ewing
 eaing	Ewing
 euwing	Ewing
-fibroplastic	fibroblastic
 flesnner	Flesner
 flesna	Flesner
 lesner	Flesner
@@ -171,7 +167,6 @@ imotherapies	immunotherapies
 imunotherapy	immunotherapy
 amunotherapy	immunotherapy
 imotherapy	immunotherapy
-interferent	interferon
 interpreon	interferon
 interlucan	interleukin
 epilimumab	ipilimumab
@@ -199,7 +194,6 @@ lymphosytes	lymphocytes
 lympocytes	lymphocytes
 macrofase	macrophage
 macroofase	macrophage
-macrophase	macrophage
 macrofage	macrophage
 macroofage	macrophage
 macrofasages	macrophages
@@ -217,7 +211,6 @@ metastasiz	metastasize
 matastasis	metastasis
 metastisis	metastasis
 metastic	metastatic
-metastatis	metastatic
 methtoresate	methotrexate
 methtrixate	methotrexate
 methtraate	methotrexate
@@ -227,7 +220,6 @@ metatraxate	methotrexate
 methtotraate	methotrexate
 methyltraxate	methotrexate
 myfamoratide	mifamurtide
-mistletoin	mistletoe
 moffet	Moffitt
 muscularkeeletal	musculoskeletal
 mickdriven	MYC-driven
@@ -245,7 +237,6 @@ elaporib	olaparib
 olarparib	olaparib
 olaperib	olaparib
 laparib	olaparib
-oleclimab	oleclumab
 encologist	oncologist
 orotopic	orthotopic
 orthotomic	orthotopic
@@ -304,7 +295,6 @@ osteiocaromas	osteosarcomas
 osteioaromas	osteosarcomas
 osteioarcomas	osteosarcomas
 osteodastomas	osteosarcomas
-autotoxicity	ototoxicity
 palinosotron	palonosetron
 pizopanib	pazopanib
 pizoponib	pazopanib
@@ -343,7 +333,6 @@ saroma	sarcoma
 sacoma	sarcoma
 sarcom	sarcoma
 suroma	sarcoma
-siroma	sarcoma
 cacoma	sarcoma
 sarakoma	sarcoma
 sakoma	sarcoma

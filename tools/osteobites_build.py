@@ -1,7 +1,7 @@
 # Copy of the OsteoBites transcript database builder (kept beside the transcript folder on the owner's computer as
 # "Osteobites Database/build_db.py"). It is here so the method is public; the transcript folder itself (YouTube
 # captions in .vtt form plus index.json) is not committed. To rebuild the site's data:
-#   put this script, search_template.html and corrections.tsv (= data/osteobites_corrections.tsv) in a folder next to
+#   put this script and corrections.tsv (= data/osteobites_corrections.tsv) in a folder next to
 #   "Osteobites Transcripts", run it, and copy web/data.json to docs/data/osteobites.json.
 """
 Build the searchable Osteobites transcript database.
@@ -182,6 +182,8 @@ def load_videos():
                 txt = next(SRC.glob(f"{num:03d} - *.txt"), None)
                 e["title"] = txt.read_text(encoding="utf-8", errors="replace").splitlines()[0] if txt else f"Video {num}"
                 e["caption_source"] = "captions (added later)"
+        if not e.get("title") and "Private video" in str(e.get("caption_source", "")):
+            e["title"] = "Private video"
         e["playlist_number"] = num
         e["vtt"] = vtt
         videos.append(e)
@@ -254,12 +256,14 @@ def build():
             + ',\n"videos":[\n' + ",\n".join(map(dump, page_videos)) + '\n],\n"passages":[\n'
             + ",\n".join(map(dump, page_passages)) + "\n]}\n")
     data = data.replace("</", "<\\/")
-    page = TEMPLATE.read_text(encoding="utf-8").replace("/*__DATA__*/null", data)
-    HTML_PATH.write_text(page, encoding="utf-8")
+    if TEMPLATE.exists():   # the stand-alone search page (not needed to build the data)
+        page = TEMPLATE.read_text(encoding="utf-8").replace("/*__DATA__*/null", data)
+        HTML_PATH.write_text(page, encoding="utf-8")
     # web version for hosting online: page + separate data file
     web = HERE / "web"
     web.mkdir(exist_ok=True)
-    (web / "index.html").write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
+    if TEMPLATE.exists():
+        (web / "index.html").write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
     (web / "data.json").write_text(data.replace("<\\/", "</"), encoding="utf-8")
 
     have = sum(1 for v in page_videos if v[5])

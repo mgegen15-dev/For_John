@@ -283,7 +283,7 @@ def write_corrections():
             continue
         text = open(os.path.join(ROOT, src), encoding="utf-8").read()
         title = re.match(r"#\s+(.+?)\n", text) if src.endswith(".md") else None
-        title = title.group(1).strip() if title else {"docs/index.html": "Home page", "docs/explorer.html": "Evidence Explorer"}.get(src, src)
+        title = title.group(1).strip() if title else {"docs/index.html": "Home page", "docs/explorer.html": "Evidence Explorer", "docs/osteobites.html": "OsteoBites Talk Search"}.get(src, src)
         m = re.search(r"(?m)^## Change log\s*$", text) if src.endswith(".md") else None
         if m:
             e = entries(text[m.end():])
