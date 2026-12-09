@@ -72,6 +72,7 @@
 
 | Date | Record |
 |---|---|
+| December 9, 2026 | [Audit X: OsteoBites talk search](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_X_osteobites_search_2026-12-09.md) |
 | December 9, 2026 | [Audit W: usability fixes from the TheySaid test](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_W_usability_fixes_2026-12-09.md) |
 | December 8, 2026 | [Audit V: engine cycles 25 and 26 and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md) |
 | December 8, 2026 | [Audit U: the AI models are named in public text, and the different-model rule is dropped, December 8, 2026](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_U_model_names_2026-12-08.md) |
