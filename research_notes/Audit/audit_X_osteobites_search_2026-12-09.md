@@ -58,6 +58,16 @@ Models are as reported by each session's environment; the separate sessions were
 
 All findings above confirmed fixed; numbers and claims on the page confirmed (206 talks, 203 with text, 19,990 passages, 1.8M words, 380 fixes, "about 30 seconds" with a median gap of 33 s). New low-severity issues, fixed after the re-check (none changes a number or claim, so not re-checked under rule 4): keyboard access to talk titles, "context" links and suggestion chips; a malformed `#q=` hash stopped the page loading; invalid `role="tablist"`; focus not returned on closing the transcript; suggestions listing very common words. Known and left: a highlight is not drawn when a phrase runs across the edge of a corrected word.
 
+## Update: two Spanish talks added (December 9)
+
+Talks #42 and #84, both in Spanish, were transcribed from their Spanish auto-captions and added to `docs/data/osteobites.json`: now 205 of 206 talks with text, 20,187 passages, 2,377 with spelling fixes, 1.8M words (the corrections list is unchanged at 380). `docs/osteobites.html` gained one sentence saying two talks are in Spanish. Work: Claude Opus 5.5 [claude-opus-5-5] (main session). **Independent check: Claude Opus 5.5 [claude-opus-5-5]** (one separate session, written brief, none of the author's context). It was first started on Claude Fable 5.2, which the service refused (usage limit until December 11, 2026), so it ran on the session's model.
+
+The check recounted every number from the data, confirmed both talks are Spanish, belong to the right talk and have sound timings, that all 19,990 earlier passages are unchanged, and that the 8 spelling fixes in the Spanish talks are right. Findings, all low:
+
+1. Whole-word and short-word searches failed for words with accented letters (sí, qué, así), and the "similar spellings" list split accented words. **Fixed**: word boundaries and the word list now use Unicode letters; checked in a browser (sí, qué, así now found; English searches unchanged; no console errors). This fix changes no number or claim on the page, so it was not re-checked under rule 4.
+2. The plan's paragraph still gave the draft counts without saying so. **Fixed**.
+3. The changed files need a new stamp. **Done**.
+
 ## Open for the owner before publishing
 
 1. Written permission from MIB Agents to republish full transcripts.

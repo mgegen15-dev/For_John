@@ -3,7 +3,7 @@
 *Drafted December 9, 2026 by the working session (Claude Opus 5.5). Owner's request: put the searchable OsteoBites transcript database online, on a real home (GitHub Pages), credit MIB Agents, and merge it with For John so findings can be compared.*
 
 ## What OsteoBites is
-OsteoBites is the osteosarcoma research webinar series of MIB Agents Osteosarcoma Alliance (206 videos on its YouTube playlist, 2020-2026, mostly hour-long talks by researchers and clinicians). Transcripts were taken from YouTube captions (203 of 206 talks; 200 auto-generated, 3 human-made) on the owner's PC. Two Spanish-language talks and one private video have none yet.
+OsteoBites is the osteosarcoma research webinar series of MIB Agents Osteosarcoma Alliance (206 videos on its YouTube playlist, 2020-2026, mostly hour-long talks by researchers and clinicians). Transcripts were taken from YouTube captions on the owner's PC: at drafting, 203 of 206 talks (200 auto-generated, 3 human-made), with two Spanish-language talks and one private video missing. *(Update, December 9: the two Spanish talks were added from their Spanish auto-captions, so 205 of 206 talks and 20,187 passages; only the private video remains. Counts below are from the draft.)*
 
 ## What is added
 1. `docs/osteobites.html` (hand-maintained page, styled with `site.css`): a search over ~20,000 passages of about 30 seconds. Results grouped by talk, each with a link that plays that moment on YouTube; exact phrases, exclusions, either-or spellings, year filter, full transcript view, copy results. "Similar spellings" suggestions because captions misspell drug and gene names.
