@@ -310,7 +310,7 @@ def write_corrections():
     out += ["", "## Pages corrected in place (no change log), most recently changed first", "",
             "| Page | Last changed | History |", "|---|---|---|"]
     for d, t, src in inplace:
-        link = "index.html" if src == "docs/index.html" else ("explorer.html" if src == "docs/explorer.html" else quote(src))
+        link = src[len("docs/"):] if src in ("docs/index.html", "docs/explorer.html", "docs/osteobites.html") else quote(src)
         out.append(f"| [{t}]({link}) | {iso_to_text(d) if d else ''} | [git history]({cs.REPO}commits/main/{quote(src)}) |")
     out += ["", "## Audit records, newest first", "", "| Date | Record |", "|---|---|"]
     for d, t, rel in audits:

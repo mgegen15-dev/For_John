@@ -56,7 +56,7 @@
 
 | Page | Last changed | History |
 |---|---|---|
-| [docs/osteobites.html](docs/osteobites.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/osteobites.html) |
+| [OsteoBites Talk Search](osteobites.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/osteobites.html) |
 | [How work is checked before it is published](PROCESS.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
 | [Home page](index.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John](README.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
