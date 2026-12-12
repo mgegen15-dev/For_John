@@ -17,7 +17,7 @@ Sources it is built from: `RESEARCH_QUEUE.md` (question 39, and 14 and 15); the 
 - **Supported but underpowered.** Each main test rests on only nine lines with the gene change; fewer than ten is "underpowered" by the project's own rule, whatever the result. The report states its own detection-rate simulation: at nine lines the test would *more often than not have missed even a textbook pair*, so a large observed effect is partly the luck that lets any effect pass. Both estimates **overstate the true effect** (a true effect of −0.5 would be reported as about −0.9 on average).
 - **Specificity not shown.** It was not shown that the effect runs through PDGFR or KIT. Against fruquintinib (a VEGF-receptor–annotated inhibitor), the contrast was −0.63 (−1.40 to +0.14) — the interval includes zero. The nine lines also leaned towards sensitivity to compounds in general (the 2,000 random six-compound sets leaned the same way, median d −0.33).
 - **A second laboratory did not see it.** In GDSC (largely the same cell lines, partly different compounds of the same class) the effect was −0.31 (−0.92 to +0.30) — not there.
-- **The osteosarcoma lines themselves were not tested directly.** Of the four named lines, only MG-63 is in the PRISM drug screen and only HuO9 is in GDSC; neither OS252 nor OS384 is in any screen. MG-63, the one osteosarcoma line with the change in the drug verdict panel, was deliberately left out of the cycle-26 verdict and reported beside it, because its sensitivity to the osteosarcoma-trial pills was already public.
+- **The osteosarcoma lines themselves were not tested directly.** Of the four named lines, only MG-63 is in the PRISM drug screen; MG-63 and HuO9 are in GDSC; neither OS252 nor OS384 is in any screen. MG-63, the one osteosarcoma line with the change in the drug verdict panel, was deliberately left out of the cycle-26 verdict and reported beside it, because its sensitivity to the osteosarcoma-trial pills was already public.
 - **No patients.** These are cells in a dish; no patient was studied. The blood-vessel part of lead 2 (KDR/VEGFA) is untested and cannot be tested in a dish — a dish has no blood vessels, and in the osteosarcoma lines KDR RNA is below 1 in 24 of the 25 lines with RNA data.
 - **The genetic (RNAi) arm was not blind at project level** (cycle 8 had already looked at a related pair in the same data), and **only 2 of the 9 exposed lines reached the usual "need the gene" level** (a PDGFRA score of −0.5 or lower); one of those two is NCI-H1703, a line already known from published work to respond to PDGFR-blocking drugs.
 - **A neighbour-gene control (GSX2, mostly silent) was also "detected"** in the genetic test, which means part of that signal may come from the amplified region or the reagents rather than from the cells needing the PDGFRA protein.
@@ -52,17 +52,17 @@ Notes for the lab: MG-63's qualifying gene is PDGFRA only (KIT not amplified). H
 
 | Line | DepMap ID | PDGFRA cn / RNA | KIT cn / RNA | Public bank? (to confirm) |
 |---|---|---|---|---|
-| Hs 860.T | ACH-001712 | 1.00 / 7.50 | 1.00 / 4.26 | Academic-lab source per DepMap (RRID CVCL_0957; name omitted); not in a public bank — **to confirm**. High KIT RNA — flag for any KIT/imatinib arm. |
-| C396 | ACH-001817 | 1.00 / 6.77 | 1.00 / 0.63 | Academic-lab source per DepMap (CVCL_A1UX; name omitted); not public — **to confirm**. |
+| G-292 (clone A141B1) | ACH-000082 | 1.11 / 6.03 | 1.11 / 0.43 | ATCC CRL-1423 (CVCL_2909). Standard, widely available; its PDGFRA RNA (6.03) is high, so it is a Tier-A (RNA-matched) comparator despite being near-diploid. |
+| Hs 860.T | ACH-001712 | 1.00 / 7.50 | 1.00 / 4.26 | DepMap obtained it from an academic lab (RRID CVCL_0957; name omitted); ATCC may list it (CRL-7519, **to confirm**). High KIT RNA — flag for any KIT/imatinib arm. |
+| C396 | ACH-001818 | 1.00 / 6.77 | 1.00 / 0.63 | Academic-lab source per DepMap (CVCL_A1UX; name omitted); not in a public bank (per DepMap; unverified) — **to confirm**. |
 | HS-Os-1 | ACH-002069 | 1.14 / 5.95 | 1.14 / 0.16 | RIKEN (RRID CVCL_8716); RCB number and availability **to confirm**. |
-| OSA 1777 | ACH-001275 | 1.09 / 5.85 | 1.09 / 0.42 | Academic-lab source per DepMap (CVCL_ZV94; name omitted); not public — **to confirm**. In RNAi. |
+| OSA 1777 | ACH-001275 | 1.09 / 5.85 | 1.09 / 0.42 | Academic-lab source per DepMap (CVCL_ZV94; name omitted); not in a public bank (per DepMap; unverified) — **to confirm**. In RNAi. |
 | CAL-72 | ACH-001715 | 1.48 / 5.02 | 1.48 / 1.23 | **DSMZ ACC 439** (RRID CVCL_1113). In GDSC. |
 
 *Tier B — standard, widely available ATCC lines with lower PDGFRA RNA (2.0–3.9). All are near-diploid for PDGFRA but NOT at copy number ≈ 1 (note the real values below); keep them as a second comparator tier, not the primary contrast.*
 
 | Line | DepMap ID | PDGFRA cn / RNA | KIT cn / RNA | Public bank? (to confirm) |
 |---|---|---|---|---|
-| G-292 (clone A141B1) | ACH-000082 | 1.11 / 6.03 | 1.11 / 0.43 | ATCC CRL-1423 (CVCL_2909). (RNA is high, so this one doubles as a Tier-A comparator.) |
 | SJSA-1 | ACH-000748 | 1.01 / 3.94 | 1.01 / 0.01 | ATCC CRL-2098 (CVCL_1697). |
 | 143B | ACH-001001 | 1.25 / 3.23 | 1.25 / 1.52 | ATCC CRL-8303 (CVCL_2270). (Also the MTAP add-on line, §3.) |
 | Saos-2 | ACH-000410 | 1.36 / 2.75 | 1.36 / **6.09** | ATCC HTB-85 (CVCL_0548). **Highest KIT RNA of any line here — flag or drop for any KIT/imatinib arm.** |
@@ -71,20 +71,20 @@ Notes for the lab: MG-63's qualifying gene is PDGFRA only (KIT not amplified). H
 
 Draft recommendation: weight the comparison group towards **Tier A** (RNA-matched) so expression is controlled, with a couple of Tier-B lines for breadth. Given the power limits in §2g, use as many comparators as the lab can run (six or more), not four.
 
-**Positive-control line (assay validation).** Include **NCI-H1703** (lung; PDGFRA-amplified; ATCC **CRL-5889**, RRID CVCL_1490 — catalogue to confirm), a line reported in the literature to respond to PDGFR-blocking drugs. Without a line known to depend on PDGFRA, a null result cannot be told apart from an assay that simply cannot detect PDGFRA dependence (cycle 26 had no such line in its drug batch). **Caveat:** NCI-H1703 was one of cycle 26's nine lines, so the experiment is *not blind* for it; use it to validate the assay, not as evidence for the hypothesis.
+**Positive-control line (assay validation).** Include **NCI-H1703** (lung; PDGFRA-amplified; ATCC **CRL-5889**, RRID CVCL_1490 — catalogue to confirm), a line reported in the literature to respond to PDGFR-blocking drugs. Without a line known to depend on PDGFRA, a null result cannot be told apart from an assay that simply cannot detect PDGFRA dependence — cycle 26 had no line known to respond *outside* the group it was testing, so it could not validate its assay this way. **Caveat:** NCI-H1703 was one of cycle 26's nine verdict lines, so the experiment is *not blind* for it; use it to validate the assay, not as evidence for the hypothesis.
 
 **Provenance / identity, to settle before any dosing (flagged uncertainties):**
 - Authenticate every received vial by STR profiling against the published RRID. (Osteosarcoma lines are a known source of mix-ups.)
 - OS252, OS384 and several Tier-A comparators (Hs 860.T, C396, OSA 1777) are academic-lab lines per DepMap's source field, not catalogue lines; their acquisition, provenance and MTA terms are **unverified and to confirm**, and may pace the whole experiment. HS-Os-1 and NOS-1 are RIKEN lines; HuO9 is JCRB — import and MTA **to confirm**.
-- If the academic-lab test lines (OS252, OS384) cannot be obtained, the experiment can still run on **MG-63 + HuO9** versus comparators — but with only two test lines it **cannot reach a "supported" verdict** (see §2g) and would be descriptive only. Flag this to the owner as a real possibility.
+- If the academic-lab test lines (OS252, OS384) cannot be obtained, the experiment can still run on **MG-63 + HuO9** versus comparators — but by the pre-specified rule (§2g) a two-test-line design is **reported as descriptive only**, because the leave-one-out check would leave a single test line and the test group has essentially no between-line variance to estimate. Flag this to the owner as a real possibility.
 
 ### 2b. Compounds
 
-Research-grade PDGFR/KIT inhibitors, chosen so the design can separate "blocks PDGFR" from "general sensitivity / off-target killing". All are **laboratory compounds for this experiment**; this is not a statement that any of them treats osteosarcoma, and imatinib specifically was tried in osteosarcoma trials and did not work. All three PDGFR tool compounds below also inhibit **PDGFRB** (see the PDGFRB column in §2a's reasoning: PDGFRB is not amplified in these lines, so a PDGFRB-driven effect is a possible confounder to keep in mind).
+Research-grade PDGFR/KIT inhibitors, chosen so the design can separate "blocks PDGFR" from "general sensitivity / off-target killing". All are **laboratory compounds for this experiment**; this is not a statement that any of them treats osteosarcoma, and imatinib specifically was tried in osteosarcoma trials and did not work. All three PDGFR tool compounds below (CP-673451, crenolanib, imatinib) also inhibit **PDGFRB**. PDGFRB copy number and expression are **not in the project table and must be measured per line** (added to §2f item 1); PDGFRB is a confounder for these three compounds, so a response cannot be attributed to PDGFRA without the knockdown/rescue arm.
 
 - **Primary on-target tool (name one): CP-673451** — a preclinical PDGFRα/β-selective inhibitor; one of cycle 26's set-S compounds. The primary analysis (§2g) is specified on this one compound. *Caveat: it was among the noisiest compounds of its PRISM batch, so pilot its signal window carefully.*
 - **A second selective PDGFR compound (confirmatory): crenolanib** (PDGFR/FLT3), to guard against one compound's idiosyncrasies.
-- **A less-selective compound: imatinib** (ABL/KIT/PDGFR/PDGFRB), clinically familiar, broad, and directly comparable to cycle 26 and to the osteosarcoma-trial experience (where it failed).
+- **A less-selective compound: imatinib** (ABL/KIT/PDGFRα/β), clinically familiar, broad, and directly comparable to cycle 26 and to the osteosarcoma-trial experience (where it failed).
 - **Specificity control — a VEGFR-annotated inhibitor: fruquintinib.** *Important limit (do not overstate):* fruquintinib is **not annotated with, and is much weaker on, PDGFR and KIT** — it is not strictly "no activity", it has weak KIT activity. More importantly, its main target (VEGFR2/KDR) is barely expressed in these lines (KDR RNA below 1 in 24 of 25), so its curves may be flat regardless, and a "specificity" test against it could pass by default. Treat it as **one** comparator, not the whole specificity story.
 - **Unrelated-mechanism compounds, full dose–response (NOT just a kill well): doxorubicin, plus one or two others of unrelated mechanism** (e.g., a standard cytotoxic and/or a kinase inhibitor with no PDGFR/KIT/VEGFR activity). These measure each line's *general* drug sensitivity, so a difference specific to PDGFR compounds can be distinguished from amplified lines simply being more drug-sensitive overall. This is the specificity backbone, given fruquintinib's weakness above.
 - **Assay controls:** DMSO vehicle (normalisation) and a positive-kill agent (e.g., staurosporine) on every plate, to show the plate and readout detect killing (QC, not a specificity control).
@@ -115,26 +115,26 @@ Record lot, catalogue number, purity (expect ≥98%) and solvent for every compo
 
 These are what make the experiment interpretable, and are the part cycle 26 could not do:
 
-1. **Confirm the gene change in the actual vials.** Measure PDGFRA (and KIT) **copy number** (FISH or qPCR/ddPCR) and **expression** (total PDGFRA by immunoblot or qPCR) in every line as grown. Amplification/expression can drift with passage.
-2. **Confirm target engagement.** In the amplified lines, show a PDGFR compound actually inhibits the receptor: **phospho-PDGFRA** (e.g., pY849/pY754) by immunoblot or ELISA, with total PDGFRA, after a short exposure (≈1–4 h) across several doses, ideally after PDGF-ligand stimulation; and downstream **pAKT / pERK**. **Match the phospho-PDGFRA IC50 to the viability IC50** — if viability falls only at doses far above where the receptor is actually blocked, the killing is off-target. This directly addresses cycle 26's gap. (Note for interpretation: in GDSC the in-pathway control lines *did* respond — e.g., BCR::ABL1 lines ranked 2nd–11th of 402 for imatinib — so these compounds can reach their targets in a dish; what cycle 26 lacked was a line known to depend on *PDGFRA* in its drug batch.)
+1. **Confirm the gene change in the actual vials.** Measure PDGFRA (and KIT) **copy number** (FISH or qPCR/ddPCR) and **expression** (total PDGFRA by immunoblot or qPCR) in every line as grown. Amplification/expression can drift with passage. **Also measure PDGFRB copy number and expression** per line — it is not in the project table and is a confounder for CP-673451, crenolanib and imatinib (§2b).
+2. **Confirm target engagement.** In the amplified lines, show a PDGFR compound actually inhibits the receptor: **phospho-PDGFRA** (e.g., pY849/pY754) by immunoblot or ELISA, with total PDGFRA, after a short exposure (≈1–4 h) across several doses, ideally after PDGF-ligand stimulation; and downstream **pAKT / pERK**. **Match the phospho-PDGFRA IC50 to the viability IC50** — if viability falls only at doses far above where the receptor is actually blocked, the killing is off-target. This directly addresses cycle 26's gap. (Note for interpretation: in GDSC the in-pathway control lines *did* respond — eight of the nine BCR::ABL1 lines ranked between 2nd and 11th of 402 for imatinib, the ninth ~178th — so these compounds can reach their targets in a dish; what cycle 26 lacked was a line known to depend on *PDGFRA* outside the group it was testing.)
 3. **Genetic arm (required to attribute any effect to PDGFRA).** Knock down PDGFRA with **≥2 independent siRNA/shRNA or CRISPRi reagents** in amplified vs non-amplified lines and read viability/growth. **Do not use cutting (nuclease) CRISPR for this**, because cycle 26 flagged an amplified-region artefact (the silent neighbour GSX2 scored as "dependent"), and cutting many copies in an amplicon causes copy-number/DNA-damage toxicity that mimics dependence. Ideally add a **rescue** with an inhibitor-resistant PDGFRA (e.g., the gatekeeper mutant T674I): if a resistant receptor restores growth under the inhibitor, the effect is on-target.
 4. **Specificity controls** (VEGFR-annotated fruquintinib, with its limits; unrelated-mechanism cytotoxics as full curves) as in §2b.
 5. **Assay-quality controls** (vehicle, positive kill, time-zero, positive-control line NCI-H1703) as above.
 
 ### 2g. Power, the statistic, and the pre-specified verdict rule (draft — finalise with the lab and an independent reviewer *before* any dosing)
 
-**Power, stated plainly.** The unit of inference is the **cell line**. With **4 test vs 4 comparator lines**, a two-group comparison's 95% interval can exclude zero only if the observed difference is about **1.7 between-line SD** or larger (≈2 SD if one line is dropped in the leave-one-out check). So the amplified-vs-not comparison alone can reach "supported" only for a very large, textbook-sized effect — exactly cycle 26's warning at nine lines, worse here at four. The **reduced MG-63 + HuO9-only design cannot reach "supported" at all.** Therefore the design must lean on **within-line evidence**: potency in the on-target range (≤1 µM), a phospho-PDGFRA IC50 matched to the viability IC50, and the genetic knockdown/rescue. Run more comparators if possible to improve the between-line arm.
+**Power, stated plainly.** The unit of inference is the **cell line**. With **4 test vs 4 comparator lines**, a two-group comparison's 95% interval can exclude zero only if the observed difference is about **1.7 between-line SD** or larger (≈2 SD if one line is dropped in the leave-one-out check). So the amplified-vs-not comparison alone can reach "supported" only for a very large, textbook-sized effect — exactly cycle 26's warning at nine lines, worse here at four. A **reduced two-test-line design (MG-63 + HuO9 only) is, by the pre-specified rule below, descriptive only** — not because 2v6 can never exclude zero (arithmetically it can, near a 2 SD difference), but because the leave-one-out condition would leave a single test line and the test group has essentially no between-line variance to estimate, so the verdict rule cannot be applied honestly. Therefore the design must lean on **within-line evidence**: potency in the on-target range (≤1 µM), a phospho-PDGFRA IC50 matched to the viability IC50, and the genetic knockdown/rescue. Run more comparators if possible to improve the between-line arm.
 
 **Primary analysis (specify exactly, in the pre-registration):**
 - **One primary compound:** CP-673451. **One primary statistic:** a line-level linear model on the ≤1 µM potency summary (e.g., log GR50 or low-dose AUC), each line contributing one value per biological-replicate set, testing the mean difference between amplified and comparator lines, with a 95% CI; biological replicates nested within line.
 - **Specificity as a pre-specified interaction contrast:** (amplified − comparator) difference for the PDGFR compound **minus** the same difference for the unrelated-mechanism compound(s) and the VEGFR-annotated control. A positive call needs the amplified-specific effect to be carried by the PDGFR compound, *not* shared with the general-sensitivity controls.
 - **Co-primary / within-line:** target engagement (phospho-PDGFRA IC50 ≤ viability IC50 in amplified lines) and the genetic arm (knockdown reduces growth more in amplified lines; rescue restores it).
 
-**Four pre-specified outcomes (matching cycle 26's rules):**
-- **Supported:** the 95% interval of the group difference (and of the specificity interaction) **excludes a stated meaningful effect** in the on-target window, target engagement is confirmed, the genetic arm agrees, and it holds under leave-one-out. Realistically reachable only with a large effect and enough comparator lines.
-- **Refuted:** the 95% interval **excludes a meaningful effect** (lies on the no-difference side of the pre-stated margin) — the effect is ruled out at the stated size.
-- **Inconclusive:** the interval **spans zero / the margin** — neither supported nor refuted. **With 4v4 lines this is the most likely honest outcome and must be labelled as such, not spun as negative.**
-- **Assay failed:** the positive-control line (NCI-H1703) is not sensitive, OR no target engagement is detectable, OR QC (Z′, signal window) fails. **No target engagement is an assay failure, not a negative result.**
+**Four pre-specified outcomes (matching cycle 26's rules; the assay-failed checks are read FIRST, as cycle 26's Step 0 is, before the group comparison is looked at):**
+- **Assay failed (read first):** the positive-control line (NCI-H1703) is not sensitive to the on-target compound, OR no target engagement is detectable (phospho-PDGFRA not reduced), OR QC (Z′, signal window) fails. If any of these fires the result is not interpretable and no verdict is given. **No target engagement is an assay failure, not a negative result.**
+- **Supported:** the group difference (amplified minus comparator) is **at least the pre-stated meaningful margin AND the whole 95% interval is on the more-sensitive side of zero**, AND the specificity interaction (PDGFR compound vs the general-sensitivity controls) favours the amplified lines, AND target engagement is confirmed, AND it holds under leave-one-out. Realistically reachable only with a large effect and enough comparator lines.
+- **Refuted:** the **whole 95% interval lies on the no-effect side of the margin** — the meaningful effect is ruled out at the stated size.
+- **Inconclusive:** anything else — explicitly including a group difference whose interval excludes zero but where the specificity interaction, the genetic arm, or the leave-one-out condition fails. **With 4v4 lines this is the most likely honest outcome and must be labelled as such, not spun as negative.**
 
 State the meaningful-effect margin, the exact statistic and the model in advance; pre-register before any data are analysed (§5).
 
@@ -144,7 +144,7 @@ State the meaningful-effect margin, the exact statistic and the model in advance
 
 Same dish-based viability platform and readout, so the extra work over the main experiment is mostly cell lines and compounds (not a claim about price — §4).
 
-- **Queue 14 — MTAP-selective PRMT5 inhibitor.** Does an MTAP-selective PRMT5 inhibitor kill MTAP-lost osteosarcoma lines more than MTAP-intact ones? **Caveat on feasibility:** there appear to be only about **two independent MTAP-lost osteosarcoma lines** — 143B and HOS — and **143B is derived from HOS (same patient)**, so they are not independent; HS-Os-1 (the queue's "HSOS1") would be a third if MTAP loss is confirmed. This is a very small arm; say so rather than promising three to four lines each side. Needs an MTAP-selective PRMT5 inhibitor and MTAP copy-number/protein confirmation per line. Follows cycle 5.
+- **Queue 14 — MTAP-selective PRMT5 inhibitor.** Does an MTAP-selective PRMT5 inhibitor kill MTAP-lost osteosarcoma lines more than MTAP-intact ones? **Caveat on feasibility (from cycle 5):** cycle 5 found **three** MTAP-lost osteosarcoma lines — **143B, HOS and HSOS1 (HS-Os-1)** — but **143B is derived from HOS (same patient)**, so there are in effect only **two independent MTAP-lost models** (143B/HOS, and HS-Os-1). This is a very small arm; say so rather than promising three to four lines each side. Needs an MTAP-selective PRMT5 inhibitor, and **MTAP loss re-confirmed in the vials** (copy number and protein) since it can drift. Follows cycle 5.
 - **Queue 15 — PKMYT1 inhibitor.** Does a PKMYT1 inhibitor kill CCNE1-amplified osteosarcoma lines (OS526, OS457, OS186, NOS1) more than low-CCNE1 ones? Needs lunresertib or a research-grade PKMYT1 inhibitor and CCNE1 copy-number confirmation. Follows cycle 6. Note OS457, OS186, OS526 provenance is **to confirm** (academic-lab OS### lines, like OS252/OS384); NOS-1 is a RIKEN line.
 
 Both are "propose only if the main experiment is already being set up" — they share equipment and protocol but each needs its own pre-registered verdict rule and its own power note. They are independent questions, not controls for question 39.
@@ -192,16 +192,23 @@ Follow the research engine's existing rules (see `PROCESS.md`, `RESEARCH_QUEUE.m
 
 ## 6. Exploratory per-line ranks (PRIVATE — for planning only; keep out of public/family text)
 
-From `data/engine/cycle26/osteosarcoma_lines.csv`, labelled "one line, exploratory" there. These are single-line readings from the public screens, not a test; the experiment is **not blind** for any line that already has a rank. Lower rank = more sensitive.
+From `data/engine/cycle26/osteosarcoma_lines.csv`, labelled "one line, exploratory" there (PRISM set-S composite and GDSC set-S composite; lower rank = more sensitive). These are single-line readings from the public screens, not a test; the experiment is **not blind** for any line that already has a rank. The table below lists **every planned line that has a rank** (all the planned lines not listed — OS252, OS384, C396, Hs 860.T, HS-Os-1, OSA 1777, NCI-H1703 within this osteosarcoma table — have no entry in it).
 
-- **MG-63:** PRISM **1 of 467** (most sensitive) but GDSC **640 of 664** (among the least). **This discordance between the two screens for the same line is a warning** — do not treat MG-63's PRISM rank as a strong prior; it is exactly the kind of single-screen result the experiment exists to test.
-- **HuO9:** GDSC **60 of 664**.
-- **G-292** (comparator, no change): PRISM **92 of 467**.
-- **HOS** (comparator, no change): PRISM **72 of 467**.
-- **NOS-1** (comparator for queue 15, no PDGFRA change): GDSC **5 of 664**.
-- OS252 and OS384 have no screen data.
+| Line (role) | PRISM (of 467) | GDSC (of 664) |
+|---|---|---|
+| MG-63 (test) | **1** | **640** |
+| HuO9 (test) | — | 60 |
+| G-292 (comparator) | 92 | 565 |
+| SJSA-1 (comparator) | 256 | 120 |
+| U-2 OS (comparator) | 305 | 553 |
+| HOS (comparator) | 72 | 651 |
+| Saos-2 (comparator) | — | 644 |
+| CAL-72 (comparator) | — | 327 |
+| NOS-1 (queue-15 comparator) | — | 5 |
 
-The point for planning: several lines on *both* sides of the contrast already have sensitive-looking single-screen ranks, which is why the pre-specified, target-engagement-anchored, within-line design of §2 matters more than any one rank.
+Two things to carry into planning:
+- **The two screens disagree sharply for the same line.** MG-63 is 1/467 in PRISM but 640/664 in GDSC; G-292 is 92 vs 565; HOS is 72 vs 651. A single-screen rank is therefore a weak prior, which is exactly why the experiment exists.
+- Ranks exist for lines on **both** sides of the contrast (some test, some comparator), so no rank should be read as pre-evidence for the hypothesis. The pre-specified, target-engagement-anchored, within-line design of §2 matters more than any one rank.
 
 ---
 
@@ -209,7 +216,7 @@ The point for planning: several lines on *both* sides of the contrast already ha
 
 1. **Funding:** what budget is available, and from where? The cost cannot be pinned without a lab's quote — is the plan to send this package out for quotes first?
 2. **Lab:** approach an academic cancer cell-biology lab, or a contract research organisation? (Capabilities in §4; researcher names stay out of public text, so any named lab stays in private correspondence.)
-3. **The academic-lab / foreign-bank lines (OS252, OS384, and several Tier-A comparators):** try to obtain them under MTA, accept the likely delay, or run a reduced design — accepting that MG-63 + HuO9 alone cannot reach "supported"?
+3. **The academic-lab / foreign-bank lines (OS252, OS384, and several Tier-A comparators):** try to obtain them under MTA, accept the likely delay, or run a reduced design — accepting that a two-test-line design (MG-63 + HuO9) is reported as descriptive only by the §2g rule?
 4. **Scope:** question 39 alone, or bundle the queue-14 (PRMT5) and queue-15 (PKMYT1) add-ons into one engagement to share setup?
 5. **KIT arm:** include a genuinely KIT-selective compound (OS252/OS384 co-express KIT), or keep the experiment PDGFR-only for a cleaner read, given that set S has no clean KIT-vs-PDGFR tool?
 6. **Who drafts and who reviews the pre-registration**, and does the independent-reviewer step happen before the lab is engaged?
