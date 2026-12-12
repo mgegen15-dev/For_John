@@ -54,7 +54,7 @@ The checks get stronger in this order: a prediction written down before looking,
 |---|---|---|---|---|
 | 20 | Rerun the tumour-suppressor scan with structural-variant calls, so that osteosarcoma lines that lost TP53 or ATRX by rearrangement are counted | Cycle 9 showed these routes are invisible to mutation and RNA calls, and they are how osteosarcoma usually breaks both genes. | Whole-genome structural-variant calls for DepMap cell lines, if a public source exists | Proposed; needs a data source |
 | 17 | Is MCL1 amplification more common in relapsed osteosarcoma than in primary tumours? | Cycle 7 saw this as an unplanned observation (15 of 130 against 6 of 211), with some evidence against it. It needs a planned test on patients not used there. | A hospital cohort with primary and relapse samples that was not part of cycle 7 | Proposed; needs an independent cohort. Checked Nov 25: every public MSK osteosarcoma cohort on cBioPortal shares its patients with the one already used, and the others have too few relapse samples |
-| 18 | Do cells without PTEN depend on FERMT2 in an independent screen? | The one replicated pair from cycle 8 with no paper behind it. | The Sanger Institute's independent CRISPR screens | Proposed; needs access to that dataset |
+| 18 | Do cells without PTEN depend on FERMT2 in an independent screen? | The one replicated pair from cycle 8 with no paper behind it. | The Sanger Institute's Project Score CRISPR screens | Pre-registered as cycle 27 (Dec 12), plan not yet run. The plan found the test is only partly independent: DepMap's CRISPR file, which cycle 8 used, already contains Sanger's Project Score screens, so the test rests on different PTEN-lost lines and Sanger's own processing, not a wholly separate screen |
 
 ## Needs a partner
 
@@ -104,3 +104,4 @@ The checks get stronger in this order: a prediction written down before looking,
 - 2026-12-08: cycle 23 (9p21 copy-number loss and chemotherapy response, two European SNP 6.0 cohorts) run as question 35: inconclusive.
 - 2026-12-08: cycle 25 (where in the tumour the RNA for LRRC15 and CD276 sits, from single-cell data) tested and reported inconclusive (question 37). Cycle 26 (PDGFRA or KIT gain and sensitivity to compounds that block them, in cancer cells in a dish) tested and reported supported, underpowered (question 38). Question 39 added from cycle 26.
 - 2026-12-12: "Newest result" line added at the top of the page. No question or result changed.
+- 2026-12-12: cycle 27 (PTEN loss and FERMT2 dependency in Sanger's Project Score CRISPR screens) pre-registered for question 18; plan committed before the analysis, not yet run. The plan records that the Sanger screens are inside DepMap's CRISPR file, so the test is only partly independent.
