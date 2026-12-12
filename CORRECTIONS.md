@@ -6,11 +6,11 @@
 
 | Page | Latest change-log entry | Dated entries |
 |---|---|---|
+| [Research Queue](RESEARCH_QUEUE.md) | December 12, 2026 | 24 |
 | [Why VEGFR2-blocking kinase-inhibitor pills work in osteosarcoma, and why they are not yet standard](reports/Why%20kinase-inhibitor%20pills%20work%20in%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Stopping lung metastasis in osteosarcoma: what is known, what has been tried, and what has been missed](reports/Stopping%20lung%20metastasis%20in%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Research brief: new targeted-drug trials mostly leave out teenagers with osteosarcoma](briefs/Brief%20-%20trial%20access%20for%20teenagers%20with%20osteosarcoma.md) | December 8, 2026 | 6 |
 | [Research brief: FAK or DKK1 blockade against lung metastasis in dogs with osteosarcoma](briefs/Brief%20-%20pet%20dog%20trial%20of%20FAK%20or%20DKK1%20blockade.md) | December 8, 2026 | 5 |
-| [Research Queue](RESEARCH_QUEUE.md) | December 8, 2026 | 23 |
 | [Osteosarcoma research landscape and gaps](reports/Osteosarcoma%20research%20landscape%20and%20gaps.md) | December 8, 2026 | 7 |
 | [Osteosarcoma clinical trials: what 40 years of registrations show](reports/Osteosarcoma%20clinical%20trials%20landscape.md) | December 8, 2026 | 4 |
 | [New surface targets for osteosarcoma](reports/New%20surface%20targets%20for%20osteosarcoma.md) | December 8, 2026 | 6 |
@@ -56,15 +56,15 @@
 
 | Page | Last changed | History |
 |---|---|---|
+| [How this was made](HOW_THIS_WAS_MADE.md) | December 12, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
+| [Home page](index.html) | December 12, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [OsteoBites Talk Search](osteobites.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/osteobites.html) |
 | [How work is checked before it is published](PROCESS.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PROCESS.md) |
-| [Home page](index.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/index.html) |
 | [For John](README.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/README.md) |
 | [For Families](FAMILIES.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/FAMILIES.md) |
 | [Evidence Explorer](explorer.html) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/docs/explorer.html) |
 | [All Reports](REPORTS.md) | December 9, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/REPORTS.md) |
 | [Predictions log](PREDICTIONS.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/PREDICTIONS.md) |
-| [How this was made](HOW_THIS_WAS_MADE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/HOW_THIS_WAS_MADE.md) |
 | [For John: one-page summary](SUMMARY.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/SUMMARY.md) |
 | [Auditor's guide](AUDIT_GUIDE.md) | December 8, 2026 | [git history](https://github.com/mgegen15-dev/For_John/commits/main/AUDIT_GUIDE.md) |
 
@@ -72,6 +72,7 @@
 
 | Date | Record |
 |---|---|
+| December 12, 2026 | [Audit Y: usability follow-ups from the TheySaid re-run](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Y_usability_followups_2026-12-12.md) |
 | December 9, 2026 | [Audit X: OsteoBites talk search](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_X_osteobites_search_2026-12-09.md) |
 | December 9, 2026 | [Audit W: usability fixes from the TheySaid test](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_W_usability_fixes_2026-12-09.md) |
 | December 8, 2026 | [Audit V: engine cycles 25 and 26 and their integration](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md) |

@@ -84,6 +84,8 @@ The lesson built into this project is that every AI-generated claim needs checki
 
 ## Re-running the analyses
 
+The code, the results and the audit records are public on GitHub: [see the code and data on GitHub](https://github.com/mgegen15-dev/For_John). Some raw downloads are not stored there; the table below and the [data manifest](DATA_MANIFEST.md) say which. An outside expert can check the work from there, and the [auditor's guide](AUDIT_GUIDE.md) gives a short route through it.
+
 A frozen version of everything described here is tagged `v1.1` in git (November 27, 2026, after the history rewrite described in the auditor's guide); `v1.0` (November 23) is the original review without the research engine. [DATA_MANIFEST.md](DATA_MANIFEST.md) lists every data file with its checksum and retrieval date, and `requirements.txt` pins the software versions.
 
 Most analyses can be rebuilt from public data with the scripts in `tools/`. A few counts (registry spot checks, some PubMed searches, and the new-evidence scan) were made with one-off database queries described in the report concerned.

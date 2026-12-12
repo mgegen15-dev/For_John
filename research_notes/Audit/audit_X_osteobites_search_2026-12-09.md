@@ -75,3 +75,7 @@ The check recounted every number from the data, confirmed both talks are Spanish
 3. Whether to leave out any of the personal passages listed in finding 8 (`exclude.tsv`).
 
 Layout checked at 1440 px and 390 px (no horizontal overflow).
+
+## Merge with main (December 12)
+
+`main` gained audit Y (usability follow-ups), which also changed `docs/index.html`. After merging `main` into this branch, the only difference between the merged `docs/index.html` and its audit-Y-checked version on `main` is the two footer lines this branch added (OsteoBites link and licence exception), which were checked above. No new wording, so the merged file was re-stamped against this record without a new check. `CORRECTIONS.md` and `docs/corrections.html` were taken from `main` and rebuilt.

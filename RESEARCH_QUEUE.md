@@ -1,6 +1,8 @@
 # Research Queue
 
-*The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 8, 2026.*
+*The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Questions and results last updated December 8, 2026.*
+
+**Newest result:** engine cycle 26, question 38 below ([report](reports/Engine%20cycle%2026%20-%20in%20cancer%20cells%20in%20a%20dish%20are%20lines%20with%20PDGFRA%20or%20KIT%20gain%20more%20sensitive%20to%20compounds%20that%20block%20them.md)). Question numbers on this page are not cycle numbers. Every cycle's report, newest first, is on [All Reports](REPORTS.md#research-engine-results).
 
 ## How a question moves through the queue
 
@@ -101,3 +103,4 @@ The checks get stronger in this order: a prediction written down before looking,
 - 2026-12-08: cycle 24 (MYC RNA in 18 new patients, GSE87437; look 1 of the new-patients-only MYC replication pool) run as question 36.
 - 2026-12-08: cycle 23 (9p21 copy-number loss and chemotherapy response, two European SNP 6.0 cohorts) run as question 35: inconclusive.
 - 2026-12-08: cycle 25 (where in the tumour the RNA for LRRC15 and CD276 sits, from single-cell data) tested and reported inconclusive (question 37). Cycle 26 (PDGFRA or KIT gain and sensitivity to compounds that block them, in cancer cells in a dish) tested and reported supported, underpowered (question 38). Question 39 added from cycle 26.
+- 2026-12-12: "Newest result" line added at the top of the page. No question or result changed.

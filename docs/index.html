@@ -45,6 +45,8 @@ h2 { font-size: 34px; line-height: 42px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
 .status { color: var(--on-navy-2); margin: 24px 0 0; max-width: 620px; }
 .status.mono { font-size: 15px; line-height: 24px; }
+.caveat { font-size: 18px; line-height: 27px; color: var(--on-navy); margin: 28px 0 0; padding-left: 14px; border-left: 3px solid var(--gold); max-width: 620px; }
+.caveat + .status { margin-top: 12px; }
 .label-key { max-width: 600px; margin: 20px 0 0; padding: 14px 18px; background: var(--band); border: 1px solid var(--line); border-radius: 4px; }
 .label-key p { margin: 0 0 8px; }
 .label-key dl { margin: 0; }
@@ -123,7 +125,8 @@ h2 { font-size: 34px; line-height: 42px; }
       <a class="btn btn-gold" href="summary.html">Read the Summary</a>
       <a class="btn btn-line" href="families.html">For Families</a>
     </div>
-    <p class="status mono"><span class="nw">Updated December 9, 2026</span> · <span class="nw">Open data and code</span> · <span class="nw">Built and checked with AI models,</span> <span class="nw">mainly Claude Opus 5.5</span> <span class="nw">and Claude Fable 5.2;</span> <span class="nw">not yet reviewed</span> <span class="nw">by a human expert</span> · <span class="nw">Not medical advice</span></p>
+    <p class="caveat"><strong>Not medical advice. Not yet reviewed by a human expert.</strong></p>
+    <p class="status mono"><span class="nw">Updated December 12, 2026</span> · <span class="nw">Open data and code</span> · <span class="nw">Built and checked with AI models,</span> <span class="nw">mainly Claude Opus 5.5</span> <span class="nw">and Claude Fable 5.2</span></p>
   </div>
   <figure class="hero-figure">
     <img src="john-and-michael.jpg" alt="John on Michael's shoulders, both with fists raised, outside a cabin in the woods" width="680" height="850">
