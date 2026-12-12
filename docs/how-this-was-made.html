@@ -45,8 +45,8 @@
 <div class="doclayout">
   <nav class="toc" id="toc" aria-label="On this page"><p class="toc-h">On This Page</p><ol><li class="l1"><a href="#who">Who</a></li><li class="l1"><a href="#which-ai-models-did-the-work-and-the-checks">Which AI Models Did the Work and the Checks</a></li><li class="l1"><a href="#from-what">From What</a></li><li class="l1"><a href="#how-claims-were-checked">How Claims Were Checked</a></li><li class="l1"><a href="#what-the-ai-did-well-and-where-it-went-wrong">What the AI Did Well, and Where It Went Wrong</a></li><li class="l1"><a href="#limits">Limits</a></li><li class="l1"><a href="#re-running-the-analyses">Re-Running the Analyses</a></li><li class="l1"><a href="#contact-and-corrections">Contact and Corrections</a></li></ol></nav>
   <main id="main" class="doc">
-    <p class="crumb">Project document · Updated December 8, 2026 · 13 min read</p>
-    <p class="crumb reviewed">Last independently checked December 8, 2026 by a separate frontier-AI review (<a href="https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md">record</a>). Not yet reviewed by a human expert.</p>
+    <p class="crumb">Project document · Updated December 12, 2026 · 13 min read</p>
+    <p class="crumb reviewed">Changed since its last independent check; a check is pending. Not yet reviewed by a human expert.</p>
     <h1>How This Was Made</h1>
     <p><em>For John is an open, independent project. This page explains who built it, how, from what, how claims were checked, and what its limits are, so that anyone can judge how much to trust it.</em></p>
     <h2 id="who">Who</h2>
@@ -173,6 +173,7 @@
     <li><strong>Not medical advice.</strong> Nothing here is a recommendation about any patient's care.</li>
     </ul>
     <h2 id="re-running-the-analyses">Re-Running the Analyses</h2>
+    <p>All the code, data and records are public on GitHub: <a href="https://github.com/mgegen15-dev/For_John">see the code and data on GitHub</a>. An outside expert can check any result there, and the <a href="audit-guide.html">auditor's guide</a> gives a short route through it.</p>
     <p>A frozen version of everything described here is tagged <code>v1.1</code> in git (November 27, 2026, after the history rewrite described in the auditor's guide); <code>v1.0</code> (November 23) is the original review without the research engine. <a href="data-manifest.html">Data Manifest</a> lists every data file with its checksum and retrieval date, and <a href="https://github.com/mgegen15-dev/For_John/blob/main/requirements.txt"><code>requirements.txt</code></a> pins the software versions.</p>
     <p>Most analyses can be rebuilt from public data with the scripts in <code>tools/</code>. A few counts (registry spot checks, some PubMed searches, and the new-evidence scan) were made with one-off database queries described in the report concerned.</p>
     <p><strong>Requirements:</strong> Python 3.10 or newer, internet access, and the pinned packages in <a href="https://github.com/mgegen15-dev/For_John/blob/main/requirements.txt"><code>requirements.txt</code></a>. Run every script from the repository root.</p>

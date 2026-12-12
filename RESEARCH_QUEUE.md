@@ -2,6 +2,8 @@
 
 *The For John research engine, in public. Each question is something public data or a partner laboratory can answer. Each is written down with its success and failure rules before the data are examined, then tested on patients it was not built from. Results are posted whatever they show. Last updated December 8, 2026.*
 
+**Newest result:** engine cycle 26, question 38 below ([report](reports/Engine%20cycle%2026%20-%20in%20cancer%20cells%20in%20a%20dish%20are%20lines%20with%20PDGFRA%20or%20KIT%20gain%20more%20sensitive%20to%20compounds%20that%20block%20them.md)). Question numbers on this page are not cycle numbers. Every cycle's report, newest first, is on [All Reports](REPORTS.md#research-engine-results).
+
 ## How a question moves through the queue
 
 | Status | Meaning |
