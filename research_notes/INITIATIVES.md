@@ -75,8 +75,10 @@ Q5 (kinase-pill biomarker samples), Q6 (lung-metastasis slides), Q7 (dog IL-15 t
 
 ## Where the documents live
 
-- In the repo: the lab-test package (`research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, branch `lab-test-package`); audit records in `research_notes/Audit/`; cycle pre-registrations in `research_notes/Engine/`.
-- **Not in the repo, and therefore at risk:** the surface-target brief, the trial and programme list, the lab shortlist and the quote request. They exist as attachments on the owner's email of December 12, 2026 and as session scratch copies. They should be committed here if they are to survive.
+- **Surface targets:** `research_notes/Surface targets/surface_target_brief_2026-12.md` (the brief, six papers checked against full text) and `surface_target_programs_2026-12.md` (who is running which trial).
+- **Lab initiative:** `research_notes/Lab/LAB_SHORTLIST.md` (where to get the experiment run) and `research_notes/Lab/QUOTE_REQUEST_Q39.md` (the draft request, not sent to anyone). The lab-test package itself is `research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, still on branch `lab-test-package` and not yet merged.
+- **Elsewhere:** audit records in `research_notes/Audit/`; cycle pre-registrations in `research_notes/Engine/`.
+- Note on what these are: internal working documents, not family-facing pages. They have not each had the separate-session check that `CLAUDE.md` requires of public site files.
 
 ---
 
