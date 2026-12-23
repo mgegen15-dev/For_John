@@ -10,11 +10,11 @@
 
 1. **Lab experiment + crowdfunding** — the headline initiative.
    - **Why it matters:** moves the project from reading public data to generating new evidence of its own.
-   - **Where it stands:** cycle 26 gave it a concrete first experiment — test PDGFR-blocking drugs on the osteosarcoma cell lines that carry the PDGFRA change (queue question 39). A full lab-test package is written and checked twice: `research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, on branch `lab-test-package`.
+   - **Where it stands:** cycle 26 gave it a concrete first experiment — test PDGFR-blocking drugs on the osteosarcoma cell lines that carry the PDGFRA change (queue question 39). A full lab-test package is written and checked twice: `research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, now on `main`.
    - **December 15 planning session:** passed without decisions; the owner's answer was that this is not figured out yet. No deadline attached to it — the date was a self-set reminder, not an outside commitment.
    - **Next concrete step:** get one real price. A draft quote request and a shortlist of labs exist (see "Where the documents live"). Everything else — crowdfunding target, which labs, whether to approach the trial groups — follows from a quote, so it comes first.
    - **Known snag:** two of the four osteosarcoma lines carrying the PDGFRA change (OS252, OS384) are not sold by any catalogue; they come from academic paediatric-cancer labs, so using them needs an agreement. The quote request asks each lab which lines it can source.
-   - **Open defect in the package:** its cell-line provenance (RRIDs, catalogue numbers, "academic-lab source" labels) cites `data/engine/depmap/raw/Model.csv`, which is not in the repo. Those details are UNVERIFIED and must be marked as such before the package goes to anyone outside. Every other number in the package was checked against `data/engine/cycle26/osteosarcoma_lines.csv` and matches.
+   - **Open defect in the package:** its cell-line provenance (RRIDs, catalogue numbers, "academic-lab source" labels) cites `data/engine/depmap/raw/Model.csv`, which is not in the repo. Those details are UNVERIFIED; the package now says so at the top and marks them "to confirm" throughout. Every other number in the package was checked against `data/engine/cycle26/osteosarcoma_lines.csv` and matches.
    - Status: ACTIVE, waiting on the owner.
 
 2. **The research engine** — pre-registered public tests of osteosarcoma questions, posted whatever they show.
@@ -59,7 +59,6 @@ Q5 (kinase-pill biomarker samples), Q6 (lung-metastasis slides), Q7 (dog IL-15 t
 ## Decisions waiting on the owner
 
 - **Lab initiative:** which lab type, cell-line sourcing, crowdfunding target. Blocks the headline bet.
-- **Licence fix:** branch `license-detect-fix` strips an explanatory paragraph from `LICENSE` so GitHub detects it as MIT (it currently reads "Other"). The full quality gate passed. Pushed, not merged — needs an OK.
 - **Full name on the public site?** A usability tester asked who made it.
 - **Delete the old merged branches on GitHub** (only the owner can).
 - **OsteoBites talk-search branch** — another session is working it; publish when ready.
@@ -76,7 +75,7 @@ Q5 (kinase-pill biomarker samples), Q6 (lung-metastasis slides), Q7 (dog IL-15 t
 ## Where the documents live
 
 - **Surface targets:** `research_notes/Surface targets/surface_target_brief_2026-12.md` (the brief, six papers checked against full text) and `surface_target_programs_2026-12.md` (who is running which trial).
-- **Lab initiative:** `research_notes/Lab/LAB_SHORTLIST.md` (where to get the experiment run) and `research_notes/Lab/QUOTE_REQUEST_Q39.md` (the draft request, not sent to anyone). The lab-test package itself is `research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, still on branch `lab-test-package` and not yet merged.
+- **Lab initiative:** `research_notes/Lab/LAB_SHORTLIST.md` (where to get the experiment run) and `research_notes/Lab/QUOTE_REQUEST_Q39.md` (the draft request, not sent to anyone). The lab-test package itself is `research_notes/Lab/LAB_TEST_PACKAGE_Q39.md`, with its check record alongside it.
 - **Elsewhere:** audit records in `research_notes/Audit/`; cycle pre-registrations in `research_notes/Engine/`.
 - Note on what these are: internal working documents, not family-facing pages. They have not each had the separate-session check that `CLAUDE.md` requires of public site files.
 
