@@ -19,6 +19,7 @@ By a rough count of the messages the models wrote, work and checks together, up 
 - Claude Opus 5.5 planned, ran and wrote up research-engine cycles 1 and 9 to 24. Claude Opus 5.5 drafted the slate of ideas behind cycles 25 and 26, and Claude Fable 5.2 gave the second opinion on it. Claude Fable 5.2 then wrote the plans for cycles 25 and 26 and made the reviews of them before they were committed; the last changes to the cycle 25 plan and its planning notes (two rounded figures in each, and the record of the re-check that asked for them), worded by a Claude Fable 5.2 re-check, were applied on Claude Opus 5.5 when the plans were committed. Claude Opus 5.5 ran both cycles and wrote them up. For cycles 23 and 24, Claude Fable 5.2 gave second opinions on the plans before they were committed, and the plans were changed to follow them. Claude Fable 5.2 planned, ran and wrote up cycles 3 to 8. Cycle 2 was shared: Claude Opus 5.5 wrote its plan; Claude Fable 5.2 added the dataset choices and predictions before reading the expression data, then ran it and wrote it up.
 - Claude Opus 5, a different model from Claude Opus 5.5, did a smaller share. It was not chosen: the service switched to it automatically in some sessions. Its work included the first versions of the surface-targets and lung-metastasis reports, a redesign of the website on November 23, 2026, and part of the audit of older reports on December 2, 2026.
 - Two other models from the same maker made very small contributions: Claude Opus 4.8 wrote part of one early set of research notes, and Claude Haiku 5.5 was used once to look up a public contact address.
+- Claude Opus 5.6, also made by Anthropic, first contributed on December 23, 2026. It wrote the change to the project's rule on which AI models may be used, including the part of this section on models from other makers.
 
 **The checks**
 
@@ -27,6 +28,15 @@ By a rough count of the messages the models wrote, work and checks together, up 
 - The first weekly audit (November 30, 2026) ran on Claude Opus 5.5. The second (December 7, 2026) ran on Claude Fable 5.2. Each ran as a scheduled session separate from the working session.
 - Since December 8, 2026 (decided after engine cycles 23 and 24, which are also dated December 8, were published), new work may be checked by the same model that did it, in a separate session. For engine cycles 25 and 26, the plans were reviewed before they were committed by Claude Fable 5.2, the model that wrote them; the analyses and reports were first checked by Claude Opus 5.5, the model that wrote them; the check before publication was also made by Claude Opus 5.5, in separate sessions, because Claude Fable 5.2 had reached its usage limit (`research_notes/Audit/audit_V_cycles_25_26_2026-12-08.md`).
 - These checks were run by AI models, not by people.
+
+**Models from other makers**
+
+Since December 23, 2026, the project's rule is to choose frontier AI models for what they can do, not for who makes them. A model from a maker other than Anthropic may do any of the work or the checks, on two conditions:
+
+- It works only from a clean copy of the public repository, never from the project's working folder, which also holds raw downloads and per-patient tables, built from public datasets, that the project does not publish.
+- It is named in this section from its first contribution, with its maker, the date and what it did.
+
+None is listed here so far.
 
 ## From what
 
