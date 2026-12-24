@@ -33,7 +33,7 @@ By a rough count of the messages the models wrote, work and checks together, up 
 
 Since December 23, 2026, the project's rule is to choose frontier AI models for what they can do, not for who makes them. A model from a maker other than Anthropic may do any of the work or the checks, on two conditions:
 
-- It works only from a clean copy of the public repository, never from the project's working folder, which also holds raw downloads and per-patient tables, built from public datasets, that the project does not publish.
+- It works only from a clean copy of the public repository, never from the project's working folder, which also holds raw downloads and per-patient tables, built from public datasets, that are not in the repository's current files.
 - It is named in this section from its first contribution, with its maker, the date and what it did.
 
 None is listed here so far.
