@@ -79,3 +79,7 @@ Layout checked at 1440 px and 390 px (no horizontal overflow).
 ## Merge with main (December 12)
 
 `main` gained audit Y (usability follow-ups), which also changed `docs/index.html`. After merging `main` into this branch, the only difference between the merged `docs/index.html` and its audit-Y-checked version on `main` is the two footer lines this branch added (OsteoBites link and licence exception), which were checked above. No new wording, so the merged file was re-stamped against this record without a new check. `CORRECTIONS.md` and `docs/corrections.html` were taken from `main` and rebuilt.
+
+## Second merge with main (December 24)
+
+`main` gained audit Z (maker-neutral model rule), which also changed `PROCESS.md`. After merging, the only difference between the merged `PROCESS.md` and its audit-Z-checked version on `main` is this branch's lines adding `docs/osteobites.html` and its data to the list of public and hand-made files, checked above. No new wording, so the merged file was re-stamped against this record without a new check.
