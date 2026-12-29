@@ -5,11 +5,16 @@ Pre-registered in research_notes/Engine/cycle-17-fda-guidance-all-trials/PREREGI
 
   python3 tools/engine_cycle17_fda_all_trials.py fetch   # ClinicalTrials.gov; raw to data/engine/cycle17/raw/ (not in git)
   python3 tools/engine_cycle17_fda_all_trials.py         # counts
+  python3 tools/engine_cycle17_fda_all_trials.py added   # only the counts added on December 29, 2026, from trials.csv (no raw records needed)
+
+The counts under "added_2026_12_29" in results.json were not in the pre-registration. They were added after an independent
+check (research_notes/Audit/audit_AA_cycle_17_recheck_2026-12-29.md) to show what the worldwide fall is made of.
 
 Outputs: data/engine/cycle17/trials.csv, results.json, by_year.csv, docs/figures/engine17_years.svg
 """
 import csv
 import json
+import math
 import os
 import sys
 import time
@@ -45,6 +50,81 @@ def fetch():
             time.sleep(0.3)
         json.dump({"searched": time.strftime("%Y-%m-%d"), "period": [a, b], "studies": studies}, open(os.path.join(RAW, f"{key}.json"), "w"))
         print(key, len(studies))
+
+
+def mantel_haenszel(rows, *keys):
+    """Odds ratio for accepting teenagers, after against before, pooled over strata of the given columns, with a 95% interval
+    (Mantel-Haenszel; Robins-Breslow-Greenland variance)."""
+    strata = {}
+    for r in rows:
+        t = strata.setdefault(tuple(r[k] for k in keys), [0, 0, 0, 0])   # after yes, after no, before yes, before no
+        t[(0 if r["period"] == "after" else 2) + (not r["accepts_teenagers"])] += 1
+    R = S = PR = PSQR = QS = 0.0
+    for a, b, c, d in strata.values():
+        n = a + b + c + d
+        p, q, x, y = (a + d) / n, (b + c) / n, a * d / n, b * c / n
+        R, S, PR, PSQR, QS = R + x, S + y, PR + p * x, PSQR + p * y + q * x, QS + q * y
+    se = math.sqrt(PR / (2 * R * R) + PSQR / (2 * R * S) + QS / (2 * S * S))
+    o = R / S
+    return {"odds_ratio": o, "lo": math.exp(math.log(o) - 1.96 * se), "hi": math.exp(math.log(o) + 1.96 * se), "strata": len(strata)}
+
+
+def share_if_only_mix_changed(rows, *keys):
+    """The share the later trials would have if each kind of trial (by the given columns) had kept its 2014-2018 share accepting teenagers."""
+    before, after = {}, {}
+    for r in rows:
+        t = (before if r["period"] == "before" else after).setdefault(tuple(r[k] for k in keys), [0, 0])
+        t[0] += r["accepts_teenagers"]
+        t[1] += 1
+    return sum(before[k][0] / before[k][1] * n for k, (_, n) in after.items()) / sum(n for _, n in after.values())
+
+
+def added(rows):
+    """Counts that were not in the pre-registration, added December 29, 2026 after an independent check. They use only trials.csv columns."""
+    def mix(f):
+        out = {}
+        for key in PERIODS:
+            g = [r for r in rows if r["period"] == key]
+            k = sum(1 for r in g if f(r))
+            out[key] = {"k": k, "n": len(g), "share": k / len(g)}
+        return out
+
+    for r in rows:
+        r["stated_min_12"] = r["min_years"] is not None and r["min_years"] >= 12
+    us = [r for r in rows if r["us_site"]]
+    adult = [r for r in rows if r["stated_min_12"]]
+    return {
+        "note": "not in the pre-registration",
+        "mix_no_us_site": mix(lambda r: not r["us_site"]),
+        "mix_company_led": mix(lambda r: r["sponsor_class"] == "Industry"),
+        "mix_min_under_12_or_none_stated": mix(lambda r: r["min_years"] is None or r["min_years"] < 12),
+        "mix_no_minimum_stated": mix(lambda r: r["min_years"] is None),
+        "us_site": c16.compare(us),
+        "no_us_site": c16.compare([r for r in rows if not r["us_site"]]),
+        "stated_min_12_or_over": c16.compare(adult),
+        "stated_min_12_or_over_industry": c16.compare([r for r in adult if r["sponsor_class"] == "Industry"]),
+        "stated_min_12_or_over_us_site": c16.compare([r for r in adult if r["us_site"]]),
+        "adjusted_sponsor_and_us_site": mantel_haenszel(rows, "sponsor_class", "us_site"),
+        "after_share_if_only_mix_changed": {
+            "stated_min_12_or_over": share_if_only_mix_changed(rows, "stated_min_12"),
+            "us_site": share_if_only_mix_changed(rows, "us_site"),
+            "both": share_if_only_mix_changed(rows, "stated_min_12", "us_site"),
+        },
+    }
+
+
+def add_only():
+    """Recompute the added counts from the committed trials.csv and store them in results.json, leaving the rest of it unchanged."""
+    rows = list(csv.DictReader(open(os.path.join(OUT, "trials.csv"), newline="")))
+    for r in rows:
+        r["year"], r["min_years"] = int(r["year"]), c12.age_years(r["min_age"])
+        r["accepts_teenagers"], r["us_site"] = r["accepts_teenagers"] == "True", r["us_site"] == "True"
+    path = os.path.join(OUT, "results.json")
+    S = json.load(open(path))
+    assert c16.compare(rows) == S["H1"], "trials.csv does not reproduce the main result"
+    S["added_2026_12_29"] = added(rows)
+    json.dump(S, open(path, "w"), indent=1)
+    print(json.dumps(S["added_2026_12_29"], indent=1))
 
 
 def main():
@@ -84,6 +164,7 @@ def main():
     for v in by.values():
         v["share"] = v["teen"] / v["n"]
     S["by_year"] = {str(k): v for k, v in sorted(by.items())}
+    S["added_2026_12_29"] = added(rows)
     json.dump(S, open(os.path.join(OUT, "results.json"), "w"), indent=1)
     cols = ["nct", "title", "status", "phase", "year", "period", "min_age", "max_age", "accepts_teenagers", "sponsor_class", "us_site"]
     c12.write(sorted(rows, key=lambda r: r["nct"]), os.path.join(OUT, "trials.csv"), cols)
@@ -100,4 +181,4 @@ def main():
 
 
 if __name__ == "__main__":
-    fetch() if sys.argv[1:] == ["fetch"] else main()
+    {"fetch": fetch, "added": add_only}.get(" ".join(sys.argv[1:]), main)()
