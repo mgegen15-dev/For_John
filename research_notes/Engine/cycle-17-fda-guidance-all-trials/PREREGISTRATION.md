@@ -55,3 +55,9 @@ In `PREDICTIONS.md`:
 Recorded November 26, 2026, after the run.
 
 1. **Phase filter.** The code kept any trial with an early phase among its phases, so 15 phase 2/3 trials entered. Without them the odds ratio is 0.41. Reported in the cycle report.
+
+Recorded December 29, 2026, after an independent check.
+
+2. **Rows not in the plan.** The rows for trials led by universities, hospitals or others, and for company-led adult-type trials, were added in the run and not marked as additions at the time.
+3. **Counts added after the check.** US-site trials, trials with a stated minimum age of 12 or over, and calculations that allow for the changed mix of trials. All were chosen after seeing the data.
+4. **Trials with no stated minimum age.** The plan left out trials "whose minimum age is under 12" from the adult-type group and did not say how to treat a trial with no minimum. The run kept those 36 trials in the group.

@@ -83,3 +83,7 @@ Layout checked at 1440 px and 390 px (no horizontal overflow).
 ## Second merge with main (December 24)
 
 `main` gained audit Z (maker-neutral model rule), which also changed `PROCESS.md`. After merging, the only difference between the merged `PROCESS.md` and its audit-Z-checked version on `main` is this branch's lines adding `docs/osteobites.html` and its data to the list of public and hand-made files, checked above. No new wording, so the merged file was re-stamped against this record without a new check.
+
+## Third merge with main (December 29)
+
+`main` gained audit AA (cycle 17 corrections), which also changed `docs/index.html`. After merging, the only difference between the merged `docs/index.html` and its audit-AA-checked version on `main` is still this branch's two footer lines, checked above, so it was re-stamped against this record without a new check. `CORRECTIONS.md`, `docs/corrections.html` and `data/review_log.csv` were taken from `main`, with this branch's own stamps kept.
