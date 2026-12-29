@@ -71,6 +71,7 @@
 
 | Date | Record |
 |---|---|
+| December 29, 2026 | [Audit AA: engine cycle 17 re-checked and corrected](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_AA_cycle_17_recheck_2026-12-29.md) |
 | December 23, 2026 | [Audit Z: the model rule becomes neutral between makers](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Z_model_rule_2026-12-23.md) |
 | December 12, 2026 | [Audit Y: usability follow-ups from the TheySaid re-run](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_Y_usability_followups_2026-12-12.md) |
 | December 9, 2026 | [Audit W: usability fixes from the TheySaid test](https://github.com/mgegen15-dev/For_John/blob/main/research_notes/Audit/audit_W_usability_fixes_2026-12-09.md) |

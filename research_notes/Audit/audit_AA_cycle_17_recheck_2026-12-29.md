@@ -7,9 +7,9 @@
 | Stage | Model |
 |---|---|
 | Re-check of the published report, December 24, 2026 | Claude Fable 5.2 [claude-fable-5-2], as that session reported itself. Its log was not available here, so this is not confirmed from the log |
-| The corrections, the fixes and this record | @@WORK@@ |
-| **Independent check of the corrections** | @@CHECK@@ |
-| **Re-check of the fixes** | @@RECHECK@@ |
+| The corrections, the fixes and this record | Claude Opus 5.6 [claude-opus-5-6] (main session, every logged message up to this record on this model) |
+| **Independent check of the corrections** | **Claude Fable 5.2 [claude-fable-5-2]** (one separate session, all 81 logged messages on this model, counting the re-check) |
+| **Re-check of the fixes** | Claude Fable 5.2 [claude-fable-5-2] (the session that made the check, continued) |
 
 The December 24 record was handed over by the owner and is summarised here; its full text is not committed, because the owner had not decided that. It includes counts by country that cannot be reproduced from `trials.csv`, which are left out here and on the public pages.
 
@@ -56,7 +56,14 @@ Every number was recomputed with separate code and matched.
 | 16 | The manifest's date and checksum rows | nit | The two changed rows updated after stamping, with a note. The full rebuild was not used: without the raw downloads it would have deleted their checksums |
 | 14, 17, 18, 19 | Fisher's p not in the report; the `added` mode not in two method tables; the PDF's small type; one registry units error | nit | Not changed |
 
-@@RECHECK_TEXT@@
+## Re-check of the fixes
+
+The same checking session read the fixes at `b794ae4`: pass on every file, with every new number recomputed and no error brought in. It offered two optional edits, both made in its wording:
+
+- `SUMMARY.md` and `docs/index.html` now also say that the number of trials accepting teenagers was about the same (99 and 102) while the total more than doubled.
+- The brief's sentence on adult trials with a US site was reworded, and the PDF re-exported.
+
+It then read those edits at `6f3cb69`: pass on all three files, and the PDF matches the brief. The files were stamped at that content.
 
 ## Not settled
 

@@ -1,6 +1,6 @@
 # Data manifest
 
-*Generated 2026-12-08 by `tools/build_manifest.py`. Re-run it on your copy and compare the SHA-256 checksums to confirm you have the same files.*
+*Generated 2026-12-08 by `tools/build_manifest.py`; the rows for `data/engine/cycle17/results.json` and `data/review_log.csv` updated 2026-12-29. Re-run it on your copy and compare the SHA-256 checksums to confirm you have the same files.*
 
 Files in git are the analysed outputs. The large raw downloads are not stored in git; their checksums are listed so a re-download can be compared. Live databases change, so a fresh download will usually differ slightly: the retrieval dates below say when each was taken.
 
@@ -34,7 +34,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/osteosarcoma_trials.csv` | 758 | 489 | 2026-11-14 | `9211e126d7639ce788846226754b1efe2083dd68a28f155b5358297c2b2790ff` |
 | `data/osteosarcoma_trials_flags.csv` | 168 | 34 | 2026-11-14 | `d3c5fb8cf09d19e7b4a2061a74dd0522e41563cc0eff3ce59cef4c2b4bebf90b` |
 | `data/osteosarcoma_trials_publications.csv` | 387 | 88 | 2026-11-14 | `12890fc385cb3b8f682a81df1d465bc70a45450bbb4776c8b682625a3a539205` |
-| `data/review_log.csv` | 55 | 12 | 2026-11-28 | `569771138db3911056818cb5a644b0cc18c33d2e261a244c942eb248dd7b28b1` |
+| `data/review_log.csv` | 55 | 12 | 2026-11-28 | `efdb9e165a1bb85db7962f9df4647a8627dbbb1ee0646b2347c3a36eb395c2ec` |
 | `data/trial_status_snapshot.csv` | 148 | 6 | 2026-12-08 | `8cda960d78206ef27c4e7d1270a1689178052dfb720a1fc402c3071e7fc57d0f` |
 | `data/literature/osteosarcoma_retracted_pmids.txt` | 418 | 3 | 2026-11-14 | `62bddf36921d30de8c1be3c69fd14ef10352a2819a17cc4026ef057c260ee2ec` |
 | `data/literature/osteosarcoma_reviews_pmids.txt` | 3533 | 30 | 2026-11-14 | `155b2b30719c789a8718476cccc456c6cf94b4a382feaa6511c54a149595adaf` |
@@ -89,7 +89,7 @@ Files in git are the analysed outputs. The large raw downloads are not stored in
 | `data/engine/cycle07/trials.csv` | 81 | 33 | 2026-11-24 | `fef360c3932e23a60b1f52c4483743f808ba8bfc263b50df5c589f2b91640049` |
 | `data/engine/cycle07/trials_classified.csv` | 21 | 9 | 2026-11-24 | `1cabc1918827b37cf5b1021b4468239aa24205c800434a4b9980789baf8606c1` |
 | `data/engine/cycle17/by_year.csv` | 10 | 0 | 2026-11-26 | `da5cad7f3227bda1ea1295dbe1f4bca04d3152ca773565cac26e18f5e590eee9` |
-| `data/engine/cycle17/results.json` |  | 5 | 2026-11-26 | `0039bbda8e94efad2ac0bf26aa760b291d6286cf7e526e21358d68e7b02dcc1c` |
+| `data/engine/cycle17/results.json` |  | 5 | 2026-11-26 | `4f28669610f1f37cfce2166f2cfeb01cff69687d862985033d4dce55daecb1f0` |
 | `data/engine/cycle17/trials.csv` | 2933 | 517 | 2026-11-26 | `0d9727a41cad81f7f066e5c34e04ad8c69093132de9f4b76e560dddca8b49294` |
 | `data/engine/cycle08/alterations.csv` | 94 | 6 | 2026-11-24 | `b7ce13cf51eec27ce60bb39293ab7aa77839233d434893d3a6ca5e656a3bcb74` |
 | `data/engine/cycle08/exploratory_lookups.csv` | 6 | 0 | 2026-11-24 | `b7cb367ae93bfe1720f7404eedb286679233ef7087d0e319becfe9b682cac413` |
