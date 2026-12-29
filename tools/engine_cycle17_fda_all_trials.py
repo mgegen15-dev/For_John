@@ -105,6 +105,11 @@ def added(rows):
         "stated_min_12_or_over_industry": c16.compare([r for r in adult if r["sponsor_class"] == "Industry"]),
         "stated_min_12_or_over_us_site": c16.compare([r for r in adult if r["us_site"]]),
         "adjusted_sponsor_and_us_site": mantel_haenszel(rows, "sponsor_class", "us_site"),
+        "adjusted_stated_min_12_and_us_site": mantel_haenszel(rows, "stated_min_12", "us_site"),
+        "min_under_12_or_none_stated_accepting": {"k": sum(1 for r in rows if not r["stated_min_12"] and r["accepts_teenagers"]),
+                                                  "n": sum(1 for r in rows if not r["stated_min_12"])},
+        "no_minimum_stated_max_30_or_under": {"k": sum(1 for r in rows if r["min_years"] is None and (c12.age_years(r["max_age"]) or 999) <= 30),
+                                              "n": sum(1 for r in rows if r["min_years"] is None)},
         "after_share_if_only_mix_changed": {
             "stated_min_12_or_over": share_if_only_mix_changed(rows, "stated_min_12"),
             "us_site": share_if_only_mix_changed(rows, "us_site"),

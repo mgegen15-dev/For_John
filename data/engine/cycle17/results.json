@@ -297,6 +297,20 @@
    "hi": 0.8933201489627509,
    "strata": 4
   },
+  "adjusted_stated_min_12_and_us_site": {
+   "odds_ratio": 0.7621131056823928,
+   "lo": 0.450759793933325,
+   "hi": 1.288527489962369,
+   "strata": 4
+  },
+  "min_under_12_or_none_stated_accepting": {
+   "k": 141,
+   "n": 142
+  },
+  "no_minimum_stated_max_30_or_under": {
+   "k": 18,
+   "n": 36
+  },
   "after_share_if_only_mix_changed": {
    "stated_min_12_or_over": 0.05938572886703164,
    "us_site": 0.09487032954394022,
