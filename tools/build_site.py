@@ -160,7 +160,7 @@ TEMPLATE = """<!doctype html>
 <footer class="site">
  <div class="wrap">
   <p>For John (2026). Open research on osteosarcoma. <a href="{up}corrections.html">Corrections</a> · <a href="https://github.com/mgegen15-dev/For_John">Source and data on GitHub</a></p>
-  <p>Reports and data: CC BY 4.0. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
+  <p>Reports and data: CC BY 4.0, except the <a href="{up}osteobites.html#about">OsteoBites transcripts</a>. Code: MIT. Not medical advice. <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch light or dark theme">Dark mode</button></p>
  </div>
 </footer>
 
@@ -283,7 +283,7 @@ def write_corrections():
             continue
         text = open(os.path.join(ROOT, src), encoding="utf-8").read()
         title = re.match(r"#\s+(.+?)\n", text) if src.endswith(".md") else None
-        title = title.group(1).strip() if title else {"docs/index.html": "Home page", "docs/explorer.html": "Evidence Explorer"}.get(src, src)
+        title = title.group(1).strip() if title else {"docs/index.html": "Home page", "docs/explorer.html": "Evidence Explorer", "docs/osteobites.html": "OsteoBites Talk Search"}.get(src, src)
         m = re.search(r"(?m)^## Change log\s*$", text) if src.endswith(".md") else None
         if m:
             e = entries(text[m.end():])
@@ -310,7 +310,7 @@ def write_corrections():
     out += ["", "## Pages corrected in place (no change log), most recently changed first", "",
             "| Page | Last changed | History |", "|---|---|---|"]
     for d, t, src in inplace:
-        link = "index.html" if src == "docs/index.html" else ("explorer.html" if src == "docs/explorer.html" else quote(src))
+        link = src[len("docs/"):] if src in ("docs/index.html", "docs/explorer.html", "docs/osteobites.html") else quote(src)
         out.append(f"| [{t}]({link}) | {iso_to_text(d) if d else ''} | [git history]({cs.REPO}commits/main/{quote(src)}) |")
     out += ["", "## Audit records, newest first", "", "| Date | Record |", "|---|---|"]
     for d, t, rel in audits:

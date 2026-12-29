@@ -29,7 +29,7 @@ REPO = "https://github.com/mgegen15-dev/For_John/"
 REVIEW_LOG = os.path.join(ROOT, "data", "review_log.csv")
 LEGACY_BEFORE = "2026-11-27"   # date-only review entries count as legacy only if dated before this day
 PUBLIC = (["reports/*.md", "briefs/*.md", "FAMILIES.md", "SUMMARY.md", "REPORTS.md", "README.md", "HOW_THIS_WAS_MADE.md",
-           "AUDIT_GUIDE.md", "PREDICTIONS.md", "RESEARCH_QUEUE.md", "PROCESS.md", "docs/index.html", "docs/explorer.html"])
+           "AUDIT_GUIDE.md", "PREDICTIONS.md", "RESEARCH_QUEUE.md", "PROCESS.md", "docs/index.html", "docs/explorer.html", "docs/osteobites.html"])
 # AI model and company names are allowed in public text since December 8, 2026 (owner's decision; audit U). Official names only.
 BANNED = [(r"not a scientist", "owner's rule"), (r"\bAI tools\b", "say \"AI models\""),
           (r"\bAI research assistants\b", "say \"AI models\"")]

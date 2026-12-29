@@ -13,6 +13,7 @@ Everything here is built from public sources (PubMed, PubTator3, ClinicalTrials.
 
 - **Website:** https://mgegen15-dev.github.io/For_John/
 - **Evidence explorer:** https://mgegen15-dev.github.io/For_John/explorer.html: type a gene, drug or target to see its papers, paper-mill risk flag, trials, tumour expression, copy-number changes, approved drugs and the reports that discuss it (built by `tools/build_explorer_data.py`).
+- **OsteoBites talk search:** https://mgegen15-dev.github.io/For_John/osteobites.html: search the transcripts of OsteoBites, the osteosarcoma webinar series of MIB Agents Osteosarcoma Alliance, with links to each moment in the video. The transcripts belong to MIB Agents and the speakers and are not covered by this repository's licences.
 - **Start here:** [One-page summary](SUMMARY.md) · [How this was made](HOW_THIS_WAS_MADE.md)
 - **Predictions:** [Dated, testable predictions](PREDICTIONS.md), so anyone can check our hit rate as results come in
 - **For auditors:** [Auditor's guide](AUDIT_GUIDE.md) · [How work is checked](PROCESS.md) · [Data manifest](DATA_MANIFEST.md) · frozen version: git tag `v1.1` (November 27, 2026)
@@ -121,4 +122,5 @@ If you use this work, please credit it as:
 
 - **Reports, briefs, research notes and data:** [CC BY 4.0](LICENSE-CONTENT). Reuse freely with credit.
 - **Code in `tools/`:** [MIT](LICENSE).
+- **Not covered:** the OsteoBites transcripts (`docs/data/osteobites.json`) belong to MIB Agents Osteosarcoma Alliance and the speakers. They are shown here for search only and are not licensed for reuse; the spelling-fix list (`data/osteobites_corrections.tsv`) and build script are covered as above.
 - Data drawn from PubMed, ClinicalTrials.gov, NIH RePORTER and other public sources remains subject to their own terms.
